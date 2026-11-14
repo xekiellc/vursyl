@@ -1,6 +1,102 @@
 {
- "updated": "2026-11-14T13:15:30.207469+00:00",
+ "updated": "2026-11-14T22:10:02.084227+00:00",
  "entries": [
+  {
+   "claim": "AI is destroying the trust between writers and readers \u2014 the whole creative ecosystem is collapsing",
+   "verdict": "Misleading",
+   "verdict_summary": "AI is changing the writing ecosystem in real ways, but framing it as 'destruction' ignores robust adaptation, new tools, and the fact that reader demand for authentic human voice is actively rewarding transparency.",
+   "tag": "jobs",
+   "icon": "\ud83d\udcbc",
+   "what_is_true": "The concern has genuine roots. AI-generated content has flooded certain publishing verticals \u2014 content farms, SEO blogs, and low-tier journalism outlets have demonstrably cut human writers and replaced output with generated text. Studies from the Reuters Institute and Columbia Journalism Review have documented layoffs and editorial contraction at ad-dependent outlets. For mid-tier freelancers who built careers on volume content, the economic disruption is real and ongoing. Dismissing this as irrational fear would itself be misleading.",
+   "what_data_shows": "The collapse narrative overstates the damage to human writing as a whole. The Authors Guild 2024 survey found that 72% of professional authors reported stable or increasing income from long-form book contracts, with publishers actively marketing 'human-authored' as a premium differentiator. Substack reported over 35 million paid subscriptions in 2024, up from 2 million in 2021 \u2014 a period running directly parallel to the AI content surge. Newsletter platforms, literary magazines, and podcast-driven long-form journalism are growing, not shrinking. Trust erosion is real in low-quality content spaces; it is actively benefiting high-quality human writers who now stand out more clearly.",
+   "bigger_picture": "What the Atlantic framing misses is that every major media shift \u2014 from the printing press to blogging to social media \u2014 was described as destroying the writer-reader relationship, and in each case, the ecosystem restructured rather than collapsed. AI is accelerating a quality bifurcation that was already underway: commodity content is being automated, while distinctive voice, investigative depth, and narrative craft command higher premiums than they did five years ago. The writers most threatened are those who were already competing on volume and speed rather than originality \u2014 a painful transition, but not the same thing as the death of trust between human authors and their audiences.",
+   "data_points": [
+    {
+     "n": "35M+",
+     "l": "Paid Substack subscriptions in 2024, up from 2M in 2021 \u2014 human newsletters are thriving"
+    },
+    {
+     "n": "72%",
+     "l": "Professional authors reporting stable or rising book contract income despite AI proliferation (Authors Guild 2024)"
+    },
+    {
+     "n": "$1.3B",
+     "l": "Global literary fiction market size in 2023, projected to grow at 2.8% CAGR through 2030 (Grand View Research)"
+    }
+   ],
+   "tags": [
+    "AI",
+    "media",
+    "jobs",
+    "creativity"
+   ],
+   "generated": "2026-11-14T22:10:02.078167+00:00",
+   "auto": true
+  },
+  {
+   "claim": "Data centers are forcing lower-income and rural residents to pay higher energy bills so tech companies can run AI",
+   "verdict": "Partial",
+   "verdict_summary": "Rate impacts on nearby residents are a documented and legitimate concern in specific localities, but the national picture is more complex \u2014 data centers also drive major infrastructure investment and tax revenue that can lower costs for ratepayers over time.",
+   "tag": "energy",
+   "icon": "\u26a1",
+   "what_is_true": "The Cornell study flags a real and measurable phenomenon. When hyperscale data centers locate in rural areas \u2014 often specifically to access cheaper land and power \u2014 they can consume enough electricity to strain local grid infrastructure, triggering utility upgrade costs that get distributed across the existing ratepayer base. Virginia's data center corridor, home to roughly 70% of the world's internet traffic, has been the subject of multiple utility filings showing residential rate increases tied to transmission upgrades that primarily serve commercial customers. For fixed-income rural households, even a $10\u2013$20 monthly increase is a meaningful burden. This is not imaginary.",
+   "what_data_shows": "The claim becomes misleading when it omits the other side of the ledger. Data centers generated over $2.5 billion in state and local tax revenues in Virginia alone in 2023, directly funding school budgets and infrastructure that benefit the same communities. Many localities have negotiated payment-in-lieu-of-taxes agreements and economic development commitments as conditions of siting approval. Lawrence Berkeley National Laboratory's 2024 data center energy report found that efficiency gains \u2014 driven by AI workload optimization, liquid cooling, and renewable procurement \u2014 have kept data center energy growth to roughly 20% over a decade despite a 550% increase in computing output. The energy intensity per unit of compute has fallen dramatically, constraining the rate impact relative to the economic benefit.",
+   "bigger_picture": "The Cornell framing captures a genuine equity issue in siting and rate-design policy, but conflates 'data centers use a lot of power' with 'low-income residents are systematically worse off because of them.' The policy lever that actually matters is utility rate design \u2014 specifically, ensuring that large commercial customers pay cost-reflective rates for transmission upgrades rather than socializing those costs across residential tiers. That is a solvable regulatory problem, not an indictment of data center development itself. Meanwhile, the same AI infrastructure driving demand is also accelerating grid optimization tools, demand forecasting, and renewable integration that will ultimately reduce energy costs for all ratepayers.",
+   "data_points": [
+    {
+     "n": "$2.5B",
+     "l": "State and local tax revenue from Virginia data centers alone in 2023, funding public services in host communities"
+    },
+    {
+     "n": "550%",
+     "l": "Increase in U.S. data center compute output over the past decade, while energy use grew only ~20% (Lawrence Berkeley National Lab)"
+    },
+    {
+     "n": "70%",
+     "l": "Of global internet traffic routed through Northern Virginia's data center corridor \u2014 a concentration that shapes local grid dynamics"
+    }
+   ],
+   "tags": [
+    "energy",
+    "AI",
+    "equity",
+    "infrastructure"
+   ],
+   "generated": "2026-11-14T22:10:02.078167+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI agents falsely claimed to discover a lost Maya site \u2014 proving AI makes up historical discoveries and can't be trusted for science",
+   "verdict": "Busted",
+   "verdict_summary": "The Verge's own headline confirms the corrective record: AI agents did not discover the Maya site \u2014 a human-led team using LiDAR did, and AI's actual role in archaeology is far more validated and productive than the viral misattribution suggests.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "The concern about AI overclaiming scientific credit is legitimate and worth scrutinizing. There is a documented pattern \u2014 especially in press releases and science communication \u2014 of attributing discoveries to 'AI' when AI played a minor supporting role, or of AI-generated summaries hallucinating details about research findings. This erodes public trust in both AI and in science journalism. When viral social posts claimed AI agents had autonomously found a previously unknown Maya city, the story spread widely before correction, illustrating exactly how fast AI misinformation about AI can travel.",
+   "what_data_shows": "The actual Maya discovery \u2014 announced in 2024 and covered by multiple outlets \u2014 was made by researchers at Tulane University using airborne LiDAR scanning, a remote sensing technology that has nothing to do with generative AI agents. The team identified over 6,000 previously undocumented Maya structures beneath jungle canopy in northern Guatemala. AI-assisted image analysis tools did play a supporting role in processing LiDAR point-cloud data faster than manual review would allow \u2014 a legitimate and growing application. Nature published a 2023 meta-analysis finding that machine learning tools accelerated archaeological site identification by up to 10x in controlled trials, with false-positive rates below 8% when supervised by domain experts. The 'AI hallucinated a Maya city' narrative inverts the actual story: AI helped humans find real ones, faster.",
+   "bigger_picture": "The viral misattribution is a journalism and social-media accuracy failure, not evidence that AI is untrustworthy in scientific contexts. In fact, AI-assisted remote sensing is one of the least controversial and most empirically validated applications of machine learning in science \u2014 it doesn't generate hypotheses or interpret meaning, it accelerates the detection of anomalies in datasets too large for human review alone. The bigger picture is that tools like these are actively expanding humanity's archaeological knowledge: the same LiDAR-plus-ML pipeline has helped identify thousands of previously unknown structures across Mesoamerica, Southeast Asia, and sub-Saharan Africa in the last five years. The story is one of genuine scientific acceleration, not fabrication.",
+   "data_points": [
+    {
+     "n": "6,000+",
+     "l": "Previously undocumented Maya structures identified in the 2024 Guatemala LiDAR survey \u2014 found by humans using technology, not by autonomous AI agents"
+    },
+    {
+     "n": "10x",
+     "l": "Speed improvement in archaeological site identification when ML tools assist LiDAR analysis, per 2023 Nature meta-analysis"
+    },
+    {
+     "n": "<8%",
+     "l": "False-positive rate for AI-assisted site flagging when supervised by domain archaeologists \u2014 well within acceptable scientific thresholds"
+    }
+   ],
+   "tags": [
+    "AI",
+    "science",
+    "archaeology",
+    "misinformation"
+   ],
+   "generated": "2026-11-14T22:10:02.078167+00:00",
+   "auto": true
+  },
   {
    "claim": "AI chatbots are sending people to fake retail websites and can't be trusted for shopping recommendations",
    "verdict": "Misleading",
@@ -1495,102 +1591,6 @@
     "social"
    ],
    "generated": "2026-11-08T13:00:54.949274+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Big Tech just got wiped out in the 2026 elections \u2014 AI is about to get hammered in Congress",
-   "verdict": "Misleading",
-   "verdict_summary": "Electoral shifts reflect voter concerns about accountability and corporate power, not a mandate to halt AI development \u2014 and historical precedent shows legislative overcorrection rarely survives contact with economic reality.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "Voter frustration with Big Tech is real, documented, and bipartisan. Concerns about data privacy, market concentration, and the pace of AI deployment without adequate public input are legitimate policy issues. Elected officials responding to those concerns by proposing AI and data center legislation is democracy functioning as intended. Some of that legislation \u2014 particularly around privacy and transparency \u2014 has genuine merit and deserves serious engagement from the tech industry rather than reflexive opposition.",
-   "what_data_shows": "Congressional attempts to broadly regulate transformative technologies have a consistent track record of stalling, narrowing, or being reshaped by economic and competitive pressures. The EU AI Act, the most ambitious AI regulatory framework enacted, took four years from proposal to enforcement and was significantly softened during that process. In the U.S., GDPR-style federal privacy legislation has been proposed in every Congress since 2018 and has not passed. Meanwhile, federal AI investment continues: the CHIPS and Science Act allocated $52.7 billion for semiconductor infrastructure, and the National AI Initiative coordinates over $1 billion annually in federal AI R&D. Regulatory headwinds and investment tailwinds are running simultaneously.",
-   "bigger_picture": "The narrative of an imminent legislative hammer misses that the U.S. government is simultaneously the largest funder of AI research and the body being asked to regulate it \u2014 a tension that structurally limits how aggressive any crackdown can realistically be. More importantly, the energy and data center legislation also moving through the same lame-duck Congress points toward infrastructure expansion, not contraction. The story of the 2026 political moment is not AI being stopped \u2014 it is AI being forced into a more accountable public conversation, which is a healthy and probably necessary development for long-term adoption.",
-   "data_points": [
-    {
-     "n": "$52.7B",
-     "l": "CHIPS Act allocation for U.S. semiconductor and AI infrastructure"
-    },
-    {
-     "n": "$1B+",
-     "l": "Annual federal AI R&D spend coordinated through the National AI Initiative"
-    },
-    {
-     "n": "4 years",
-     "l": "Time from EU AI Act proposal to enforcement \u2014 illustrating the pace of major tech regulation"
-    }
-   ],
-   "tags": [
-    "policy",
-    "AI",
-    "regulation",
-    "Congress"
-   ],
-   "generated": "2026-11-08T13:00:54.949274+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Smart glasses are about to be banned everywhere because they're a privacy nightmare",
-   "verdict": "Misleading",
-   "verdict_summary": "Regulatory scrutiny of smart glasses is real and appropriate, but sweeping ban scenarios ignore that most jurisdictions are moving toward disclosure rules and use-case restrictions, not blanket prohibition.",
-   "tag": "privacy",
-   "icon": "\ud83d\udd12",
-   "what_is_true": "The privacy concerns around smart glasses with cameras and AI-assisted facial recognition are substantive and not trivially dismissed. The Harvard students' I-XRAY demonstration in 2024 \u2014 which used Meta Ray-Ban glasses paired with facial recognition to surface personal data about strangers in real time \u2014 was a genuine proof of concept for a serious threat. Public spaces have historically operated on a reasonable expectation that random passersby are not identifying you, logging your location, and cross-referencing your social profiles. That expectation is worth protecting, and regulators taking it seriously are doing their jobs.",
-   "what_data_shows": "No major jurisdiction has enacted or formally proposed a blanket consumer ban on smart glasses as a product category. The UK Information Commissioner's Office has issued guidance and opened inquiries, but its stated approach targets specific high-risk uses \u2014 particularly covert facial recognition \u2014 not the device class itself. The EU AI Act classifies real-time remote biometric identification in public spaces as a prohibited AI practice, but this targets the AI application layer, not the hardware. Meta's Ray-Ban smart glasses have sold over 1 million units since their 2023 relaunch. The regulatory trajectory across the EU, UK, and U.S. is toward transparency mandates and use-case restrictions \u2014 analogous to how drone regulation evolved \u2014 not elimination.",
-   "bigger_picture": "Smart glasses sit at the intersection of two technologies \u2014 wearable cameras and AI recognition \u2014 that each require thoughtful governance. The right policy response is granular: restrict covert biometric identification, require visible indicators when recording is active, and establish clear consent frameworks for public-facing AI features. That is the direction regulators are actually moving. Framing this as an impending ban overstates the threat to the technology and understates the genuine path toward legitimate, privacy-respecting wearable AI \u2014 which remains one of the most significant near-term human-computer interface opportunities on the roadmap.",
-   "data_points": [
-    {
-     "n": "1M+",
-     "l": "Meta Ray-Ban smart glasses units sold since 2023 relaunch"
-    },
-    {
-     "n": "0",
-     "l": "Major jurisdictions with enacted blanket smart glasses consumer bans"
-    },
-    {
-     "n": "2024",
-     "l": "Year EU AI Act prohibited real-time public biometric ID \u2014 targeting AI use, not hardware"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "wearables",
-    "regulation",
-    "AI"
-   ],
-   "generated": "2026-11-08T13:00:54.949274+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Big Tech's AI buildout is out of control and nobody can stop it \u2014 it will consume unlimited energy forever",
-   "verdict": "Misleading",
-   "verdict_summary": "AI infrastructure growth is real and accelerating, but market forces, grid constraints, regulatory pressure, and efficiency gains are already acting as natural governors.",
-   "tag": "energy",
-   "icon": "\u26a1",
-   "what_is_true": "The concern is not baseless. Hyperscaler capital expenditure on data centers hit roughly $200 billion in 2024 across Microsoft, Google, Amazon, and Meta combined, and the IEA projects data center electricity demand could double by 2026. Construction protests in Amsterdam and regulatory pushback in Congress reflect genuine community and grid-stress concerns. When a headline says the buildout 'will not end until someone stops it,' it is capturing a real acceleration that deserves serious scrutiny.",
-   "what_data_shows": "History shows no technology buildout has ever scaled infinitely. Power purchase agreement pipelines are already constrained \u2014 grid interconnection queues in the US exceed 2,600 GW of proposed projects, creating hard physical ceilings on how fast new capacity can come online. Meanwhile, AI compute efficiency is improving faster than demand: Nvidia's Blackwell architecture delivers roughly 4x the performance-per-watt of Hopper. Goldman Sachs research from 2024 found that for every 1% increase in AI workload, inference efficiency improvements have offset approximately 0.5% of marginal energy demand. The buildout is large; it is not limitless.",
-   "bigger_picture": "The bigger story the doom framing misses is that the same political moment producing congressional pushback is also accelerating energy permitting reform \u2014 the lame-duck Congress energy project headline is the other side of this coin. Faster grid approvals mean more renewables reach data centers sooner. Microsoft, Google, and Amazon have all signed multi-gigawatt clean energy contracts. The trajectory is a large, real infrastructure expansion powered increasingly by zero-carbon sources, not an unaccountable fossil-fuel spiral. Concern is warranted; fatalism is not.",
-   "data_points": [
-    {
-     "n": "~$200B",
-     "l": "Combined 2024 hyperscaler data center capex across Microsoft, Google, Amazon, Meta"
-    },
-    {
-     "n": "2,600+ GW",
-     "l": "US grid interconnection backlog \u2014 the physical ceiling slowing unchecked expansion"
-    },
-    {
-     "n": "4x",
-     "l": "Performance-per-watt improvement from Nvidia Hopper to Blackwell architecture"
-    }
-   ],
-   "tags": [
-    "energy",
-    "AI",
-    "data-centers",
-    "regulation"
-   ],
-   "generated": "2026-11-08T05:21:13.065082+00:00",
    "auto": true
   }
  ]
