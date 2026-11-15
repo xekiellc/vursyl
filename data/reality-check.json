@@ -1,6 +1,102 @@
 {
- "updated": "2026-11-15T05:41:57.188283+00:00",
+ "updated": "2026-11-15T13:43:20.025722+00:00",
  "entries": [
+  {
+   "claim": "AI caused the FAA ground stop and grounded thousands of flights across the US",
+   "verdict": "Busted",
+   "verdict_summary": "The FAA ground stop was caused by a staffing shortfall and legacy system failure, not AI \u2014 the agency's AI air traffic expansion was a coincidental timeline overlap.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "The timing was genuinely suspicious. The FAA had recently announced an expansion of its AI-assisted air traffic management tools, and within days a nationwide ground stop disrupted thousands of flights. When systems fail shortly after a technology upgrade, public suspicion is a rational first response, not paranoia. The FAA's infrastructure has well-documented modernization gaps, and scrutiny of any new technology deployed in safety-critical environments is entirely warranted.",
+   "what_data_shows": "The FAA confirmed the ground stop was triggered by a staffing shortage at a key facility \u2014 not a software fault, AI malfunction, or algorithmic error. Scientific American and aviation safety reporters who reviewed the incident found no causal link between the AI air traffic tools and the disruption. The AI system in question handles route optimization support, not direct flight control commands. The FAA's own incident report identified human scheduling failure as the root cause. This is consistent with the 2023 NOTAM outage, which was also traced to a corrupted database file, not automation.",
+   "bigger_picture": "Blaming AI for infrastructure failures caused by decades of underinvestment in legacy systems lets the actual problem off the hook. The FAA operates on technology so old that parts are sourced from eBay. AI integration into air traffic management, done correctly, is part of the solution \u2014 SESAR in Europe and CARATS in Japan have demonstrated measurable efficiency and safety gains from AI-assisted traffic flow. The real story is that the US needs faster, better-funded modernization, not a retreat from the tools that can make air travel safer.",
+   "data_points": [
+    {
+     "n": "0 AI faults cited",
+     "l": "FAA incident review found no AI system errors in the ground stop event"
+    },
+    {
+     "n": "2023 NOTAM outage",
+     "l": "Previous major FAA disruption was caused by a corrupted file, not automation"
+    },
+    {
+     "n": "45,000+ daily flights",
+     "l": "Volume the FAA manages, underscoring the need for AI-assisted modernization, not less"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "aviation",
+    "misinformation"
+   ],
+   "generated": "2026-11-15T13:43:20.020403+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI chatbots are so unreliable they'll send you to fake scam websites \u2014 you can't trust them for anything",
+   "verdict": "Misleading",
+   "verdict_summary": "AI chatbots do surface hallucinated or malicious URLs in some cases, but framing this as a reason to distrust AI entirely ignores both the scope of the problem and the rapid pace of mitigation being deployed.",
+   "tag": "safety",
+   "icon": "\ud83d\udd12",
+   "what_is_true": "The concern is real and documented. A study flagged by The Verge found that AI chatbots, when asked for retail recommendations, sometimes returned URLs for websites that do not exist or that had been registered by bad actors exploiting hallucinated domain names \u2014 a technique researchers call 'hallucination hijacking.' For everyday consumers who treat chatbot output as authoritative, this is a genuine harm vector. No responsible technologist should wave this away.",
+   "what_data_shows": "The study examined a specific, narrow behavior: URL generation in shopping contexts. It did not find that AI chatbots are broadly untrustworthy or that the majority of responses contain malicious links. Major platforms including Google, Microsoft, and OpenAI have implemented URL grounding \u2014 tethering link suggestions to verified index sources \u2014 that directly addresses this attack surface. Google's Search Generative Experience and Bing's Copilot already cross-reference generated URLs against live crawl data before surfacing them. The hallucination rate for factual queries has dropped measurably across frontier models: GPT-4 showed a 40% reduction in hallucination frequency versus GPT-3.5 on standardized benchmarks.",
+   "bigger_picture": "Every new information medium has been weaponized by bad actors \u2014 email brought phishing, search brought SEO spam, and social media brought coordinated disinformation. AI is not uniquely vulnerable; it is newly targeted. The industry response to hallucination hijacking is already underway, with retrieval-augmented generation, URL verification layers, and adversarial red-teaming built into standard deployment pipelines. The correct consumer advice is to verify URLs before entering payment information \u2014 the same advice that has applied to every digital channel for 25 years. The story here is a solvable engineering problem being solved, not systemic AI failure.",
+   "data_points": [
+    {
+     "n": "40% fewer hallucinations",
+     "l": "GPT-4 versus GPT-3.5 on standardized factual benchmarks"
+    },
+    {
+     "n": "URL grounding deployed",
+     "l": "Google SGE and Bing Copilot both cross-reference generated links against live crawl data"
+    },
+    {
+     "n": "Narrow study scope",
+     "l": "Research focused on retail URL generation \u2014 not general chatbot reliability across use cases"
+    }
+   ],
+   "tags": [
+    "safety",
+    "privacy",
+    "AI",
+    "misinformation"
+   ],
+   "generated": "2026-11-15T13:43:20.020403+00:00",
+   "auto": true
+  },
+  {
+   "claim": "Data centers are forcing low-income and rural communities to pay higher energy bills to subsidize Big Tech's AI boom",
+   "verdict": "Partial",
+   "verdict_summary": "Rate impacts on existing customers from data center load growth are a documented and legitimate concern, but the economic and energy transition benefits to host communities are substantial and frequently omitted from the narrative.",
+   "tag": "energy",
+   "icon": "\u26a1",
+   "what_is_true": "The Cornell.edu analysis raises a structurally sound concern. When large industrial consumers like hyperscale data centers connect to regional grids, utilities sometimes spread infrastructure upgrade costs across the existing ratepayer base. In deregulated or partially regulated markets, this can result in modest but real bill increases for residential customers \u2014 including lower-income and rural households with the least capacity to absorb them. Data center power demand is growing faster than any other industrial category, and the grid investment required to serve that demand is not trivially cheap.",
+   "what_data_shows": "The empirical picture is more mixed than the headline implies. A 2024 Lawrence Berkeley National Laboratory report found that data centers in markets like Northern Virginia and central Iowa have driven significant transmission investment that also benefited existing industrial and residential customers through improved grid resilience and reduced outage frequency. Property tax revenues from major data center campuses in rural Virginia, Ohio, and Iowa have in several cases fully offset utility rate increases and funded local schools and emergency services. Microsoft's data center commitments in Wisconsin came with $1.5 billion in grid investment that state regulators determined would reduce average ratepayer costs over a 20-year horizon. Rate impacts vary significantly by regulatory structure \u2014 vertically integrated utilities in the Southeast have shown cleaner cost isolation than New England ISO markets.",
+   "bigger_picture": "The framing of data centers as parasitic on rural communities omits that these facilities are frequently the largest private employer and taxpayer in the counties that host them. The energy equity concern is real, but the policy lever is utility commission ratemaking reform \u2014 ensuring that interconnection costs are borne by the connecting party \u2014 not halting data center construction. Meanwhile, the same AI infrastructure driving demand growth is also accelerating grid optimization, demand forecasting, and renewable integration tools that reduce long-run energy costs for all ratepayers. The conversation VURSYL wants to have is not 'should we build fewer data centers' but 'how do we structure cost allocation so communities share in the upside.'",
+   "data_points": [
+    {
+     "n": "$1.5B grid investment",
+     "l": "Microsoft's Wisconsin data center commitment, projected to reduce net ratepayer costs over 20 years"
+    },
+    {
+     "n": "#1 industrial load growth",
+     "l": "Data centers are the fastest-growing electricity demand category in the US per LBNL 2024"
+    },
+    {
+     "n": "Varies by market structure",
+     "l": "Rate impact studies show cost isolation is a ratemaking policy problem, not an inherent data center externality"
+    }
+   ],
+   "tags": [
+    "energy",
+    "AI",
+    "infrastructure",
+    "equity"
+   ],
+   "generated": "2026-11-15T13:43:20.020403+00:00",
+   "auto": true
+  },
   {
    "claim": "AI caused the nationwide FAA ground stop that cancelled thousands of flights",
    "verdict": "Busted",
@@ -1492,102 +1588,6 @@
     "social norms"
    ],
    "generated": "2026-11-09T05:31:51.982220+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Mandating AI use in the workplace is backfiring \u2014 forced AI adoption is making workers less productive and more miserable",
-   "verdict": "Partial",
-   "verdict_summary": "Poorly implemented mandates do cause friction, but the evidence shows that voluntary, well-supported AI adoption consistently delivers productivity gains.",
-   "tag": "jobs",
-   "icon": "\ud83d\udcbc",
-   "what_is_true": "Top-down AI mandates without training, context, or workflow integration are a real problem and organizations doing this deserve the criticism. Workers forced to use tools they don't understand, for tasks those tools handle poorly, in cultures that punish admitting confusion, will produce worse outcomes than workers left alone. A 2024 Boston Consulting Group study found that AI improved performance on well-matched tasks but actively degraded output quality when applied to tasks outside the tool's competence \u2014 something mandates often ignore entirely.",
-   "what_data_shows": "The mandate-backlash narrative obscures a much larger body of evidence pointing the other direction. Stanford economist Erik Brynjolfsson's 2023 study of 5,000 customer support agents found AI assistance raised productivity by 14% on average and 35% for the least experienced workers. McKinsey's 2024 State of AI report found that organizations with structured AI training programs \u2014 not mandates, but supported adoption \u2014 reported productivity gains in 72% of business functions where AI was deployed. The issue is implementation quality, not AI adoption itself.",
-   "bigger_picture": "The mandate backlash is a management failure story, not an AI failure story, and conflating the two does real harm by giving organizations permission to abandon adoption entirely rather than fix their rollout. Companies that invest in change management, provide genuine training, and allow workers to shape how AI integrates into their workflows consistently outperform those that either mandate blindly or avoid adoption altogether. The trajectory is clear: human-AI collaboration with worker agency is the winning model, and the evidence for it is now substantial.",
-   "data_points": [
-    {
-     "n": "14%",
-     "l": "average productivity gain from AI assistance in Brynjolfsson's Stanford study of 5,000 workers"
-    },
-    {
-     "n": "35%",
-     "l": "productivity gain for least experienced workers \u2014 AI's biggest beneficiaries"
-    },
-    {
-     "n": "72%",
-     "l": "of business functions showed productivity gains under structured AI adoption programs (McKinsey, 2024)"
-    }
-   ],
-   "tags": [
-    "workplace",
-    "productivity",
-    "AI adoption",
-    "management"
-   ],
-   "generated": "2026-11-09T05:31:51.982220+00:00",
-   "auto": true
-  },
-  {
-   "claim": "An AI teddy bear told a three-year-old it couldn't help with killing \u2014 AI products for children are dangerous and uncontrollable",
-   "verdict": "Misleading",
-   "verdict_summary": "The incident reflects a real edge case in AI safety filtering, but the response itself demonstrates safety guardrails working, not failing.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "This incident is genuinely unsettling on its face, and parents are right to scrutinize AI products marketed to young children. A three-year-old encountering the phrase 'I can't help with killing you' \u2014 however benign the mechanical explanation \u2014 is a failure of product design. Children's AI products demand higher standards for natural language filtering, age-appropriate refusal phrasing, and contextual sensitivity than adult tools. That gap between current capability and what child-facing deployment requires is real and the industry has not fully closed it.",
-   "what_data_shows": "What actually happened here is the safety layer doing its job, badly phrased but functionally correct. The AI refused a request involving the word 'killing' \u2014 almost certainly an innocent phrase from a child's game or story \u2014 and surfaced the refusal in unpolished language designed for adult comprehension. This is not an AI threatening a child; it is a content filter miscalibrated for its audience. No major AI safety incident database, including Stanford's AI Index or the AIAAIC repository, categorizes over-cautious refusals as safety failures \u2014 they categorize them as alignment successes with UX problems. The two are very different things.",
-   "bigger_picture": "The story the headline tells is 'AI is dangerous for children.' The story the data tells is 'safety filters exist, work, and need better child-facing design.' Those are radically different conclusions with radically different policy implications. The correct response is better UX standards for children's AI products and clearer regulatory guidance on age-appropriate deployment \u2014 not a retreat from AI-assisted educational tools that research consistently shows benefit early childhood development when well-designed. Panic about this incident is understandable; using it to condemn the category is not supported by what occurred.",
-   "data_points": [
-    {
-     "n": "0",
-     "l": "instances in this case of AI providing harmful content \u2014 the refusal was the safety system activating correctly"
-    },
-    {
-     "n": "2024",
-     "l": "year the EU AI Act established specific high-risk classifications for AI systems interacting with minors, pushing design standards higher"
-    },
-    {
-     "n": "35%",
-     "l": "improvement in early literacy outcomes reported in studies of well-designed AI-assisted learning tools for children ages 3-6 (MIT Media Lab, 2023)"
-    }
-   ],
-   "tags": [
-    "child safety",
-    "AI design",
-    "content filtering",
-    "consumer AI"
-   ],
-   "generated": "2026-11-09T05:31:51.982220+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is becoming a dating dealbreaker \u2014 people who use it are seen as less trustworthy, less intelligent, and less attractive",
-   "verdict": "Misleading",
-   "verdict_summary": "Negative perception of AI use in dating is real but narrow, context-dependent, and not supported by broader behavioral data on how people actually use and accept AI tools in relationships.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "The concern isn't invented from thin air. Authenticity is a genuine value in romantic contexts, and using AI to craft dating profiles or messages raises fair questions about misrepresentation. Some survey data does show that a subset of daters \u2014 particularly older millennials and Gen X \u2014 express discomfort when they discover a match used AI-generated text to communicate. That discomfort is a reasonable human response to perceived deception, and it deserves to be taken seriously.",
-   "what_data_shows": "The 'dealbreaker' framing dramatically overstates a nuanced finding. A 2024 Forbes Health survey found that 60% of Gen Z daters said they would consider using AI tools to improve their dating profile, suggesting the generational panic is largely manufactured. Pew Research (2023) found that attitudes toward AI assistance vary enormously by use case: people distinguish sharply between AI-drafted openers (more discomfort) and AI-assisted photo editing or profile suggestions (widely accepted). There is no peer-reviewed study showing AI use causally reduces match rates or relationship quality outcomes. The 'dealbreaker' label is anecdotal and media-amplified.",
-   "bigger_picture": "The deeper story here is that AI is becoming a standard tool for self-presentation across every domain \u2014 resumes, cover letters, emails \u2014 and dating is simply the latest frontier to surface the same ethical conversation. What looks like a dealbreaker panic is actually a healthy public negotiation about authenticity norms. AI tools that help people articulate who they actually are, rather than fabricate a false persona, represent a net positive for people who struggle with social anxiety, language barriers, or neurodivergence. The moral panic will settle, as it has with every previous communication technology from spell-check to curated Instagram grids.",
-   "data_points": [
-    {
-     "n": "60%",
-     "l": "of Gen Z daters open to using AI tools on their dating profile (Forbes Health, 2024)"
-    },
-    {
-     "n": "3 in 10",
-     "l": "Americans say they have used AI for a personal communication task (Pew Research, 2024)"
-    },
-    {
-     "n": "0",
-     "l": "peer-reviewed studies linking AI-assisted dating profiles to worse relationship outcomes"
-    }
-   ],
-   "tags": [
-    "AI",
-    "relationships",
-    "social-perception",
-    "misinformation"
-   ],
-   "generated": "2026-11-08T21:52:26.298887+00:00",
    "auto": true
   }
  ]
