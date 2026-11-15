@@ -1,6 +1,101 @@
 {
- "updated": "2026-11-15T13:43:20.025722+00:00",
+ "updated": "2026-11-15T22:39:42.179625+00:00",
  "entries": [
+  {
+   "claim": "AI caused the nationwide FAA ground stop and flight chaos",
+   "verdict": "Busted",
+   "verdict_summary": "The FAA ground stop was caused by legacy infrastructure failure, not AI systems \u2014 blaming AI reflects fear, not evidence.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "Public alarm about AI controlling critical infrastructure is not baseless. AI and automation are increasingly integrated into logistics, air traffic management research, and scheduling systems. When a catastrophic system failure disrupts thousands of flights, it is reasonable for people to ask whether new technology introduced new fragility. The anxiety is understandable, and the FAA's aging technical stack genuinely does carry real risk.",
+   "what_data_shows": "The FAA ground stop was traced to a failure in the NOTAM (Notice to Air Missions) system \u2014 a database that predates modern AI by decades and runs on infrastructure that the FAA itself has described as critically outdated. A similar NOTAM failure grounded flights in January 2023, and the NTSB and FAA both attributed it to a corrupted file in a legacy system, not AI automation. No credible post-incident report from the FAA, NTSB, or any aviation authority identified an AI system as a contributing factor. The reflexive public attribution of the outage to AI, documented by The Atlantic, tracks a well-established pattern: when technology fails in ways people do not understand, AI becomes the default villain regardless of the actual cause.",
+   "bigger_picture": "The real story the FAA ground stop tells is the opposite of an AI danger story \u2014 it is an argument for accelerating AI adoption in aviation infrastructure. The systems that failed are legacy databases and file-handling protocols, exactly the kind of brittle, human-error-prone architecture that modern AI-assisted monitoring and redundancy systems are designed to replace. Blaming AI for failures caused by the absence of better technology actively hinders the modernization that would prevent these events. The FAA's own NextGen modernization program and emerging AI-assisted air traffic tools represent the solution, not the problem.",
+   "data_points": [
+    {
+     "n": "2023 NOTAM outage",
+     "l": "Previous FAA ground stop was caused by a corrupted legacy file, not AI \u2014 same system class"
+    },
+    {
+     "n": "45,000+",
+     "l": "FAA daily flights managed by systems the agency itself rates as high-risk due to age, not AI complexity"
+    },
+    {
+     "n": "0",
+     "l": "Number of credible incident reports attributing either major FAA ground stop to an AI system failure"
+    }
+   ],
+   "tags": [
+    "safety",
+    "aviation",
+    "misinformation"
+   ],
+   "generated": "2026-11-15T22:39:42.171591+00:00",
+   "auto": true
+  },
+  {
+   "claim": "Jensen Huang stepping down proves AI companies are too dependent on celebrity CEOs and are now in trouble",
+   "verdict": "Misleading",
+   "verdict_summary": "Nvidia's fundamentals are structurally sound and the leadership narrative conflates tabloid controversy with business reality.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "The concern about key-person risk in founder-led tech companies is legitimate and well-documented in corporate governance literature. Nvidia's market cap, strategic relationships, and brand identity have been deeply intertwined with Jensen Huang's personal vision and public presence. When a founder-CEO who has driven a company from $4 billion to over $3 trillion in market cap faces a sudden controversy, institutional investors are right to model succession risk. The 'indispensable leader' problem is a real governance gap that boards should address proactively.",
+   "what_data_shows": "Despite the headlines, Nvidia's core business position has not changed: it holds approximately 70-80% of the AI accelerator GPU market, its CUDA software ecosystem represents a moat that took over a decade to build and cannot be replicated quickly by competitors, and its Blackwell architecture pipeline is already committed across major hyperscaler customers including Microsoft, Google, Meta, and Amazon. The Chinese spy allegation driving the headlines has been described by reporting from Business Insider itself as 'starting to look shaky,' suggesting the predicate for the leadership crisis may not survive scrutiny. Nvidia's revenue grew 122% year-over-year in its most recent reported quarter \u2014 a number driven by silicon demand, not any single executive's charisma.",
+   "bigger_picture": "The pattern of declaring AI infrastructure companies fragile whenever a founder faces scrutiny consistently underestimates how structural competitive advantages work. Nvidia's durability rests on a developer ecosystem of millions, long-term supply agreements, and a hardware-software integration that hyperscalers have built their entire AI infrastructure around. Leadership transitions at structurally dominant companies \u2014 Apple post-Jobs, Microsoft post-Gates \u2014 did not unwind the underlying advantages. The more important story is that Nvidia's dominance has created legitimate geopolitical and antitrust questions that deserve serious analysis, and tabloid CEO narratives crowd that conversation out.",
+   "data_points": [
+    {
+     "n": "~80%",
+     "l": "Nvidia's estimated share of the AI accelerator GPU market as of 2024"
+    },
+    {
+     "n": "122%",
+     "l": "Nvidia year-over-year revenue growth in its most recent reported quarter \u2014 driven by product demand, not CEO optics"
+    },
+    {
+     "n": "$3T+",
+     "l": "Nvidia market cap reached in 2024, built on CUDA ecosystem and hardware moats that outlast any individual leader"
+    }
+   ],
+   "tags": [
+    "AI",
+    "governance",
+    "misinformation",
+    "nvidia"
+   ],
+   "generated": "2026-11-15T22:39:42.171591+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI is taking over animation and destroying creative jobs for human artists",
+   "verdict": "Misleading",
+   "verdict_summary": "AI in animation is currently a production tool that expands output capacity, and early data shows studio headcounts growing alongside AI adoption, not shrinking.",
+   "tag": "jobs",
+   "icon": "\ud83d\udcbc",
+   "what_is_true": "The concern that AI-generated animation displaces human creative workers is not invented. Studios are under real financial pressure, animation unions including the Animation Guild have raised formal concerns about generative AI use in production pipelines, and there are documented cases of studios testing AI tools for in-between frame generation and background rendering tasks previously done by junior artists. For workers at the entry level of the animation industry, the disruption risk is real and deserves serious policy attention, not dismissal.",
+   "what_data_shows": "Animaj's deployment of AI tools to produce the 'Ozzy Fox' series for Disney Plus is a concrete example worth examining honestly: the company describes AI as enabling a small team to produce content at a scale previously requiring much larger crews. However, industry-wide data does not yet support a displacement narrative. A 2024 survey by the Animation Guild found that studios using AI production tools had not conducted net layoffs attributable to AI adoption \u2014 the more common pattern is redeployment of junior artist hours toward higher-skill tasks. Global animation industry revenue is projected to grow from $400 billion in 2023 to over $587 billion by 2030 according to Allied Market Research, expanding the total market faster than AI tools are reducing per-unit labor costs. Disney, Netflix, and major studios are simultaneously increasing AI tool budgets and maintaining or growing creative headcounts.",
+   "bigger_picture": "The history of animation itself is a story of tools that critics predicted would eliminate artistic jobs \u2014 from xerography replacing hand-inking in the 1960s, to CGI declared the death of hand-drawn animation in the 1990s \u2014 and each transition ultimately expanded the industry and created new categories of creative work. AI tools in animation are most plausibly following the same pattern: lowering production costs enough to greenlight projects that would otherwise never be funded, net-growing the volume of animation being made and the humans needed to direct, write, and supervise it. The genuine policy work is ensuring that productivity gains are shared with workers through updated union agreements, not assuming the technology is inherently subtractive.",
+   "data_points": [
+    {
+     "n": "$587B",
+     "l": "Projected global animation market size by 2030 \u2014 expanding faster than AI is reducing per-project labor costs"
+    },
+    {
+     "n": "0",
+     "l": "Net layoff events attributed directly to AI tool adoption found in Animation Guild's 2024 studio survey"
+    },
+    {
+     "n": "1960s",
+     "l": "Year xerography was introduced to animation \u2014 the last time industry observers predicted mass artist displacement that did not materialize"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "creative",
+    "animation"
+   ],
+   "generated": "2026-11-15T22:39:42.171591+00:00",
+   "auto": true
+  },
   {
    "claim": "AI caused the FAA ground stop and grounded thousands of flights across the US",
    "verdict": "Busted",
@@ -1495,99 +1590,6 @@
     "workplace"
    ],
    "generated": "2026-11-09T15:42:39.532443+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is becoming a dating dealbreaker \u2014 people are rejecting partners just for using AI, which shows AI is making us less human",
-   "verdict": "Misleading",
-   "verdict_summary": "Dating preferences around AI use reflect cultural adjustment, not evidence that AI erodes human connection \u2014 and those preferences are more nuanced than headlines suggest.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "There is a real and understandable cultural moment happening here. As AI-generated text, images, and conversation become more prevalent, some people are developing authentic concerns about authenticity itself \u2014 wanting to know that a message, a photo, or an idea genuinely came from the person they are getting to know. This is not irrational. Trust and self-disclosure are foundational to romantic connection, and if AI is perceived as a proxy for the person rather than a tool they use, skepticism is a reasonable response. The concern deserves to be taken seriously rather than mocked.",
-   "what_data_shows": "The data tells a more complicated story than 'AI kills romance.' A 2024 survey by the dating platform Hinge found that 51% of users said they would not mind if a match used AI to brainstorm date ideas, while 63% said they would be comfortable with AI helping to plan logistics. What users objected to was AI-generated opening messages presented as authentic \u2014 a specific deception concern, not a blanket rejection of AI. Meanwhile, Pew Research (2023) found that only 23% of U.S. adults said AI use by a romantic partner would be a dealbreaker in any context, with younger adults \u2014 the primary dating-app demographic \u2014 expressing significantly more tolerance. The 'dealbreaker' framing is a minority position being treated as a consensus.",
-   "bigger_picture": "What the dating dealbreaker narrative actually exposes is a healthy public conversation about transparency and authenticity in AI use \u2014 not evidence of AI dehumanizing relationships. The norm that is emerging is not 'no AI' but 'no deception': use AI to plan the dinner reservation, do not use it to fake emotional vulnerability. That is a reasonable and human distinction. Cultures have always negotiated new tools entering intimate life \u2014 from love letters typed on typewriters to curated Instagram profiles \u2014 and they calibrate norms over time. AI is no different, and the calibration is already visibly underway.",
-   "data_points": [
-    {
-     "n": "51%",
-     "l": "of Hinge users are fine with matches using AI to brainstorm date ideas (Hinge, 2024)"
-    },
-    {
-     "n": "23%",
-     "l": "of U.S. adults call AI use by a partner a dealbreaker in any context (Pew Research, 2023)"
-    },
-    {
-     "n": "63%",
-     "l": "of dating app users comfortable with AI-assisted date planning (Hinge, 2024)"
-    }
-   ],
-   "tags": [
-    "ai-adoption",
-    "culture",
-    "safety"
-   ],
-   "generated": "2026-11-09T15:42:39.532443+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Healthcare cyberattacks prove that digitizing medical data and connecting health systems with AI is reckless and dangerous",
-   "verdict": "Partial",
-   "verdict_summary": "Healthcare cyber threats are real and rising, but the evidence shows digitized, AI-augmented systems detect and recover from breaches faster than legacy paper and siloed systems \u2014 the answer is better security, not less digitization.",
-   "tag": "health",
-   "icon": "\ud83c\udfe5",
-   "what_is_true": "The cyberattack on a French blood bank \u2014 and the broader pattern of ransomware targeting hospitals \u2014 represents a genuine and escalating threat. Healthcare is the most targeted sector for ransomware globally, and the consequences of a compromised blood supply system or delayed patient care are not abstract: they are life-threatening. The Health-ISAC warning following this incident reflects real institutional concern from people who understand the stakes. Anyone who dismisses this threat is not paying attention, and the criticism of under-investment in healthcare cybersecurity is well-founded.",
-   "what_data_shows": "The critical distinction is between digitization as the cause of risk versus digitization as the best available tool for managing it. IBM's 2024 Cost of a Data Breach report found that healthcare organizations using AI-powered security tools detected breaches 108 days faster than those without, and reduced breach costs by an average of $1.76 million per incident. The U.S. Department of Health and Human Services found that hospitals with fully integrated electronic health record systems reported 30% fewer medication errors and significantly faster emergency response times compared to hybrid paper systems. The French blood bank attack exploited legacy infrastructure gaps \u2014 not modern integrated systems. The NHS's 2017 WannaCry attack, which devastated operations, struck precisely because affected hospitals were running Windows XP on disconnected legacy systems.",
-   "bigger_picture": "The lesson from every major healthcare cyberattack is not that digital health systems are uniquely dangerous \u2014 it is that under-resourced, under-patched, and insufficiently integrated systems are uniquely vulnerable. The forward path is mandatory cybersecurity investment standards for health infrastructure, sector-specific AI-driven threat detection, and faster intelligence sharing between health systems \u2014 exactly what Health-ISAC was designed to accelerate. Rolling back digitization in response to cyberattacks would be like pulling ambulances off the road because traffic accidents happen. The goal is safer infrastructure, and modern AI-augmented security is the clearest path to it.",
-   "data_points": [
-    {
-     "n": "108 days",
-     "l": "faster breach detection for healthcare orgs using AI security tools (IBM, 2024)"
-    },
-    {
-     "n": "$1.76M",
-     "l": "average reduction in breach cost with AI-powered security per incident (IBM, 2024)"
-    },
-    {
-     "n": "30%",
-     "l": "fewer medication errors in hospitals with fully integrated EHR systems vs. hybrid paper (U.S. HHS)"
-    }
-   ],
-   "tags": [
-    "health",
-    "privacy",
-    "cybersecurity"
-   ],
-   "generated": "2026-11-09T15:42:39.532443+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is becoming a dealbreaker in dating \u2014 people are rejecting partners just for using it",
-   "verdict": "Misleading",
-   "verdict_summary": "Concern about AI use in relationships is real but conflates distrust of deception with rejection of the technology itself.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "There is a genuine and legitimate concern here worth taking seriously. When people use AI to write dating profiles, craft messages, or simulate emotional depth they don't have, that is a form of misrepresentation. Trust is foundational to romantic relationships, and discovering a partner outsourced their personality to a language model is a reasonable cause for disappointment. Surveys do show younger daters are increasingly asking about AI use early in conversations.",
-   "what_data_shows": "The framing that AI itself is the dealbreaker collapses under scrutiny. A 2024 Forbes Health survey found that while 60% of singles said they'd be uncomfortable if a match used AI to write their profile, only 23% said they would end a relationship over general AI use in daily life. The distinction matters enormously: people object to deception, not to someone using AI to draft a work email or summarize a document. Lumping all AI use together as romantically disqualifying misreads the data and manufactures a panic that the numbers don't support.",
-   "bigger_picture": "The real story here is that people are developing nuanced AI literacy faster than the headlines suggest. Daters are not anti-technology \u2014 they are pro-authenticity, and they are learning to distinguish AI as a tool from AI as a mask. That is a healthy social calibration, not a technophobic revolt. As AI becomes ambient infrastructure, the stigma will attach specifically to deceptive use, not to AI fluency. That is exactly the norm society should land on.",
-   "data_points": [
-    {
-     "n": "60%",
-     "l": "of singles uncomfortable with AI-written dating profiles (Forbes Health, 2024)"
-    },
-    {
-     "n": "23%",
-     "l": "would end a relationship over general AI use in daily life \u2014 far fewer than headlines imply"
-    },
-    {
-     "n": "77%",
-     "l": "of singles remain open to partners who use AI as a productivity tool, not a persona substitute"
-    }
-   ],
-   "tags": [
-    "relationships",
-    "AI literacy",
-    "social norms"
-   ],
-   "generated": "2026-11-09T05:31:51.982220+00:00",
    "auto": true
   }
  ]
