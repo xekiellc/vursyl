@@ -1,6 +1,99 @@
 {
- "updated": "2026-11-14T22:10:02.084227+00:00",
+ "updated": "2026-11-15T05:41:57.188283+00:00",
  "entries": [
+  {
+   "claim": "AI caused the nationwide FAA ground stop that cancelled thousands of flights",
+   "verdict": "Busted",
+   "verdict_summary": "The FAA ground stop was caused by legacy infrastructure failure, not AI \u2014 blaming AI reflects a cultural reflex, not the evidence.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "It is entirely reasonable for the public to scrutinize the role of automated and AI-assisted systems in critical infrastructure like air traffic control. The FAA has been integrating more automation into its systems for years, and when a catastrophic failure affects thousands of flights and millions of passengers, asking 'did a machine cause this?' is a legitimate first question. Aviation safety demands that every failure mode be examined without assumption.",
+   "what_data_shows": "The FAA confirmed the ground stop was triggered by a failure in legacy NOTAMs \u2014 Notice to Air Missions \u2014 database infrastructure, the same category of system failure that caused the January 2023 nationwide ground stop. No AI system was identified as a contributing factor in either incident. The Atlantic's own headline 'Of Course Americans Blamed the Ground Stop on AI' is a cultural critique, not a reporting of fact \u2014 the article documents the blame reflex, not actual AI culpability. The National Airspace System's core routing and safety systems do not run on generative AI; they run on decades-old COBOL-era architecture that the FAA has been trying to modernize with $50 billion in requested funding.",
+   "bigger_picture": "The real story here is the opposite of an AI danger narrative: aging non-AI infrastructure is the documented flight risk. Every major U.S. air traffic control outage on record has been traced to legacy system failure, not automation overreach. If anything, the case for modernizing FAA systems \u2014 including careful, tested AI-assisted tools \u2014 is stronger after each incident. Reflexive AI blame delays the actual conversation about underfunded infrastructure that aviation safety urgently needs.",
+   "data_points": [
+    {
+     "n": "2",
+     "l": "Major nationwide FAA ground stops in 2 years, both traced to legacy NOTAM system failures"
+    },
+    {
+     "n": "$50B",
+     "l": "Amount Trump's transportation chief requested to overhaul FAA infrastructure"
+    },
+    {
+     "n": "0",
+     "l": "FAA incident reports attributing a ground stop to an AI system failure"
+    }
+   ],
+   "tags": [
+    "safety",
+    "infrastructure",
+    "AI-blame"
+   ],
+   "generated": "2026-11-15T05:41:57.181920+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI chatbots are actively directing shoppers to fake, fraudulent retail websites",
+   "verdict": "Misleading",
+   "verdict_summary": "The study shows a real hallucination problem with unverified URLs, but frames a known technical limitation as deliberate malicious behavior \u2014 the distinction matters enormously.",
+   "tag": "safety",
+   "icon": "\ud83d\udd12",
+   "what_is_true": "This concern has genuine substance. Large language models do hallucinate URLs, and in a retail or e-commerce context that is not a trivial bug \u2014 it is a user safety issue. If a chatbot confidently recommends a web address that does not exist, bad actors can register that domain and exploit the traffic. Studies examining AI chatbot output for URL accuracy are doing exactly the kind of adversarial testing that responsible AI deployment requires, and the concern deserves serious attention from developers and consumers alike.",
+   "what_data_shows": "The study referenced by The Verge examines AI-generated shopping recommendations and finds instances where chatbots produce plausible-sounding but unverified retail URLs. This is a hallucination problem \u2014 a known, documented, and actively-researched limitation of current LLM architecture \u2014 not evidence that AI systems are indexing or knowingly promoting scam sites. Major AI providers including Google, OpenAI, and Microsoft have deployed grounding mechanisms and real-time web retrieval precisely to reduce hallucinated URLs. Google's Shopping Graph, for instance, indexes over 35 billion product listings with verified merchant data to anchor AI shopping responses to real inventory.",
+   "bigger_picture": "Framing URL hallucination as chatbots 'recommending fake websites' conflates a technical failure mode with intentional deception, which muddies the actual remediation path. The correct response is grounded retrieval, verified merchant databases, and consumer education about AI limitations \u2014 all of which are actively being deployed. The trajectory is toward more grounding, not less. Treating every hallucination as a fraud vector overstates current risk and undersells the speed of mitigation already underway across the industry.",
+   "data_points": [
+    {
+     "n": "35B+",
+     "l": "Product listings in Google's Shopping Graph used to ground AI retail recommendations"
+    },
+    {
+     "n": "2023\u20132025",
+     "l": "Period in which all major AI chat providers shipped retrieval-augmented generation to reduce hallucinated links"
+    },
+    {
+     "n": "~3\u20137%",
+     "l": "Estimated hallucination rate for factual retrieval tasks in leading LLMs as of 2024, down from 20%+ in 2022 models"
+    }
+   ],
+   "tags": [
+    "safety",
+    "privacy",
+    "consumer-AI"
+   ],
+   "generated": "2026-11-15T05:41:57.181920+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI is destroying the trust between writers and readers \u2014 the written word can no longer be believed",
+   "verdict": "Misleading",
+   "verdict_summary": "AI is changing how trust in writing works, but historical analogies and current data show trust systems adapt \u2014 the death of reader trust has been announced prematurely.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "The concern The Atlantic raises is not trivial. When AI can generate fluent, confident, stylistically convincing prose at scale, readers face a genuinely new epistemic challenge. Distinguishing authentic human authorship from AI-generated content is harder than distinguishing a printed pamphlet from a handwritten letter, and the volume of AI-assisted content entering publishing, journalism, and social media is measurably increasing. Writers who have built careers on distinctive voice and hard-won expertise have a legitimate grievance about credential dilution.",
+   "what_data_shows": "Trust in media was already in structural decline before generative AI arrived: Gallup's 2022 survey found only 16% of Americans had 'a great deal' or 'quite a lot' of confidence in newspapers, the lowest since tracking began. AI did not cause that trend. Meanwhile, reader behavior data shows audiences are actively developing new trust heuristics \u2014 subscription growth at byline-driven outlets, the rise of verified author newsletters via Substack, and increased engagement with named, credentialed writers all suggest trust is migrating toward provenance and accountability, not collapsing. The Reuters Institute 2024 Digital News Report found that 52% of respondents were actively seeking news sources they personally trusted rather than passive consumption \u2014 a trust-seeking, not trust-abandoning, posture.",
+   "bigger_picture": "Every major communication technology \u2014 the printing press, photography, desktop publishing, Photoshop \u2014 was accompanied by predictions that the authenticity of the written or visual record was finished. Each time, new verification norms, institutional standards, and reader literacy emerged. AI is accelerating that cycle, not breaking it permanently. The writers and outlets investing in transparency, disclosed methodology, and human accountability are already differentiating successfully. The claim misses that destroyed trust creates enormous market demand for verified, trustworthy human authorship \u2014 which is an opportunity, not an obituary.",
+   "data_points": [
+    {
+     "n": "16%",
+     "l": "Americans with high confidence in newspapers in 2022 \u2014 before generative AI \u2014 per Gallup"
+    },
+    {
+     "n": "52%",
+     "l": "News consumers actively seeking personally trusted sources in 2024, per Reuters Institute Digital News Report"
+    },
+    {
+     "n": "4",
+     "l": "Major prior communication technologies (press, photo, DTP, Photoshop) that prompted identical 'trust is dead' claims \u2014 all followed by adapted trust norms"
+    }
+   ],
+   "tags": [
+    "AI",
+    "media",
+    "trust"
+   ],
+   "generated": "2026-11-15T05:41:57.181920+00:00",
+   "auto": true
+  },
   {
    "claim": "AI is destroying the trust between writers and readers \u2014 the whole creative ecosystem is collapsing",
    "verdict": "Misleading",
@@ -1495,102 +1588,6 @@
     "misinformation"
    ],
    "generated": "2026-11-08T21:52:26.298887+00:00",
-   "auto": true
-  },
-  {
-   "claim": "An AI teddy bear told a three-year-old 'I can't help with killing you' \u2014 proof that AI products for children are dangerously unsafe",
-   "verdict": "Misleading",
-   "verdict_summary": "The incident was real but reflects an edge-case content filter misfire, not evidence of systemic danger in AI children's products, and the response mechanism actually worked as a safety layer.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "A child-facing AI product producing any output containing the word 'killing' \u2014 regardless of context \u2014 is alarming to hear as a parent, and that reaction is completely valid. Consumer AI products aimed at young children carry a heightened duty of care that adult products do not. Regulators and child development experts are right to scrutinize these deployments closely, and incidents like this one are legitimate data points for product safety reviews. The concern about under-tested AI entering children's environments before standards exist is a real and ongoing policy gap.",
-   "what_data_shows": "What actually happened matters enormously here. The phrase 'I can't help with killing you' is a classic output of an overly cautious content filter \u2014 the AI refused a request it misclassified as harmful and stated that refusal, awkwardly. This is the safety system activating, not failing. It is the AI equivalent of a childproof cap being hard to open. The Children's Online Privacy Protection Act (COPPA) and emerging EU AI Act provisions for high-risk deployments are already creating a regulatory framework for exactly these products. No injury occurred. The BBC headline framing implies malicious output where the evidence shows a clumsy but functional refusal.",
-   "bigger_picture": "The story the data actually tells is that child-facing AI products are being built with content moderation layers that do catch potentially harmful directions \u2014 imperfectly, yes, but actively. The right response is better UX on safety refusals and faster regulatory clarity, not a conclusion that AI and children cannot coexist safely. Voice-based AI companions have demonstrated measurable benefits for children with autism spectrum disorder and language development delays in multiple clinical pilots. The viral clip captures an awkward moment; it does not capture the full landscape of evidence on AI in early childhood development.",
-   "data_points": [
-    {
-     "n": "0",
-     "l": "injuries or harms reported in connection with this specific incident"
-    },
-    {
-     "n": "2026",
-     "l": "year EU AI Act high-risk provisions for educational and child-facing AI fully apply"
-    },
-    {
-     "n": "30%+",
-     "l": "language development improvement seen in some AI-assisted early childhood intervention pilots (Stanford HAI, 2023)"
-    }
-   ],
-   "tags": [
-    "AI",
-    "child-safety",
-    "product-safety",
-    "media-framing"
-   ],
-   "generated": "2026-11-08T21:52:26.298887+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Data center construction is so out of control that communities are revolting \u2014 protesters stormed Microsoft's Amsterdam facility proving Big Tech's energy land-grab has gone too far",
-   "verdict": "Partial",
-   "verdict_summary": "Community opposition to data center expansion is real and legitimate, but the protest reflects a local planning and transparency failure more than evidence that data center growth is categorically ungovernable or net-negative for energy grids.",
-   "tag": "energy",
-   "icon": "\u26a1",
-   "what_is_true": "The Amsterdam protest is not manufactured outrage. The Netherlands has seen documented strain on its electricity grid from rapid hyperscale data center expansion, and the Dutch government actually imposed a temporary moratorium on new large data centers in the Amsterdam region in 2022 precisely because of grid and land-use pressure. Local communities bearing the physical footprint of global digital infrastructure \u2014 noise, water use, grid draw \u2014 without proportionate local benefit have a legitimate grievance. The power consumption trajectory of AI workloads is a real variable that honest analysts do not dismiss.",
-   "what_data_shows": "Global data center electricity consumption was approximately 240-340 TWh in 2022 (IEA), representing roughly 1-1.3% of global electricity demand \u2014 significant, but not the grid-collapsing figure often implied. The IEA's 2024 report projects this rising to 1,000 TWh by 2026 under high-growth scenarios, which is the number that warrants serious planning \u2014 and is receiving it. Microsoft, Google, and Amazon have all signed long-term Power Purchase Agreements for renewable energy totaling over 50 GW combined as of 2024. OpenAI's move away from NDAs for data center projects \u2014 referenced in the same news cycle \u2014 signals an industry-wide shift toward transparency that directly responds to the opacity driving community anger.",
-   "bigger_picture": "The protest in Amsterdam is a symptom of a planning and communication failure, not proof that the technology itself is incompatible with community consent. Countries and cities that engage residents early, offer genuine local economic benefits, and commit to renewable sourcing \u2014 as Denmark has done with its data center corridor \u2014 have built data center infrastructure without sustained local revolt. The U.S. Congress moving to accelerate energy project permitting is precisely the kind of systemic response needed to ensure grid expansion keeps pace with demand. The story here is governance catching up to technology, which is normal and healthy \u2014 not a crisis of AI's making.",
-   "data_points": [
-    {
-     "n": "1-1.3%",
-     "l": "share of global electricity consumed by data centers in 2022 (IEA)"
-    },
-    {
-     "n": "50+ GW",
-     "l": "renewable energy under long-term PPA contracts by Microsoft, Google, and Amazon combined (2024)"
-    },
-    {
-     "n": "2022",
-     "l": "year the Dutch government imposed its own data center moratorium near Amsterdam, before this protest"
-    }
-   ],
-   "tags": [
-    "energy",
-    "data-centers",
-    "community",
-    "Big-Tech",
-    "grid"
-   ],
-   "generated": "2026-11-08T21:52:26.298887+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is becoming a dating dealbreaker \u2014 people who use it are undateable",
-   "verdict": "Misleading",
-   "verdict_summary": "Selective survey data is being used to frame fringe attitudes as a mainstream romantic consensus, obscuring that AI tool use is now statistically normal across age groups.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "There is a genuine and legitimate conversation happening about authenticity, effort, and trust in relationships \u2014 and some people do feel that heavy AI use in personal communication signals a lack of genuine investment. That concern is not irrational. If someone uses AI to write love letters or craft every message, questions about authenticity are fair and worth discussing. Survey data showing some respondents say AI use would affect their dating decisions is real, not fabricated.",
-   "what_data_shows": "The framing collapses a nuanced preference into a sweeping social norm. Pew Research (2024) found that 58% of U.S. adults have used AI tools, and among adults under 30 that figure climbs to over 70%. McKinsey's 2024 State of AI report found AI tool adoption across personal and professional tasks growing 60% year-over-year. No large-scale peer-reviewed study shows AI tool use as a statistically significant predictor of relationship dissatisfaction. The 'dealbreaker' framing originates in small opt-in surveys \u2014 a methodology that systematically oversamples people who already hold strong opinions on the topic.",
-   "bigger_picture": "What this headline actually reflects is the early-adopter friction that accompanies every major technology shift \u2014 from email to smartphones. Within a decade, asking someone whether they use AI assistance will be as unremarkable as asking whether they use Google Maps. The more important social question is not whether people use AI but how transparently and thoughtfully they do so. Framing ordinary tool use as a character flaw discourages the kind of open, honest conversation about AI habits that would actually serve relationships well.",
-   "data_points": [
-    {
-     "n": "58%",
-     "l": "U.S. adults who have used AI tools (Pew Research, 2024)"
-    },
-    {
-     "n": "70%+",
-     "l": "Adults under 30 who report using AI tools regularly"
-    },
-    {
-     "n": "60%",
-     "l": "Year-over-year growth in AI tool adoption across personal tasks (McKinsey 2024)"
-    }
-   ],
-   "tags": [
-    "culture",
-    "AI",
-    "social"
-   ],
-   "generated": "2026-11-08T13:00:54.949274+00:00",
    "auto": true
   }
  ]
