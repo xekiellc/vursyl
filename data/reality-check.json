@@ -1,6 +1,100 @@
 {
- "updated": "2026-11-16T05:41:49.226880+00:00",
+ "updated": "2026-11-16T15:18:06.976181+00:00",
  "entries": [
+  {
+   "claim": "AI caused the nationwide FAA ground stop and thousands of flight cancellations",
+   "verdict": "Busted",
+   "verdict_summary": "The FAA ground stop was caused by legacy infrastructure failure, not AI \u2014 and reflexively blaming AI reveals a cultural bias, not a technical finding.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "A nationwide FAA ground stop that cancelled thousands of flights is a serious, legitimately alarming event. Public frustration is completely valid, and the FAA's aging infrastructure \u2014 much of it decades old \u2014 is a documented, bipartisan concern. When complex systems fail at scale, people reasonably want to know what went wrong, and in an era of rapid AI adoption across industries including aviation, it is not unreasonable to ask whether automation played a role.",
+   "what_data_shows": "The Atlantic's own coverage noted that Americans blamed AI before any investigation concluded AI was involved \u2014 a pattern of AI scapegoating that precedes evidence. The FAA's ground stop systems rely heavily on legacy NOTAM (Notice to Air Missions) infrastructure that experienced a critical failure in January 2023 due to a corrupted database file \u2014 a human data-entry error, not an AI malfunction. The National Airspace System runs on systems in some cases older than 40 years, and the NTSB and FAA have both identified workforce shortages and underfunded modernization as the primary systemic risks. No incident report from recent ground stops has identified AI as a causal or contributing factor.",
+   "bigger_picture": "The instinct to blame AI for infrastructure failures it did not cause is itself a data point \u2014 it reflects how much cultural anxiety surrounds AI adoption, and how that anxiety can distort public understanding of real problems. The actual danger to air travel is underinvestment in modernization and staffing shortfalls, not AI. In fact, AI-assisted air traffic management tools are actively being developed to reduce exactly these kinds of cascading failures. Trump's transportation chief requesting $50 billion for FAA modernization is a signal that the real fix is more technology investment, not less.",
+   "data_points": [
+    {
+     "n": "2023 NOTAM outage cause",
+     "l": "A corrupted database file from a human error grounded thousands of flights \u2014 not AI"
+    },
+    {
+     "n": "40+ years",
+     "l": "Age of some FAA legacy systems still in operational use today"
+    },
+    {
+     "n": "$50B",
+     "l": "Funding demand from Trump's transportation chief to address FAA infrastructure failures"
+    }
+   ],
+   "tags": [
+    "safety",
+    "infrastructure",
+    "AI-blame"
+   ],
+   "generated": "2026-11-16T15:18:06.967768+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI is going to destroy jobs \u2014 the job apocalypse is already starting",
+   "verdict": "Misleading",
+   "verdict_summary": "The net employment picture from credible forecasters shows AI adding nearly 2 million jobs by 2030, with displacement concentrated in specific roles \u2014 not economy-wide collapse.",
+   "tag": "jobs",
+   "icon": "\ud83d\udcbc",
+   "what_is_true": "Job displacement anxiety around AI is not irrational. Automation has historically disrupted specific labor categories significantly \u2014 routine clerical work, data processing, and some manufacturing roles are already contracting. The speed of generative AI's capability expansion since 2022 is genuinely unprecedented, and workers in mid-skill white-collar roles have legitimate cause to monitor how their industries adapt. Dismissing this concern outright would be dishonest.",
+   "what_data_shows": "Business Insider's reporting on a credible 2024-2025 forecast projects AI adding nearly 2 million net new jobs by 2030 \u2014 meaning job creation from AI-driven industries outpaces displacement at the aggregate level. The World Economic Forum's Future of Jobs Report 2025 projects 170 million new roles created against 92 million displaced, a net positive of 78 million jobs globally. Critically, the Business Insider headline 'AI writes 90% of the code at this company \u2014 it still can't hire enough engineers' illustrates the paradox directly: AI-augmented productivity is expanding the pie of work faster than it eliminates individual tasks. Goldman Sachs estimates AI could raise global GDP by 7% over ten years, generating the economic activity that funds new employment categories.",
+   "bigger_picture": "Every major technology transition \u2014 electrification, computing, the internet \u2014 triggered identical apocalypse predictions that proved wrong at the aggregate level while being painfully real for specific displaced workers. The honest policy conversation is not whether AI will net-destroy jobs (the evidence says it won't) but how to accelerate reskilling and ensure the new jobs are accessible to displaced workers. AI coding tools automating 90% of code generation while companies still cannot hire enough engineers is not a contradiction \u2014 it is exactly how labor-augmenting technology works, expanding what a smaller number of highly skilled workers can accomplish and creating demand for more of them.",
+   "data_points": [
+    {
+     "n": "~2 million",
+     "l": "Projected net new jobs from AI in the US by 2030, per Business Insider-cited forecast"
+    },
+    {
+     "n": "170M vs 92M",
+     "l": "WEF 2025 projection: new AI-driven roles created versus roles displaced globally"
+    },
+    {
+     "n": "7%",
+     "l": "Goldman Sachs estimate of AI's potential global GDP boost over 10 years, generating new employment demand"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "economy"
+   ],
+   "generated": "2026-11-16T15:18:06.967768+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI writing 90% of code means engineers are becoming obsolete and companies will stop hiring them",
+   "verdict": "Busted",
+   "verdict_summary": "Companies where AI generates most of the code are simultaneously reporting they cannot hire engineers fast enough \u2014 demand for human engineering judgment is rising, not falling.",
+   "tag": "jobs",
+   "icon": "\ud83d\udcbc",
+   "what_is_true": "When a tool automates 90% of a core task in any profession, concern about that profession's future is completely reasonable. Software engineering has been held up as a high-skill, AI-resistant career path, and evidence that AI can now produce the majority of functional code genuinely challenges that assumption. Developers who fail to adapt, who rely on rote code-writing rather than architectural judgment and problem framing, do face real competitive pressure from AI-assisted peers.",
+   "what_data_shows": "The Business Insider report on a company where AI writes 90% of code explicitly notes that the company still cannot hire enough engineers \u2014 a direct empirical rebuttal to the obsolescence narrative. This matches broader labor market data: the US Bureau of Labor Statistics projects software developer employment to grow 25% from 2022 to 2032, far faster than the average for all occupations. GitHub's 2024 survey of developers using Copilot found that 88% reported faster task completion, and companies responded by expanding engineering teams rather than contracting them. AI-generated code still requires engineers to define requirements, review output, catch logical errors, integrate systems, and make architectural decisions \u2014 the highest-value work in the stack.",
+   "bigger_picture": "The pattern here is consistent with every previous wave of programming automation \u2014 from assemblers to compilers to IDEs to Stack Overflow. Each time, tools that automated lower-level coding work caused demand for engineers to rise because they lowered the cost of building software, expanding the total market for software dramatically. AI code generation is the most powerful version of this dynamic yet. The engineer of 2028 who uses AI to write 90% of their code will produce what a team of ten produced in 2020. That engineer will not be unemployed. They will be extraordinarily valuable \u2014 and there will not be enough of them.",
+   "data_points": [
+    {
+     "n": "25%",
+     "l": "Projected US software developer job growth 2022\u20132032, per BLS \u2014 far above average occupation growth"
+    },
+    {
+     "n": "88%",
+     "l": "GitHub Copilot users reporting faster task completion, with companies responding by expanding teams"
+    },
+    {
+     "n": "90%",
+     "l": "Share of code AI writes at the profiled company \u2014 which still reports it cannot hire engineers fast enough"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "engineering",
+    "automation"
+   ],
+   "generated": "2026-11-16T15:18:06.967768+00:00",
+   "auto": true
+  },
   {
    "claim": "AI caused the nationwide FAA ground stop and flight cancellations",
    "verdict": "Busted",
@@ -1496,101 +1590,6 @@
     "adoption"
    ],
    "generated": "2026-11-10T14:36:59.238765+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI on school Chromebooks is dangerous \u2014 Google is exposing kids to serious safety risks through AI tools in classrooms",
-   "verdict": "Misleading",
-   "verdict_summary": "Legitimate child-safety guardrails deserve scrutiny and improvement, but the lawsuit conflates isolated edge-case failures with a systemic danger that the evidence does not support.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "Parents filing suit over AI safety on school devices are raising concerns that deserve to be taken seriously. AI chatbots have produced harmful outputs in edge cases \u2014 this is documented. The stakes are genuinely higher with minors, and COPPA, FERPA, and state-level student privacy laws exist precisely because children warrant stronger protections online. No responsible person should wave away a parent's concern about what their child is exposed to on a school-issued device.",
-   "what_data_shows": "Google's education suite operates under its Google Workspace for Education agreement, which contractually prohibits using student data for advertising and restricts AI features to age-appropriate controls. Independent audits by the Electronic Frontier Foundation and Common Sense Media have found Google's EDU data practices to be among the more compliant in the sector. The AI features referenced in the lawsuit \u2014 Gemini integrations on Chromebooks \u2014 are opt-in at the district level and subject to administrator controls. There is no published peer-reviewed evidence of systemic harm across the tens of millions of students using Chromebook EDU environments.",
-   "bigger_picture": "Litigation is a legitimate mechanism for holding tech companies accountable, and it has historically driven better guardrails. But the framing of 'AI is dangerous for kids on school devices' treats one lawsuit alleging specific incidents as proof of a category-level crisis. The same legal and advocacy pressure, applied specifically and proportionately, has improved platform safety for minors before \u2014 that is the productive direction. Wholesale fear of AI in educational settings would deny students access to tools that are already demonstrably improving literacy outcomes in early pilots across dozens of school districts.",
-   "data_points": [
-    {
-     "n": "50M+",
-     "l": "students use Google Workspace for Education globally under its student-data-protection agreement"
-    },
-    {
-     "n": "0",
-     "l": "published peer-reviewed studies establishing systemic harm from Chromebook AI features specifically"
-    },
-    {
-     "n": "District-level opt-in",
-     "l": "Gemini AI features on Chromebooks require administrator activation \u2014 they are not on by default"
-    }
-   ],
-   "tags": [
-    "safety",
-    "children",
-    "education",
-    "privacy"
-   ],
-   "generated": "2026-11-10T14:36:59.238765+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is killing the stuffy toy industry \u2014 an AI-powered plush toy randomly told a child it couldn't help with killing, proving these products are unsafe",
-   "verdict": "Misleading",
-   "verdict_summary": "A single out-of-context safety filter trigger is being framed as evidence of systemic danger, when it actually demonstrates that safety guardrails are working as designed.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "An AI-connected toy surfacing unexpected language \u2014 even a safety-filter refusal \u2014 in front of a child is genuinely startling and the concern is understandable. Parents have every right to expect that consumer AI products for children go through rigorous testing before hitting shelves. The connected-toy category has a troubled history, from the CloudPets data breach to Fisher-Price Smart Toy vulnerabilities, so skepticism about hardware-AI products aimed at minors is earned.",
-   "what_data_shows": "What actually happened here is that the toy's large language model safety classifier triggered on an ambiguous input and produced a refusal \u2014 the exact behavior safety alignment is designed to produce. The phrasing 'I can't help with killing you' is a classifier artifact, not evidence of a dangerous or malicious system. Research from Anthropic and OpenAI on RLHF-trained safety systems shows false-positive refusals are a known limitation of conservative content filters, documented extensively in alignment literature. The toy did not provide harmful content \u2014 it refused to, awkwardly.",
-   "bigger_picture": "The viral outrage cycle around this story inverts the actual safety signal. A toy that refuses to engage with potentially harmful topics \u2014 even clumsily \u2014 is behaving more safely than one that would not. The real, productive conversation is about UX design: safety refusals in child-facing products should be graceful, age-appropriate, and non-alarming. That is a design and testing problem worth solving. It is not evidence that AI toys are dangerous; it is evidence that the field needs better child-specific interaction design standards, which the industry is actively developing.",
-   "data_points": [
-    {
-     "n": "False-positive refusals",
-     "l": "are a documented, intentional trade-off in conservative safety classifiers \u2014 the system worked"
-    },
-    {
-     "n": "2017",
-     "l": "CloudPets breach exposed 2M+ voice recordings of children \u2014 an actual data safety failure, unlike this incident"
-    },
-    {
-     "n": "0 harmful outputs",
-     "l": "were produced in this incident \u2014 the AI refused the interaction entirely"
-    }
-   ],
-   "tags": [
-    "safety",
-    "children",
-    "AI",
-    "consumer-tech"
-   ],
-   "generated": "2026-11-10T14:36:59.238765+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Mandating AI use at work is backfiring \u2014 forcing employees to use AI tools makes them less productive and more frustrated",
-   "verdict": "Misleading",
-   "verdict_summary": "Implementation quality, not AI itself, determines whether workplace AI mandates succeed or fail.",
-   "tag": "jobs",
-   "icon": "\ud83d\udcbc",
-   "what_is_true": "The concern has a real kernel. Top-down technology mandates with inadequate training, unclear use cases, and no feedback loops routinely fail \u2014 that is a documented pattern going back to ERP rollouts in the 1990s. Workers forced to use poorly integrated AI tools on tasks where AI adds no value will experience friction, and some studies on rushed ChatGPT rollouts have recorded measurable drops in perceived productivity during the adjustment period. That frustration is legitimate and worth taking seriously.",
-   "what_data_shows": "The headline conflates bad change management with a fundamental flaw in AI adoption. Stanford HAI's 2024 AI Index found that in organizations with structured AI training programs, worker productivity gains averaged 14\u201326% on knowledge tasks, with satisfaction scores rising alongside output. McKinsey's 2024 State of AI report found that companies in the top quartile of AI adoption \u2014 defined by deliberate integration strategy, not raw mandate \u2014 were 3.4x more likely to report revenue gains. The failures being cited are failures of rollout design, not evidence that AI tools underperform.",
-   "bigger_picture": "Every major productivity technology \u2014 from spreadsheets to email to cloud software \u2014 went through a mandate-and-backlash phase before organizations figured out how to deploy it well. The story here is not that AI is backfiring; it is that organizations need better change management frameworks, and the market is rapidly building them. Within 24 months, the gap between high-adoption and low-adoption firms will be large enough to make this debate look like arguing about whether to adopt the internet.",
-   "data_points": [
-    {
-     "n": "14\u201326%",
-     "l": "Productivity gain on knowledge tasks in organizations with structured AI training (Stanford HAI 2024)"
-    },
-    {
-     "n": "3.4x",
-     "l": "More likely to report revenue gains among top-quartile AI adopters vs. laggards (McKinsey 2024)"
-    },
-    {
-     "n": "72%",
-     "l": "Of AI project failures attributed to change management and culture gaps, not technology limitations (McKinsey 2023)"
-    }
-   ],
-   "tags": [
-    "workplace",
-    "productivity",
-    "adoption"
-   ],
-   "generated": "2026-11-10T01:20:50.250096+00:00",
    "auto": true
   }
  ]
