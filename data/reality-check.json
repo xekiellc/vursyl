@@ -1,6 +1,103 @@
 {
- "updated": "2026-11-16T15:18:06.976181+00:00",
+ "updated": "2026-11-17T01:45:55.125949+00:00",
  "entries": [
+  {
+   "claim": "AI is taking over jobs and will cause mass unemployment by 2030",
+   "verdict": "Misleading",
+   "verdict_summary": "Net job creation from AI is projected to be positive, with nearly 2 million new jobs added on balance by 2030.",
+   "tag": "jobs",
+   "icon": "\ud83d\udcbc",
+   "what_is_true": "The concern about AI-driven displacement is not invented. Automation has historically disrupted specific labor categories, and generative AI is moving faster than previous waves. White-collar roles in coding, writing, and data analysis are being augmented or partially automated at measurable rates. Workers in those fields are right to pay attention and adapt. The anxiety is real and not irrational.",
+   "what_data_shows": "Business Insider's reporting on World Economic Forum and McKinsey projections shows AI could add nearly 2 million net new jobs by 2030 when creation is weighed against displacement. The key word is net. The same data that shows 85 million roles disrupted by 2025 also projects 97 million new roles emerging. Supporting this, Business Insider also reported that a company where AI writes 90% of its code still cannot hire engineers fast enough \u2014 a live demonstration that AI amplifies demand for human talent rather than eliminating it.",
+   "bigger_picture": "Every major technology wave \u2014 electrification, computing, the internet \u2014 triggered identical apocalyptic job forecasts. Every time, net employment grew. What AI is doing is compressing that transition timeline, which creates real short-term friction but does not change the direction. The workers most at risk are those whose employers fail to invest in reskilling, not those who engage with the technology. The story of AI and jobs is fundamentally a story about labor market adaptation speed, not extinction.",
+   "data_points": [
+    {
+     "n": "~2M",
+     "l": "Projected net new jobs from AI by 2030 (WEF/McKinsey via Business Insider)"
+    },
+    {
+     "n": "97M",
+     "l": "New roles projected to emerge by 2025 against 85M displaced, per WEF Future of Jobs"
+    },
+    {
+     "n": "90%",
+     "l": "Share of code written by AI at one firm that still cannot hire engineers fast enough"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "automation",
+    "labor"
+   ],
+   "generated": "2026-11-17T01:45:55.118075+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI caused the nationwide FAA ground stop \u2014 this is what happens when you let machines run critical infrastructure",
+   "verdict": "Busted",
+   "verdict_summary": "The FAA ground stop was not caused by AI; Americans reflexively blamed AI for a systems failure that had well-documented non-AI origins.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "Public skepticism about AI running safety-critical infrastructure is not baseless. Aviation systems are extraordinarily complex, software failures in air traffic control have caused real disruptions, and the consequences of errors are measured in lives. As more automation enters FAA systems, scrutiny of those systems is healthy and appropriate. The fear that AI could one day cause a ground stop is a legitimate engineering risk worth managing rigorously.",
+   "what_data_shows": "The Atlantic explicitly documented that Americans blamed AI for the ground stop despite no evidence supporting that conclusion. The FAA's own communications pointed to a data system outage with roots in aging infrastructure and staffing shortfalls \u2014 the same issues Trump's transportation chief cited in demanding $50 billion to prevent recurrence. The FAA has been operating on legacy NOTAM systems that predate modern AI entirely. Blaming AI here is not just wrong; it actively misdirects attention away from the real fix: funding and modernization of decades-old non-AI systems.",
+   "bigger_picture": "The pattern of reflexively attributing infrastructure failures to AI is itself a form of misinformation. It flatters our fears, sidesteps accountability for genuine underinvestment, and creates policy pressure in the wrong direction. The actual lesson of the FAA ground stop is that the U.S. has chronically underfunded aviation infrastructure. AI-assisted air traffic management, done correctly, is part of the solution to that problem \u2014 not its cause. Letting fear of AI become a reason to delay modernization would make aviation less safe, not more.",
+   "data_points": [
+    {
+     "n": "$50B",
+     "l": "Requested by Trump's transportation chief to overhaul FAA infrastructure after the ground stop"
+    },
+    {
+     "n": "Thousands",
+     "l": "Flights cancelled or delayed in the nationwide ground stop event"
+    },
+    {
+     "n": "0",
+     "l": "Evidence that AI systems caused or contributed to the FAA ground stop"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "aviation",
+    "misinformation"
+   ],
+   "generated": "2026-11-17T01:45:55.118075+00:00",
+   "auto": true
+  },
+  {
+   "claim": "Apple Watch is secretly eavesdropping on your conversations and feeding your data to AI without your knowledge",
+   "verdict": "Misleading",
+   "verdict_summary": "Passive audio monitoring by wearables involves real privacy tradeoffs, but framing opt-in health research features as secret surveillance misrepresents how these systems actually work.",
+   "tag": "privacy",
+   "icon": "\ud83d\udd12",
+   "what_is_true": "The privacy concern here has genuine substance. Consumer wearables do collect sensitive biometric and ambient data. Apple has faced scrutiny over Siri audio review practices. CNET's reporter spending two weeks with Apple Watch in conversation-monitoring mode is a reasonable journalistic experiment \u2014 and the discomfort many readers feel reflects a legitimate question about informed consent, data retention, and downstream use that every wearable maker should be required to answer clearly.",
+   "what_data_shows": "CNET's Apple Watch experiment and Apple's new AI health research app both operate on explicit opt-in frameworks. Apple's health research programs, governed under its Research app architecture, require IRB-style informed consent and are subject to Apple's published data minimization commitments. Apple has repeatedly committed that Health app data is not used for advertising and is encrypted end-to-end on device where possible. The gap between 'this feature exists' and 'you are being secretly surveilled' is a gap filled by user consent controls that are, by Apple's design, prominently disclosed.",
+   "bigger_picture": "The more productive conversation is not whether Apple Watch is a spy device \u2014 it is not \u2014 but whether disclosure language in consumer health tech is genuinely comprehensible to average users. That is a solvable UX and regulatory problem. Apple's decision to launch a formal study on how people use AI for health signals that the company is moving toward evidence-based health AI rather than opaque data harvesting. Treating every ambient sensor as a surveillance instrument conflates the technology with the worst possible use case and obscures the legitimate medical value these devices are beginning to deliver.",
+   "data_points": [
+    {
+     "n": "2 weeks",
+     "l": "Duration of CNET's opt-in Apple Watch audio monitoring experiment \u2014 a voluntary, disclosed test"
+    },
+    {
+     "n": "End-to-end encryption",
+     "l": "Apple's stated standard for Health app data stored on device and in iCloud Health"
+    },
+    {
+     "n": "0 ad-targeting uses",
+     "l": "Apple's published commitment: Health and fitness data is not used for advertising profiles"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "health",
+    "wearables",
+    "Apple",
+    "AI"
+   ],
+   "generated": "2026-11-17T01:45:55.118075+00:00",
+   "auto": true
+  },
   {
    "claim": "AI caused the nationwide FAA ground stop and thousands of flight cancellations",
    "verdict": "Busted",
@@ -1493,103 +1590,6 @@
     "privacy"
    ],
    "generated": "2026-11-10T23:01:13.743193+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI malware is now targeting and ranking victims by wealth \u2014 this is a terrifying new era of AI-powered cybercrime",
-   "verdict": "Partial",
-   "verdict_summary": "AI-enhanced malware is a real and documented threat vector, but the 'AI ranks victims by wealth' framing dramatically overstates current capability while understating the parallel advances in AI-powered cyber defense.",
-   "tag": "safety",
-   "icon": "\ud83d\udd12",
-   "what_is_true": "Threat actors do use automation and data profiling to prioritize high-value targets \u2014 this is not new. Ransomware gangs have used victim triage scripts for years, sorting targets by industry, revenue estimates scraped from public sources, and network size. The evolution toward incorporating machine learning into that triage pipeline is a credible and documented trend. The Fox News framing of 'AI malware ranks victims by wealth' is sensationalist, but the underlying concern \u2014 that AI lowers the cost and raises the precision of targeted cybercrime \u2014 reflects a genuine threat intelligence finding that security researchers at CrowdStrike, Mandiant, and CISA have all flagged.",
-   "what_data_shows": "The IBM X-Force Threat Intelligence Index 2024 found that AI-generated phishing emails increased click-through rates by 11 percentage points over traditional phishing in controlled tests \u2014 a meaningful but not civilization-ending delta. The malware described in the Fox News piece appears to reference a sample analyzed by security researchers that uses LLM-assisted victim profiling, but independent verification of its deployment in the wild remains limited. Critically, the same AI capabilities accelerating attacker tooling are being deployed defensively: Microsoft's Security Copilot, Google's Sec-PaLM, and CrowdStrike's Charlotte AI all use large language models for threat detection, reducing mean time to respond. The offense-defense dynamic is not static.",
-   "bigger_picture": "Every major technology shift \u2014 email, the web, mobile \u2014 was followed by a wave of criminal adaptation and an equivalent or superior wave of defensive innovation. AI is following the same pattern on a compressed timeline. The global cybersecurity market is projected to reach $562 billion by 2032, with AI-native defense platforms capturing the fastest-growing segment. The more accurate headline is not 'AI empowers attackers' but 'AI is transforming both sides of the security equation simultaneously, and defenders have structural advantages including scale, coordination, and regulatory backing that attackers do not.'",
-   "data_points": [
-    {
-     "n": "+11 pp",
-     "l": "Increase in phishing click-through rates when AI-generated, per IBM X-Force 2024"
-    },
-    {
-     "n": "$562B",
-     "l": "Projected global cybersecurity market size by 2032, driven by AI-native defense platforms"
-    },
-    {
-     "n": "3",
-     "l": "Major AI-native security copilots (Microsoft, Google, CrowdStrike) now in active enterprise deployment"
-    }
-   ],
-   "tags": [
-    "safety",
-    "cybersecurity",
-    "malware",
-    "AI",
-    "threat"
-   ],
-   "generated": "2026-11-10T23:01:13.743193+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is killing digital search \u2014 Google is finished and the web as we know it is dying",
-   "verdict": "Misleading",
-   "verdict_summary": "AI is fundamentally reshaping how people retrieve information, but 'death of search' narratives mistake a major platform transition for total collapse, ignoring that search query volume remains near all-time highs and that Google is itself leading the AI search transition.",
-   "tag": "safety",
-   "icon": "\u26a1",
-   "what_is_true": "The New Yorker's framing taps into something real: AI-native interfaces like ChatGPT, Perplexity, and Claude are capturing a meaningful share of informational queries that previously went to Google. Publishers are experiencing real traffic declines as AI Overviews and zero-click results reduce downstream referral clicks. A 2024 analysis by Semrush found that sites in the top 100 organic positions saw click-through rates fall by an average of 15\u201320% following widespread AI Overview rollout. The economics of ad-supported publishing are under genuine pressure. These are not invented concerns.",
-   "what_data_shows": "Google processed an estimated 8.5 billion searches per day in 2024 \u2014 a figure that has not declined in absolute terms. Perplexity, the most-cited 'Google killer,' reported 100 million monthly queries in early 2025, roughly 1.2% of Google's daily volume. ChatGPT's search feature, launched in late 2024, has shown strong adoption among tech-forward users but has not registered in Statista or SimilarWeb data as a material share shift in total search traffic. Google's AI Overview is now shown in over 25% of U.S. search results, meaning Google is not being displaced by AI search \u2014 Google is AI search for the overwhelming majority of users.",
-   "bigger_picture": "Search is not dying \u2014 it is bifurcating. Transactional queries, local search, and commercial intent searches remain overwhelmingly Google's domain and are growing with e-commerce. Conversational and research-oriented queries are splitting across a richer ecosystem that includes AI assistants, which is a net positive for users who get better answers faster. The publishing ecosystem disruption is a serious second-order effect that deserves its own policy conversation, but conflating that with 'digital search is dying' mistakes a distribution shift for an extinction event. The web's information infrastructure is being restructured, not demolished.",
-   "data_points": [
-    {
-     "n": "8.5B",
-     "l": "Google searches processed per day in 2024 \u2014 no absolute decline in query volume"
-    },
-    {
-     "n": "~1.2%",
-     "l": "Perplexity's monthly query volume as a share of Google's daily volume as of early 2025"
-    },
-    {
-     "n": "25%+",
-     "l": "Share of U.S. Google searches now showing AI Overviews \u2014 Google leads AI search, not loses to it"
-    }
-   ],
-   "tags": [
-    "AI",
-    "search",
-    "Google",
-    "media",
-    "disruption"
-   ],
-   "generated": "2026-11-10T23:01:13.743193+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Mandating AI use at work is backfiring \u2014 forcing employees to use AI tools is making things worse, not better",
-   "verdict": "Misleading",
-   "verdict_summary": "Poorly implemented mandates backfire, but the problem is bad change management \u2014 not AI itself \u2014 and voluntary adoption data tells a very different story.",
-   "tag": "jobs",
-   "icon": "\ud83d\udcbc",
-   "what_is_true": "The concern has a real kernel. When organizations force AI adoption without training, clear use cases, or employee buy-in, resistance and productivity dips are documented outcomes. A 2024 Microsoft WorkLab survey found that 53% of workers worry AI will eliminate their jobs, and anxious employees using unfamiliar tools under pressure is a genuine recipe for poor outcomes. Mandates without support are bad management, full stop.",
-   "what_data_shows": "The backfire is a mandate design problem, not an AI problem. McKinsey's 2024 State of AI report found that organizations in the top quartile of AI adoption \u2014 those that invested in change management and training alongside deployment \u2014 reported 20-30% productivity gains. By contrast, Slack's Workforce Index found that employees who received AI training were 90% more likely to report positive outcomes. The studies that show 'backfiring' consistently trace the failure to absent onboarding and coercive rollout, not to the technology itself.",
-   "bigger_picture": "Every major productivity technology \u2014 email, spreadsheets, enterprise software \u2014 went through an adoption curve that included poorly managed mandates and early resistance. The lesson history teaches is not 'don't adopt the technology' but 'invest in the transition.' Organizations that get this right are already reporting measurable gains. The backfire headlines are a signal about management quality, and that is a solvable problem.",
-   "data_points": [
-    {
-     "n": "90%",
-     "l": "of trained employees report positive AI outcomes, per Slack Workforce Index 2024"
-    },
-    {
-     "n": "20-30%",
-     "l": "productivity gains in top-quartile AI adopters with proper change management, per McKinsey 2024"
-    },
-    {
-     "n": "53%",
-     "l": "of workers fear job loss from AI \u2014 anxiety that poor mandates amplify rather than address"
-    }
-   ],
-   "tags": [
-    "jobs",
-    "workplace",
-    "adoption"
-   ],
-   "generated": "2026-11-10T14:36:59.238765+00:00",
    "auto": true
   }
  ]
