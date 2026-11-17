@@ -1,96 +1,167 @@
 {
- "updated": "2026-11-17T01:45:55.125949+00:00",
+ "updated": "2026-11-17T15:44:34.483962+00:00",
  "items": [
   {
-   "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-   "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T23:00:05+00:00"
-  },
-  {
-   "title": "How the World\u2019s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-   "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T20:00:37+00:00"
-  },
-  {
-   "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-   "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-   "source": "Microsoft Research",
+   "title": "Q&A: Why building math muscles remains important in the AI era",
+   "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
+   "source": "MIT News AI",
    "category": "ai",
-   "published": "2026-11-16T17:01:35+00:00"
+   "published": "2026-11-17T05:00:00+00:00"
   },
   {
-   "title": "Broadening access to AI for scientists",
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+   "title": "Learning the language of machine learning",
+   "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-17T05:00:00+00:00"
+  },
+  {
+   "title": "Strengthening NATO and allied cyber defenses with AI",
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-11-16T17:00:00+00:00"
+   "published": "2026-11-17T00:00:00+00:00"
   },
   {
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "url": "https://openai.com/index/strengthening-online-child-safety",
+   "title": "Introducing OpenAI for Chile",
+   "url": "https://openai.com/index/introducing-openai-for-chile",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-11-16T17:00:00+00:00"
+   "published": "2026-11-17T00:00:00+00:00"
   },
   {
-   "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-   "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-   "source": "NVIDIA",
+   "title": "Cornelis CN6000 Doubles Omni-Path to 800G With a PCIe 6.0 SuperNIC and 48-Port Switch",
+   "url": "https://www.storagereview.com/news/cornelis-cn6000-800g-omni-path-supernic-switch",
+   "source": "Storagereview.com",
    "category": "compute",
-   "published": "2026-11-16T16:00:51+00:00"
+   "published": "2026-11-16T15:43:20+00:00"
   },
   {
-   "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-   "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-   "source": "NVIDIA",
-   "category": "breakthroughs",
-   "published": "2026-11-16T16:00:47+00:00"
-  },
-  {
-   "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-   "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-   "source": "NVIDIA",
+   "title": "AMD Unveils Versal TR Devices With 229,000 DMIPS and Backside Attack Protection",
+   "url": "https://www.storagereview.com/news/amd-unveils-versal-tr-devices-with-229000-dmips-and-backside-attack-protection",
+   "source": "Storagereview.com",
    "category": "compute",
-   "published": "2026-11-16T16:00:25+00:00"
+   "published": "2026-11-16T15:43:01+00:00"
   },
   {
-   "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "source": "NVIDIA",
+   "title": "Altera Agilex 9 Direct RF FPGA Anchors a QPU-to-GPU Quantum Controller Design With OQC and NVIDIA NVQLink",
+   "url": "https://www.storagereview.com/news/altera-agilex-9-direct-rf-fpga-quantum-controller-oqc-nvidia-nvqlink",
+   "source": "Storagereview.com",
+   "category": "quantum",
+   "published": "2026-11-16T15:42:40+00:00"
+  },
+  {
+   "title": "Dell Exascale Adds 32-Drive Liquid-Cooled Storage for AI Racks, and a 512-Core Air-Cooled PowerEdge M8825",
+   "url": "https://www.storagereview.com/news/dell-exascale-liquid-cooled-storage-poweredge-m8825-openmanage-rack-scale-sc26",
+   "source": "Storagereview.com",
+   "category": "compute",
+   "published": "2026-11-16T15:40:37+00:00"
+  },
+  {
+   "title": "Intel Diamond Rapids Xeon Gets Up to 1.6TB/s of Memory Bandwidth and 1.28GB of Cache Across 256 P-Cores",
+   "url": "https://www.storagereview.com/news/intel-diamond-rapids-1-6tb-s-memory-bandwidth-1-28gb-cache-gpu-d270-sc26",
+   "source": "Storagereview.com",
+   "category": "compute",
+   "published": "2026-11-16T15:39:46+00:00"
+  },
+  {
+   "title": "Apple and OpenEvidence Seek 200,000 Consumers for Health AI Study",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-and-openevidence-seek-200000-consumers-for-health-ai-study/",
+   "source": "pymnts.com",
+   "category": "health",
+   "published": "2026-11-16T15:30:21+00:00"
+  },
+  {
+   "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
+   "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/",
+   "source": "Nvidia.com",
    "category": "ai",
-   "published": "2026-11-16T16:00:16+00:00"
+   "published": "2026-11-16T15:23:36+00:00"
   },
   {
-   "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-   "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T16:00:11+00:00"
+   "title": "Apple and OpenEvidence Launch 200,000-Person Health AI Study \u2014 Blockster",
+   "url": "https://blockster.com/apple-openevidence-health-ai-study-200000",
+   "source": "Blockster.com",
+   "category": "health",
+   "published": "2026-11-16T14:50:16+00:00"
   },
   {
-   "title": "NVIDIA Announces Rubin HPC \u2014 A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-   "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T16:00:01+00:00"
+   "title": "New Apple study will test how people use AI for health",
+   "url": "https://www.cultofmac.com/?p=943029",
+   "source": "Cult of Mac",
+   "category": "health",
+   "published": "2026-11-16T14:00:28+00:00"
   },
   {
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "url": "https://openai.com/index/science-at-the-frontier",
+   "title": "Apple launches research study to explore the use of AI for health",
+   "url": "https://macdailynews.com/2026/11/16/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+   "source": "Macdailynews.com",
+   "category": "health",
+   "published": "2026-11-16T14:00:27+00:00"
+  },
+  {
+   "title": "Elsevier's ClinicalKey AI combines world-leading content and patient-specific information to set a new standard in clinical decision support",
+   "url": "https://biztoc.com/x/30cc77f29472fc05",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-11-16T13:39:20+00:00"
+  },
+  {
+   "title": "Betterness: $3.5 Million Seed Round Fuels Expansion Of AI-Powered Neighborhood Health Networks",
+   "url": "https://pulse2.com/betterness-3-5-million-seed-round-fuels-expansion-of-ai-powered-neighborhood-health-networks/",
+   "source": "Pulse 2.0",
+   "category": "health",
+   "published": "2026-11-16T13:04:42+00:00"
+  },
+  {
+   "title": "Apple Tests AI Health Chatbot With 200,000 US Users",
+   "url": "https://techresearchonline.com/news/apple-openevidence-health-ai-study-chatbot-personal-data/",
+   "source": "Techresearchonline.com",
+   "category": "health",
+   "published": "2026-11-16T13:01:29+00:00"
+  },
+  {
+   "title": "A video model that learned to move robots is now open for anyone to run",
+   "url": "https://the-gadgeteer.com/2026/11/16/runway-praxis-1-open-weights-robot-model/",
+   "source": "The Gadgeteer",
+   "category": "robotics",
+   "published": "2026-11-16T09:50:29+00:00"
+  },
+  {
+   "title": "A Breakthrough That Really Counts - New Record for Encoding and Reading Back Data on a Quantum Computer",
+   "url": "https://biztoc.com/x/9aa3989b1167087a",
+   "source": "Biztoc.com",
+   "category": "quantum",
+   "published": "2026-11-16T09:48:54+00:00",
+   "breakthrough": true
+  },
+  {
+   "title": "GXO plans up to 1,000 Apptronik Apollo humanoids if its 2027 warehouse trials pass",
+   "url": "https://the-gadgeteer.com/2026/11/16/gxo-apptronik-apollo-1000-humanoids-2027-trials/",
+   "source": "The Gadgeteer",
+   "category": "robotics",
+   "published": "2026-11-16T09:44:53+00:00"
+  },
+  {
+   "title": "How Revolut raises ambition without lowering the bar",
+   "url": "https://openai.com/business/customer-stories/revolut",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-11-16T12:00:00+00:00"
+   "published": "2026-11-16T09:30:00+00:00"
   },
   {
-   "title": "Our first phase of embedded assessments",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+   "title": "Home robots are coming and here is what one can actually do in your house today",
+   "url": "https://the-gadgeteer.com/2026/11/16/what-can-a-home-robot-do-today/",
+   "source": "The Gadgeteer",
+   "category": "robotics",
+   "published": "2026-11-16T09:16:43+00:00"
+  },
+  {
+   "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
+   "url": "https://openai.com/index/lvmh-media-division-partnership",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-11-16T08:00:00+00:00"
+   "published": "2026-11-16T09:00:00+00:00"
   },
   {
    "title": "Apple\u2019s new study looks to improve the effectiveness of AI health tools",
@@ -163,28 +234,6 @@
    "published": "2026-11-16T00:30:23+00:00"
   },
   {
-   "title": "Bharat Semi raises $24 million to develop intelligent sensors for AI",
-   "url": "https://www.business-standard.com/companies/start-ups/bharat-semi-raises-24-million-to-develop-intelligent-sensors-for-ai-126111500449_1.html",
-   "source": "Business Standard",
-   "category": "compute",
-   "published": "2026-11-16T00:30:22+00:00"
-  },
-  {
-   "title": "Iris the humanoid reads the room through living human neurons",
-   "url": "https://the-gadgeteer.com/2026/11/15/iris-humanoid-living-human-neurons/",
-   "source": "The Gadgeteer",
-   "category": "robotics",
-   "published": "2026-11-16T00:15:50+00:00"
-  },
-  {
-   "title": "A major breakthrough has claimed to set a world record for encoding data onto a quantum computer \u2014 and, crucially, reading it back again",
-   "url": "https://www.techradar.com/pro/a-major-breakthrough-has-claimed-to-set-a-world-record-for-encoding-data-onto-a-quantum-computer-and-crucially-reading-it-back-again",
-   "source": "TechRadar",
-   "category": "quantum",
-   "published": "2026-11-16T00:01:00+00:00",
-   "breakthrough": true
-  },
-  {
    "title": "Quantum annealing for customer segmentation: a proof-of-concept QUBO framework for supply chain clustering",
    "url": "https://www.nature.com/articles/s41598-026-75413-3.pdf",
    "source": "Nature.com",
@@ -194,20 +243,6 @@
   {
    "title": "\u200b\u200bQSVQ-Net: A morphology-conditioned spiking\u2013variational quantum network for interpretable brain tumour MRI classification",
    "url": "https://www.nature.com/articles/s41598-026-76936-5.pdf",
-   "source": "Nature.com",
-   "category": "quantum",
-   "published": "2026-11-16T00:00:00+00:00"
-  },
-  {
-   "title": "Extending qubit lifetime beyond break-even and enhancing quantum sensing by autonomous quantum error correction",
-   "url": "https://www.nature.com/articles/s41567-026-03493-z",
-   "source": "Nature.com",
-   "category": "quantum",
-   "published": "2026-11-16T00:00:00+00:00"
-  },
-  {
-   "title": "Extension of coherence time beyond breakeven point using only drives and dissipation",
-   "url": "https://www.nature.com/articles/s41567-026-03528-5",
    "source": "Nature.com",
    "category": "quantum",
    "published": "2026-11-16T00:00:00+00:00"
@@ -224,13 +259,6 @@
    "url": "https://www.hoover.org/research/ai-medicine-russ-altman-new-age-discovery",
    "source": "Hoover.org",
    "category": "health",
-   "published": "2026-11-16T00:00:00+00:00"
-  },
-  {
-   "title": "Reproducible laboratory evaluation of speaker independent speech command recognition with an artificial neural network for humanoid robot control",
-   "url": "https://www.nature.com/articles/s41598-026-77528-z.pdf",
-   "source": "Nature.com",
-   "category": "robotics",
    "published": "2026-11-16T00:00:00+00:00"
   },
   {
@@ -260,13 +288,6 @@
    "source": "ScienceAlert",
    "category": "health",
    "published": "2026-11-15T21:00:00+00:00"
-  },
-  {
-   "title": "ASUS is teaching its first humanoid the way factories teach people",
-   "url": "https://the-gadgeteer.com/2026/11/15/asus-is-teaching-its-first-humanoid-the-way-factories-teach-people/",
-   "source": "The Gadgeteer",
-   "category": "robotics",
-   "published": "2026-11-15T20:20:32+00:00"
   },
   {
    "title": "Scientists created artificial, life-like muscles for humanoid robots",
@@ -34980,27 +35001,6 @@
    "source": "Digital Journal",
    "category": "health",
    "published": "2026-08-14T00:30:22+00:00"
-  },
-  {
-   "title": "For decades, weather \u2060prediction \u2060has relied on numerical models running on supercomputers, now AI can produce forecasts in a fraction of the time. Will it be accurate? Here's what experts are saying",
-   "url": "https://economictimes.indiatimes.com/news/international/us/for-decades-weather-prediction-has-relied-on-numerical-models-running-on-supercomputers-now-ai-can-produce-forecasts-in-a-fraction-of-the-time-will-it-be-accurate-heres-what-experts-are-saying/articleshow/133226713.cms",
-   "source": "The Times of India",
-   "category": "ai",
-   "published": "2026-08-14T00:24:10+00:00"
-  },
-  {
-   "title": "Histological aging signatures for monitoring tissue-specific aging and disease",
-   "url": "https://www.nature.com/articles/s41591-026-04566-5",
-   "source": "Nature.com",
-   "category": "health",
-   "published": "2026-08-14T00:00:00+00:00"
-  },
-  {
-   "title": "Coherent beats fourth-quarter revenue estimates as AI demand lifts data center sales",
-   "url": "https://www.digitimes.com/news/a20260813PD238/coherent-revenue-data-center-demand-2026.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-13T23:37:03+00:00"
   }
  ]
 }
