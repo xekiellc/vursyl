@@ -1,40 +1,139 @@
 {
- "updated": "2026-11-18T00:47:18.801103+00:00",
+ "updated": "2026-11-18T15:24:46.127706+00:00",
  "items": [
   {
-   "title": "Putting a spotlight on AI, society, and humanity",
-   "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
+   "title": "NVIDIA RTX Spark Compact Desktops Out Now",
+   "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-11-18T14:00:31+00:00"
+  },
+  {
+   "title": "Helping AI text detectors keep up with changing conditions",
+   "url": "https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118",
    "source": "MIT News AI",
    "category": "ai",
-   "published": "2026-11-17T20:40:00+00:00"
+   "published": "2026-11-18T05:00:00+00:00"
   },
   {
-   "title": "Introducing GPT-6.2 Astra and Sol",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-11-17T17:45:00+00:00"
+   "published": "2026-11-18T00:00:00+00:00"
   },
   {
-   "title": "Can AI help build a healthier future?",
-   "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-   "source": "Microsoft Research",
+   "title": "Show HN: Reverie \u2013 local memory for coding agents that learns your corrections",
+   "url": "https://github.com/muditsarda1122/Reverie",
+   "source": "Github.com",
+   "category": "ai",
+   "published": "2026-11-17T15:19:01+00:00"
+  },
+  {
+   "title": "Show HN: An API for word timestamps from speech, 75% within 20ms",
+   "url": "https://quebec.yarn.so",
+   "source": "Yarn.so",
+   "category": "ai",
+   "published": "2026-11-17T15:16:45+00:00"
+  },
+  {
+   "title": "Show HN: Terraform Module for a Private LLM Stack on AWS (Ollama, Open WebUI)",
+   "url": "https://github.com/1solomonwakhungu/terraform-aws-private-llm",
+   "source": "Github.com",
+   "category": "ai",
+   "published": "2026-11-17T15:01:26+00:00"
+  },
+  {
+   "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
+   "url": "https://biztoc.com/x/ad7a7189bbc0e586",
+   "source": "Biztoc.com",
    "category": "health",
-   "published": "2026-11-17T16:52:17+00:00"
+   "published": "2026-11-17T15:01:26+00:00"
   },
   {
-   "title": "Ian Buck Kicks Off NVIDIA\u2019s Week at SC26 as Science Enters the Age of Agents",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
-   "source": "NVIDIA",
+   "title": "A Startup Emerges From Stealth With Highly Personalized AI",
+   "url": "https://www.theinformation.com/articles/startup-emerges-stealth-highly-personalized-ai",
+   "source": "The Information",
    "category": "ai",
-   "published": "2026-11-17T14:00:10+00:00"
+   "published": "2026-11-17T15:01:15+00:00"
   },
   {
-   "title": "Introducing ChatGPT for Sales",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "source": "OpenAI",
+   "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials | TechCrunch",
+   "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
+   "source": "TechCrunch",
+   "category": "health",
+   "published": "2026-11-17T14:52:53+00:00",
+   "breakthrough": true
+  },
+  {
+   "title": "General Autonomy\u2019s quadruped robot wins first robot race at Bengaluru Tech Summit 2026",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/general-autonomys-quadruped-robot-wins-first-robot-race-at-bengaluru-tech-summit-2026/articleshow/135929640.cms",
+   "source": "The Times of India",
+   "category": "robotics",
+   "published": "2026-11-17T14:32:02+00:00"
+  },
+  {
+   "title": "Rs 20-60 lakh humanoids turn heads at Bengaluru Tech Summit",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/rs-20-60-lakh-humanoids-turn-heads-at-bengaluru-tech-summit/articleshow/135929422.cms",
+   "source": "The Times of India",
+   "category": "robotics",
+   "published": "2026-11-17T14:25:09+00:00"
+  },
+  {
+   "title": "Genesis AI raises $500 million to deploy glove-wearing robots | TechCrunch",
+   "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+   "source": "TechCrunch",
+   "category": "robotics",
+   "published": "2026-11-17T14:04:45+00:00"
+  },
+  {
+   "title": "French robot maker Genesis raises $500 million at $3.5 billion valuation",
+   "url": "https://www.channelnewsasia.com/business/french-robot-maker-genesis-raises-500-million-35-billion-valuation-6559521",
+   "source": "CNA",
+   "category": "robotics",
+   "published": "2026-11-17T14:04:30+00:00"
+  },
+  {
+   "title": "Ontology pre-training improves machine learning-based predictions for metabolites",
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014925",
+   "source": "Plos.org",
    "category": "ai",
-   "published": "2026-11-17T08:00:00+00:00"
+   "published": "2026-11-17T14:00:00+00:00"
+  },
+  {
+   "title": "How One Company Brings AI Into the Lab to Find New Peptides for Health - CNET",
+   "url": "https://www.cnet.com/tech/services-and-software/nuritas-find-new-peptides-health/",
+   "source": "CNET",
+   "category": "health",
+   "published": "2026-11-17T13:57:45+00:00"
+  },
+  {
+   "title": "Samsung, SK hynix, and Micron form unlikely alliance to standardize robot charging as chipmakers push toward unmanned fabs",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-sk-hynix-and-micron-form-unlikely-alliance-to-standardize-robot-charging-as-chipmakers-push-toward-unmanned-chip-fabs-standard-specs-would-allow-manufacturer-agnostic-charging-equipment",
+   "source": "Tom's Hardware UK",
+   "category": "robotics",
+   "published": "2026-11-17T11:30:00+00:00"
+  },
+  {
+   "title": "Q&A: Why building math muscles remains important in the AI era",
+   "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-17T05:00:00+00:00"
+  },
+  {
+   "title": "Learning the language of machine learning",
+   "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-17T05:00:00+00:00"
+  },
+  {
+   "title": "Nvidia debuts new Rubin HPC chip, scientific research libraries",
+   "url": "https://siliconangle.com/2026/11/16/nvidia-debuts-new-rubin-hpc-chip-scientific-research-libraries/",
+   "source": "SiliconANGLE News",
+   "category": "compute",
+   "published": "2026-11-17T01:45:14+00:00"
   },
   {
    "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
@@ -44,13 +143,6 @@
    "published": "2026-11-17T00:45:30+00:00"
   },
   {
-   "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
-   "source": "Science Daily",
-   "category": "quantum",
-   "published": "2026-11-17T00:20:40+00:00"
-  },
-  {
    "title": "How Banco BMG moved from reactive to autonomous operations with AWS DevOps Agent",
    "url": "https://aws.amazon.com/blogs/mt/how-banco-bmg-moved-from-reactive-to-autonomous-operations-with-aws-devops-agent/",
    "source": "Amazon.com",
@@ -58,32 +150,18 @@
    "published": "2026-11-17T00:09:22+00:00"
   },
   {
-   "title": "Integrated QTL mapping and CRISPR screening in pooled iPSC-derived microglia reveals genetic drivers of neurodegenerative risk",
-   "url": "https://www.nature.com/articles/s41588-026-02843-0",
-   "source": "Nature.com",
-   "category": "health",
-   "published": "2026-11-17T00:00:00+00:00"
-  },
-  {
-   "title": "Astra for Law leads in legal intelligence",
-   "url": "https://openai.com/index/astra-law-6-2",
+   "title": "Strengthening NATO and allied cyber defenses with AI",
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-11-17T00:00:00+00:00"
   },
   {
-   "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-   "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "source": "Nvidia.com",
-   "category": "compute",
-   "published": "2026-11-16T23:00:05+00:00"
-  },
-  {
-   "title": "Humanoid Robot Makes Runway Debut at Tokyo Fashion Show",
-   "url": "https://newsonjapan.com/article/151409.php",
-   "source": "Newsonjapan.com",
-   "category": "robotics",
-   "published": "2026-11-16T22:53:30+00:00"
+   "title": "Introducing OpenAI for Chile",
+   "url": "https://openai.com/index/introducing-openai-for-chile",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-11-17T00:00:00+00:00"
   },
   {
    "title": "AI takes on more of the paperwork at the doctor\u2019s office",
@@ -93,81 +171,11 @@
    "published": "2026-11-16T21:58:31+00:00"
   },
   {
-   "title": "How the World\u2019s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-   "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T20:00:37+00:00"
-  },
-  {
-   "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-   "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-   "source": "Microsoft Research",
-   "category": "ai",
-   "published": "2026-11-16T17:01:35+00:00"
-  },
-  {
-   "title": "Broadening access to AI for scientists",
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-11-16T17:00:00+00:00"
-  },
-  {
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "url": "https://openai.com/index/strengthening-online-child-safety",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-11-16T17:00:00+00:00"
-  },
-  {
    "title": "NVIDIA SC26: Rubin HPC GPU With 50,000 CUDA Cores Due in 2028, 192-CPU Vera Racks in Early 2027, and a 13,000x Quantum Decoder",
    "url": "https://www.storagereview.com/news/nvidia-sc26-rubin-hpc-gpu-vera-cpu-hpc-rack-nemotron-for-science-quantum",
    "source": "Storagereview.com",
    "category": "compute",
    "published": "2026-11-16T16:49:16+00:00"
-  },
-  {
-   "title": "Intel bets on Classiq acquisition to turn Quantum efforts into commercially viable business \u2014 deal positions company as leading vendor of qubit chips, acquisition to close by the first half of 2027",
-   "url": "https://www.tomshardware.com/tech-industry/quantum-computing/intel-bets-on-classiq-acquisition-to-turn-quantum-efforts-into-commercially-viable-business-deal-positions-company-as-leading-vendor-of-qubit-chips-acquisition-to-close-by-the-first-half-of-2027",
-   "source": "Tom's Hardware UK",
-   "category": "quantum",
-   "published": "2026-11-16T16:30:00+00:00"
-  },
-  {
-   "title": "IBM, Nvidia and Fermilab plan a co-design platform for modular quantum computers",
-   "url": "https://cryptobriefing.com/ibm-nvidia-fermilab-quantum-co-design-platform/",
-   "source": "Crypto Briefing",
-   "category": "quantum",
-   "published": "2026-11-16T16:21:02+00:00"
-  },
-  {
-   "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-   "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T16:00:51+00:00"
-  },
-  {
-   "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-   "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-   "source": "Nvidia.com",
-   "category": "quantum",
-   "published": "2026-11-16T16:00:47+00:00"
-  },
-  {
-   "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-   "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-11-16T16:00:25+00:00"
-  },
-  {
-   "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-11-16T16:00:16+00:00"
   },
   {
    "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
@@ -191,11 +199,25 @@
    "published": "2026-11-16T15:43:01+00:00"
   },
   {
+   "title": "Altera Agilex 9 Direct RF FPGA Anchors a QPU-to-GPU Quantum Controller Design With OQC and NVIDIA NVQLink",
+   "url": "https://www.storagereview.com/news/altera-agilex-9-direct-rf-fpga-quantum-controller-oqc-nvidia-nvqlink",
+   "source": "Storagereview.com",
+   "category": "quantum",
+   "published": "2026-11-16T15:42:40+00:00"
+  },
+  {
    "title": "Dell Exascale Adds 32-Drive Liquid-Cooled Storage for AI Racks, and a 512-Core Air-Cooled PowerEdge M8825",
    "url": "https://www.storagereview.com/news/dell-exascale-liquid-cooled-storage-poweredge-m8825-openmanage-rack-scale-sc26",
    "source": "Storagereview.com",
    "category": "compute",
    "published": "2026-11-16T15:40:37+00:00"
+  },
+  {
+   "title": "Intel Diamond Rapids Xeon Gets Up to 1.6TB/s of Memory Bandwidth and 1.28GB of Cache Across 256 P-Cores",
+   "url": "https://www.storagereview.com/news/intel-diamond-rapids-1-6tb-s-memory-bandwidth-1-28gb-cache-gpu-d270-sc26",
+   "source": "Storagereview.com",
+   "category": "compute",
+   "published": "2026-11-16T15:39:46+00:00"
   },
   {
    "title": "Apple and OpenEvidence Seek 200,000 Consumers for Health AI Study",
@@ -34979,27 +35001,6 @@
    "source": "BusinessLine",
    "category": "compute",
    "published": "2026-08-14T11:44:35+00:00"
-  },
-  {
-   "title": "Chelsea, Elon and Tony: San Francisco lets you hire humanoid robot to clean your home for $30 an hour but there's a catch",
-   "url": "https://economictimes.indiatimes.com/news/international/global-trends/chelsea-elon-and-tony-san-francisco-lets-you-hire-humanoid-robot-to-clean-your-home-for-30-an-hour-but-theres-a-catch/articleshow/133239606.cms",
-   "source": "The Times of India",
-   "category": "robotics",
-   "published": "2026-08-14T11:27:17+00:00"
-  },
-  {
-   "title": "AI+ \u2022 Beyond Boundaries: AWE2027 Officially Launches",
-   "url": "https://www.prnewswire.com/news-releases/ai--beyond-boundaries-awe2027-officially-launches-302851715.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-14T08:34:00+00:00"
-  },
-  {
-   "title": "Ready For The World Humanoid Robot Games?",
-   "url": "https://www.rediff.com/sports/report/ready-for-the-world-humanoid-robot-games/20260814.htm",
-   "source": "Rediff.com",
-   "category": "robotics",
-   "published": "2026-08-14T08:32:13+00:00"
   }
  ]
 }
