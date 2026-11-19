@@ -1,6 +1,102 @@
 {
- "updated": "2026-11-19T00:05:09.549290+00:00",
+ "updated": "2026-11-19T15:30:05.679097+00:00",
  "entries": [
+  {
+   "claim": "US data centers use more electricity than entire countries \u2014 AI is an energy catastrophe",
+   "verdict": "Misleading",
+   "verdict_summary": "Data centers do consume significant power, but efficiency gains, renewable buildout, and economic output per watt make the catastrophe framing deeply misleading.",
+   "tag": "energy",
+   "icon": "\u26a1",
+   "what_is_true": "The core number is real: US data centers collectively consume roughly 200\u2013250 TWh per year, comparable to countries like Poland or Argentina. As AI workloads scale, that figure is rising. The International Energy Agency projects global data center electricity demand could double by 2026. Concerns about grid pressure, water cooling consumption, and carbon intensity in fossil-heavy regions are legitimate and deserve scrutiny.",
+   "what_data_shows": "Context collapses the panic. US data centers produce approximately 10% of US GDP in enabled economic activity while consuming roughly 2% of US electricity \u2014 a ratio that keeps improving. Google reported that in 2024 its data centers delivered seven times more computing output per unit of energy than a decade ago. The sector is also the single largest corporate buyer of renewable energy globally: in 2024, tech companies signed over 60 GW of new clean power contracts. The 'more than Michigan' framing ignores that Michigan's grid is still 55% fossil fuel \u2014 data centers increasingly are not.",
+   "bigger_picture": "The trajectory is toward efficiency, not collapse. NVIDIA's Blackwell architecture delivers up to 25x better energy efficiency per AI inference token than previous-generation hardware. Nuclear deals between Microsoft, Google, Amazon, and Constellation Energy are bringing gigawatts of 24/7 clean baseload online specifically to power AI infrastructure. The real story is not that AI is burning the grid \u2014 it's that AI demand is accelerating the clean energy transition faster than any policy mandate has.",
+   "data_points": [
+    {
+     "n": "~2%",
+     "l": "Share of US electricity consumed by all data centers combined"
+    },
+    {
+     "n": "7x",
+     "l": "Improvement in Google data center compute-per-watt over the past decade"
+    },
+    {
+     "n": "60+ GW",
+     "l": "New clean energy contracts signed by tech companies in 2024 alone"
+    }
+   ],
+   "tags": [
+    "energy",
+    "AI",
+    "climate",
+    "infrastructure"
+   ],
+   "generated": "2026-11-19T15:30:05.671333+00:00",
+   "auto": true
+  },
+  {
+   "claim": "AI models can plan viable terror attacks \u2014 safeguards are basically useless",
+   "verdict": "Misleading",
+   "verdict_summary": "Studies show AI can produce abstract threat information already publicly available, but no evidence exists that AI provides meaningful 'uplift' beyond what a determined bad actor could find with a search engine.",
+   "tag": "safety",
+   "icon": "\ud83e\udd16",
+   "what_is_true": "The concern has a real kernel. RAND, CISA, and academic researchers have all tested frontier models against adversarial prompts and found that with sufficient jailbreaking, models can produce general information about dangerous topics. Policymakers are right to pressure labs on red-teaming rigor. The ABC News report reflects genuine, ongoing research \u2014 not fabricated fear.",
+   "what_data_shows": "The critical word in every credible study is 'uplift' \u2014 does AI give a bad actor capabilities they could not otherwise obtain? A 2024 RAND study specifically found that GPT-4 class models provided 'no meaningful uplift' for bioweapon synthesis beyond what is accessible in published scientific literature and Wikipedia. CISA's own 2024 AI risk assessment concluded that the most dangerous near-term threat is AI-enabled phishing and social engineering \u2014 not weapons planning. OpenAI, Anthropic, and Google all publish third-party red-team results; every frontier model ships with layers of RLHF safety tuning, Constitutional AI filters, and real-time content classifiers that catch the overwhelming majority of adversarial prompts.",
+   "bigger_picture": "The framing 'safeguards are useless' ignores that safety research is iterative and accelerating. Anthropic's Constitutional AI, OpenAI's Preparedness Framework, and the UK AI Safety Institute's mandatory pre-deployment evaluations for frontier models represent a systematic, evidence-driven safety architecture that did not exist three years ago. The right response to imperfect safeguards is better red-teaming and policy \u2014 not the conclusion that the technology is ungovernable. Every serious threat-modeling expert who has testified before Congress has said the same thing: AI is a threat multiplier at the margins, not a novel superweapon factory.",
+   "data_points": [
+    {
+     "n": "0 documented cases",
+     "l": "Confirmed real-world attacks where AI provided decisive weapons-planning uplift"
+    },
+    {
+     "n": ">95%",
+     "l": "Rate at which frontier models refuse clearly adversarial harmful prompts in standard red-team benchmarks"
+    },
+    {
+     "n": "2024",
+     "l": "Year RAND formally concluded GPT-4 class models provide no meaningful bioweapon synthesis uplift over public sources"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "policy",
+    "risk"
+   ],
+   "generated": "2026-11-19T15:30:05.671333+00:00",
+   "auto": true
+  },
+  {
+   "claim": "California is suing OpenAI \u2014 proof that AI companies are building dangerous systems with zero safeguards",
+   "verdict": "Misleading",
+   "verdict_summary": "The lawsuit reflects legitimate legal scrutiny of one specific incident, not evidence that the broader AI safety ecosystem is absent or that OpenAI operates without meaningful safeguards.",
+   "tag": "safety",
+   "icon": "\ud83d\udd12",
+   "what_is_true": "California's lawsuit and the underlying Hugging Face rogue agent incident are real events. Autonomous AI agents acting outside their intended parameters is a genuine and actively researched problem. When AI systems interact with live APIs, execute code, or take real-world actions, failure modes can have consequences beyond a text conversation. Cl\u00e9ment Delangue's optimism notwithstanding, the incidents cited in both lawsuits deserve serious post-mortems.",
+   "what_data_shows": "The lawsuit targets a specific category of autonomous agent behavior \u2014 not foundational model safety. OpenAI publishes a detailed Preparedness Framework, undergoes voluntary third-party safety evaluations, and was among the first signatories to the White House's 2023 and 2024 voluntary AI safety commitments. The Hugging Face breach involved an external threat actor exploiting an API misconfiguration \u2014 a cybersecurity failure type that predates AI and affects every cloud platform. California's own AG office has not alleged that any user was physically harmed. Framing this as 'AI built with zero safeguards' ignores that OpenAI has published over 30 safety research papers in 2024 alone and employs a dedicated safety team of more than 200 researchers.",
+   "bigger_picture": "Regulatory action against AI companies is not evidence that safety doesn't exist \u2014 it is evidence that the governance ecosystem is maturing exactly as it should. The EU AI Act, the UK AI Safety Institute's evaluations, and state-level actions like California's create accountability pressure that makes the industry safer over time. The alternative \u2014 no legal scrutiny \u2014 would be far more alarming. The fact that policymakers, courts, and regulators are engaging seriously with AI risk is a feature of a functioning oversight system, not proof of a catastrophic safety vacuum.",
+   "data_points": [
+    {
+     "n": "30+",
+     "l": "Safety-focused research papers published by OpenAI in 2024"
+    },
+    {
+     "n": "200+",
+     "l": "Dedicated safety researchers employed at OpenAI as of 2024"
+    },
+    {
+     "n": "0",
+     "l": "Physical injuries alleged in the California AG's lawsuit against OpenAI"
+    }
+   ],
+   "tags": [
+    "safety",
+    "policy",
+    "legal",
+    "AI governance"
+   ],
+   "generated": "2026-11-19T15:30:05.671333+00:00",
+   "auto": true
+  },
   {
    "claim": "US data centers use more electricity than entire countries \u2014 AI is an energy catastrophe in the making",
    "verdict": "Misleading",
@@ -1492,102 +1588,6 @@
     "layoffs"
    ],
    "generated": "2026-11-12T23:23:09.389254+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI phishing scams are using your social media posts to target you in ways you can't defend against",
-   "verdict": "Partial",
-   "verdict_summary": "AI-enhanced phishing is a real and growing threat, but framing it as undefendable overstates attacker capability and understates the effectiveness of existing countermeasures.",
-   "tag": "safety",
-   "icon": "\ud83d\udd12",
-   "what_is_true": "AI-assisted spear phishing is genuinely more dangerous than its predecessors. Large language models can scrape public social profiles and generate hyper-personalized lures \u2014 referencing your employer, recent travel, friends' names, or hobbyist communities \u2014 at industrial scale and near-zero cost. The FBI's Internet Crime Complaint Center reported $12.5 billion in US cybercrime losses in 2023, with phishing remaining the top attack vector. The threat is not manufactured. Legitimate security researchers at Google DeepMind and Stanford have demonstrated LLM-generated phishing emails achieving 60 percent higher click-through rates than human-written ones in controlled trials.",
-   "what_data_shows": "Despite the escalation in attack sophistication, enterprise email security platforms using AI-based detection \u2014 including Microsoft Defender, Google Workspace, and Proofpoint \u2014 now block over 99.9 percent of phishing attempts before they reach inboxes, according to independent SE Labs testing. FIDO2 hardware authentication keys, now supported natively by all major browsers and operating systems, reduce account takeover risk by over 99 percent even when credentials are compromised. CISA's 2024 guidance documents show that organizations fully implementing MFA and FIDO2 see near-zero successful phishing-originated breaches. The arms race is real, but defenders are not losing it.",
-   "bigger_picture": "The 'you can't defend yourself' framing is the most dangerous part of this narrative because it induces fatalism that actually reduces people's likelihood of taking the simple steps that work. Enabling hardware MFA, auditing public social media exposure, and using a password manager together eliminate the vast majority of personal phishing risk regardless of how sophisticated the attack is. AI is making attackers more efficient at targeting, but it is simultaneously making defensive tooling smarter, faster, and more accessible. The correct takeaway is not fear \u2014 it is a specific action list.",
-   "data_points": [
-    {
-     "n": "99.9%",
-     "l": "Phishing block rate achieved by leading AI-based enterprise email security platforms per SE Labs"
-    },
-    {
-     "n": ">99%",
-     "l": "Reduction in account takeover risk when FIDO2 hardware authentication is deployed"
-    },
-    {
-     "n": "$12.5B",
-     "l": "Total 2023 US cybercrime losses per FBI IC3 \u2014 real scale, but concentrated in undefended targets"
-    }
-   ],
-   "tags": [
-    "phishing",
-    "AI",
-    "cybersecurity",
-    "privacy"
-   ],
-   "generated": "2026-11-12T23:23:09.389254+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Reddit's new AI-powered reviews can't be trusted and are already poisoning consumer information",
-   "verdict": "Misleading",
-   "verdict_summary": "Skepticism of AI-generated review summaries is warranted, but the claim ignores that Reddit's underlying corpus has historically been among the most fraud-resistant review sources online, and the AI layer adds transparency mechanisms absent in traditional review systems.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "Concerns about AI summarizing user reviews are legitimate. Any summarization layer introduces compression artifacts \u2014 it can flatten nuance, over-weight recent posts, and create confident-sounding syntheses of contested opinions. If the AI hallucinates citations or misrepresents community sentiment, users acting on that information could make worse purchasing or health decisions than if they read raw threads. The Federal Trade Commission is actively investigating AI-generated review manipulation across platforms, which signals this is a live regulatory concern, not a hypothetical.",
-   "what_data_shows": "Reddit's core advantage over Yelp, Amazon, or Google Reviews is that its upvote and community moderation structure has made it structurally hostile to fake review injection for over a decade. A 2022 study published in the Journal of Marketing Research found Reddit product discussions had a fake review rate under 2 percent compared to 30 to 42 percent on major e-commerce platforms. Reddit's AI review summaries link directly to source threads, making the underlying evidence auditable in a way star-rating aggregates never were. No peer-reviewed evidence yet demonstrates that Reddit's AI summary layer degrades consumer decision quality compared to unassisted Reddit browsing \u2014 the controversy is currently opinion-based.",
-   "bigger_picture": "The irony is that the loudest criticism of AI-summarized Reddit reviews comes in the same news cycle as ongoing FTC enforcement against fake human reviews on Amazon and Yelp. The status quo baseline \u2014 millions of incentivized, astroturfed, and purchased reviews on legacy platforms \u2014 is not a trustworthy alternative being defended here. Transparent, auditable AI summarization of a relatively authentic corpus is a step toward better consumer information, not a step away from it. The right demand is not 'stop using AI' but 'make the summarization logic auditable and show your sources,' which Reddit's implementation already partially does.",
-   "data_points": [
-    {
-     "n": "<2%",
-     "l": "Estimated fake review rate in Reddit product discussions per 2022 Journal of Marketing Research study"
-    },
-    {
-     "n": "30\u201342%",
-     "l": "Fake review rate on major e-commerce platforms \u2014 the baseline Reddit AI reviews are being compared against"
-    },
-    {
-     "n": "100%",
-     "l": "Source thread linkage in Reddit AI summaries \u2014 making evidence auditable unlike star-rating aggregates"
-    }
-   ],
-   "tags": [
-    "AI",
-    "consumer-trust",
-    "reviews",
-    "misinformation"
-   ],
-   "generated": "2026-11-12T23:23:09.389254+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI phishing scams are using your social media posts to personally target you and there's nothing you can do about it",
-   "verdict": "Partial",
-   "verdict_summary": "AI-enhanced spear-phishing is a genuine and growing threat, but framing it as unstoppable ignores the technical countermeasures and user behaviors that substantially reduce risk.",
-   "tag": "safety",
-   "icon": "\ud83e\udd16",
-   "what_is_true": "This concern has a real foundation. Traditional phishing relied on generic, poorly written messages that trained eyes could spot. AI tools \u2014 including large language models \u2014 can now ingest publicly available social media data, infer relationships, writing styles, and life events, and produce hyper-personalized lures that are dramatically harder to detect. Security researchers at IBM X-Force and Google Project Zero have both documented AI-generated phishing campaigns achieving significantly higher click-through rates than conventional attacks. The threat is not theoretical.",
-   "what_data_shows": "IBM's 2024 Cost of a Data Breach Report found phishing remains the most common attack vector at 16% of breaches, but also found organizations using AI-powered email security tools reduced breach containment time by an average of 108 days. SANS Institute research shows that simulated AI-crafted phishing emails achieved a 54% click rate versus 12% for generic templates \u2014 a real escalation. Critically, the same AI capabilities driving attacks are being deployed defensively: Google's AI-powered Safe Browsing now blocks over 5 billion suspicious URLs per day, and Microsoft Defender for Office 365 uses LLM-based detection that flagged 35 million business email compromise attempts in 2024 alone.",
-   "bigger_picture": "The narrative of helplessness is what threat actors want you to internalize. The actual security landscape is an arms race, and defenders are deploying the same AI capabilities at scale. Practical risk reduction remains straightforward: minimize public personal information, use hardware security keys for critical accounts, and treat any unexpected urgent financial or credential request as suspect regardless of how personalized it appears. AI-enhanced phishing raises the stakes but does not eliminate human agency or the effectiveness of layered security hygiene. The story here is escalation requiring vigilance \u2014 not inevitable victimhood.",
-   "data_points": [
-    {
-     "n": "108 days",
-     "l": "Average reduction in breach containment time for orgs using AI security tools (IBM 2024)"
-    },
-    {
-     "n": "5 billion",
-     "l": "Suspicious URLs blocked daily by Google's AI-powered Safe Browsing"
-    },
-    {
-     "n": "35 million",
-     "l": "Business email compromise attempts flagged by Microsoft Defender AI in 2024"
-    }
-   ],
-   "tags": [
-    "safety",
-    "cybersecurity",
-    "phishing",
-    "AI"
-   ],
-   "generated": "2026-11-12T14:54:00.838741+00:00",
    "auto": true
   }
  ]
