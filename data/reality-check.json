@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-02T16:24:10.973Z",
+ "updated": "2026-12-02T16:26:10.163Z",
  "entries": [
+  {
+   "claim": "AI has cracked quantum-proof encryption — our banks and data are no longer safe",
+   "verdict": "Misleading",
+   "verdict_summary": "Anthropic's finding is a theoretical cryptanalytic insight on a reduced version of a standard, not a practical break of deployed encryption systems.",
+   "tag": "safety",
+   "icon": "🔒",
+   "what_is_true": "The concern is not baseless noise. Post-quantum cryptography standards are genuinely consequential — NIST finalized its first post-quantum standards in 2024 precisely because quantum computers, once mature, could threaten RSA and elliptic-curve systems. Any credible finding that probes weaknesses in those new standards deserves serious scrutiny, and Anthropic's researchers publishing cryptanalytic work is a legitimate, peer-reviewable event worth tracking.",
+   "what_data_shows": "What Anthropic reportedly identified is a structural insight against a reduced or simplified variant of a NIST post-quantum candidate — not a full break of a deployed standard at operational parameters. CNET's own headline concedes labs 'probably haven't cracked bank encryption yet.' NIST's finalized standards (CRYSTALS-Kyber for key encapsulation, CRYSTALS-Dilithium for signatures) have undergone multi-year public cryptanalysis by hundreds of researchers globally. A single AI-assisted partial result on a weakened version does not constitute a practical attack. Banks do not run reduced-round cryptography in production.",
+   "bigger_picture": "This is exactly how cryptographic science is supposed to work: AI tools accelerating the discovery of theoretical weaknesses in a controlled research environment, before those standards are universally deployed. That is a feature, not a catastrophe. The cryptographic community now has more signal to harden implementations. The trajectory here is AI making our eventual post-quantum infrastructure more robust, not less — provided policymakers fund the transition timeline NIST and NSA have already outlined.",
+   "data_points": [
+    {
+     "n": "2024",
+     "l": "Year NIST finalized first post-quantum encryption standards after 6+ years of open global review"
+    },
+    {
+     "n": "82+",
+     "l": "Number of research teams that submitted candidates and scrutinized NIST's post-quantum process"
+    },
+    {
+     "n": "0",
+     "l": "Known practical breaks of CRYSTALS-Kyber or CRYSTALS-Dilithium at full operational parameters to date"
+    }
+   ],
+   "tags": [
+    "quantum",
+    "encryption",
+    "safety",
+    "AI"
+   ],
+   "generated": "2026-12-02T16:26:10.163Z",
+   "auto": true
+  },
+  {
+   "claim": "AI data centers are going to become massive abandoned eyesores — a stranded-asset disaster waiting to happen",
+   "verdict": "Misleading",
+   "verdict_summary": "Data center obsolescence is a real planning consideration, but current demand trajectories and adaptive reuse trends make mass abandonment far less likely than the analogy to coal plants suggests.",
+   "tag": "energy",
+   "icon": "⚡",
+   "what_is_true": "The historical precedent invoked here is real. Overbuilt infrastructure — from shopping malls to coal power plants — has left genuine economic and environmental damage in communities that hosted them. Data centers require massive upfront capital, consume significant land and water, and are geographically concentrated. If AI workloads consolidate or efficiency gains outpace demand, some facilities could be underutilized. Local governments signing 20-year tax incentive deals with hyperscalers are right to ask hard questions about exit clauses and site remediation obligations.",
+   "what_data_shows": "Global data center capacity demand is projected to grow at a CAGR of roughly 20% through 2030, according to McKinsey's 2024 infrastructure analysis. The IEA's 2024 report on electricity and data centers projects data center electricity consumption doubling by 2026, driven by AI inference workloads alone. Major hyperscalers — Microsoft, Google, Amazon — have committed over $300 billion in combined data center capex through 2027. Unlike a coal plant, data center infrastructure (power substations, fiber, cooling) is actively sought for adaptive reuse in advanced manufacturing, EV battery facilities, and semiconductor fabs, as demonstrated by multiple announced conversions in the U.S. Midwest in 2024.",
+   "bigger_picture": "The 'future eyesore' framing misses that data centers are uniquely repurposable assets in an electrification economy. The same high-voltage grid connections, reinforced flooring, and cooling infrastructure that serve AI compute clusters are exactly what advanced semiconductor packaging, green hydrogen electrolysis facilities, and battery gigafactories need. Demand risk exists at the margin for smaller, single-tenant facilities in secondary markets — but framing the entire sector as tomorrow's ghost towns ignores both current demand signals and the structural versatility of the asset class.",
+   "data_points": [
+    {
+     "n": "$300B+",
+     "l": "Combined data center capex committed by Microsoft, Google, and Amazon through 2027"
+    },
+    {
+     "n": "20%",
+     "l": "Projected CAGR for global data center capacity demand through 2030 (McKinsey, 2024)"
+    },
+    {
+     "n": "2x",
+     "l": "Expected increase in data center electricity consumption by 2026, per IEA 2024 report"
+    }
+   ],
+   "tags": [
+    "energy",
+    "AI",
+    "infrastructure",
+    "investment"
+   ],
+   "generated": "2026-12-02T16:26:10.163Z",
+   "auto": true
+  },
+  {
+   "claim": "Smart glasses are a surveillance crisis — they should be banned before they destroy privacy in public spaces",
+   "verdict": "Partial",
+   "verdict_summary": "The privacy risks of AI-enabled smart glasses are real and under-regulated, but a sales restriction is a blunt instrument that would suppress legitimate use cases before evidence-based policy frameworks have even been attempted.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The Liberal Democrats' call is not performative panic. Demonstrations — most visibly the Harvard students' 2024 project using Meta Ray-Bans and facial recognition APIs to identify strangers in real time and surface their home addresses — showed concretely that commodity smart glasses combined with publicly available AI can enable persistent, covert identification of individuals without consent. This is a qualitative shift from a phone camera: the form factor eliminates the social signal that you are being recorded. The asymmetry between wearer capability and subject awareness is a legitimate policy problem.",
+   "what_data_shows": "The Harvard 'I-XRAY' demonstration in October 2024 required only Meta Ray-Ban glasses, PimEyes facial search, and public data aggregation — no specialized hardware or hacking. However, Meta's Ray-Ban glasses already have an LED recording indicator required by hardware design, and Meta's terms of service prohibit use with facial recognition systems. The EU AI Act, fully applicable from 2026, classifies real-time remote biometric identification in public spaces as high-risk or prohibited depending on use case. The U.S. lacks equivalent federal law, but state-level biometric privacy statutes (Illinois BIPA, Texas, Washington) already provide cause of action for unauthorized facial recognition. A device sales ban would not address the underlying data infrastructure problem — PimEyes and similar scraped-face databases — that makes the attack possible.",
+   "bigger_picture": "The correct policy target is the facial recognition data layer and the aggregation pipelines, not the eyewear. Restricting smart glasses sales would harm blind and low-vision users who rely on assistive AR features, workers in logistics and manufacturing using hands-free interfaces, and surgeons using AR guidance tools — while doing nothing to prevent someone from accomplishing the same identification with a discreet phone. Evidence-based regulation that mandates recording indicators, restricts real-time biometric API access, and enforces existing biometric data laws is both more precise and more durable than a hardware sales ban.",
+   "data_points": [
+    {
+     "n": "2026",
+     "l": "Year EU AI Act prohibitions on real-time public biometric identification become fully enforceable"
+    },
+    {
+     "n": "3",
+     "l": "U.S. states with active biometric privacy statutes providing private right of action (IL, TX, WA)"
+    },
+    {
+     "n": "0",
+     "l": "Evidence that device sales restrictions, rather than data-layer regulation, have successfully curtailed facial recognition misuse in any jurisdiction to date"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "surveillance",
+    "regulation",
+    "AI"
+   ],
+   "generated": "2026-12-02T16:26:10.163Z",
+   "auto": true
+  },
   {
    "claim": "AI has cracked quantum-proof encryption — our data is no longer safe",
    "verdict": "Misleading",
@@ -1481,102 +1577,6 @@
     "misinformation"
    ],
    "generated": "2026-11-14T22:10:02.078167+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI chatbots are sending people to fake retail websites and can't be trusted for shopping recommendations",
-   "verdict": "Misleading",
-   "verdict_summary": "The risk is real but narrowly scoped, and AI platforms are actively deploying detection countermeasures that the study's framing ignores.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The concern has a genuine kernel. A study cited by The Verge found that some AI chatbots surfaced fraudulent or spoofed retail URLs when prompted for product recommendations. Hallucinated links and unverified merchant data are known failure modes in large language models, particularly when retrieval-augmented generation pipelines index low-quality or manipulated web content. No one serious in AI safety dismisses this — it is a real and documented limitation of current systems.",
-   "what_data_shows": "The study examined a specific, narrow test set of shopping queries and did not measure real-world consumer harm rates, conversion to fraud, or how the finding compares to identical risks in Google Search, social media ads, or email — all of which have well-documented and far larger fraud ecosystems. Google's own ad network served billions of fraudulent ad impressions before AI shopping tools existed. The FBI's 2023 Internet Crime Report logged $12.5 billion in total cybercrime losses, the vast majority attributable to social engineering and phishing via email and social platforms, not AI chatbot referrals. The study's framing implies a unique AI danger without establishing a baseline comparison.",
-   "bigger_picture": "Major AI platforms — Google, OpenAI, Microsoft — are integrating merchant verification layers, Safe Browsing APIs, and provenance tagging specifically to address link integrity. The correct response to this finding is iterative safety improvement, which is already happening at speed. Framing chatbots as uniquely dangerous for retail guidance while ignoring that sponsored search results and influencer affiliate links carry comparable or greater fraud risk sets an inconsistent and misleading standard for AI accountability.",
-   "data_points": [
-    {
-     "n": "$12.5B",
-     "l": "Total US cybercrime losses in 2023 per FBI IC3 — overwhelmingly from email and social, not AI chatbots"
-    },
-    {
-     "n": "3.4B",
-     "l": "Phishing emails sent daily globally, the dominant fraud vector dwarfing AI referral risk"
-    },
-    {
-     "n": "2024",
-     "l": "Year Google integrated real-time merchant verification into Gemini shopping recommendations"
-    }
-   ],
-   "tags": [
-    "safety",
-    "AI",
-    "retail",
-    "fraud"
-   ],
-   "generated": "2026-11-14T13:15:30.200913+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is destroying the trust between writers and readers and is killing authentic human writing",
-   "verdict": "Misleading",
-   "verdict_summary": "AI is changing the writing ecosystem in measurable ways, but the evidence does not support a generalized destruction of trust — and historical parallels suggest the craft adapts and survives.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The Atlantic's concern is not invented. AI-generated content now floods content farms, SEO mills, and low-margin publishing verticals. Studies from NewsGuard and others have documented thousands of AI-generated news sites operating with no human editorial oversight. Reader anxiety about authenticity is measurable — a 2023 Edelman survey found 57% of respondents were concerned about AI-generated misinformation. Writers facing displacement in commodity content markets face a real and not trivial economic disruption. These are legitimate pressures worth taking seriously.",
-   "what_data_shows": "The claim that trust itself is being destroyed conflates low-quality AI content farms with the broader writing ecosystem. Substack reported that its top 10 paid newsletters — all human-authored — collectively grew subscriber revenue by over 50% in 2023. The New York Times, The Atlantic itself, and longform outlets are seeing sustained or growing subscription bases precisely because readers are differentiating. A Reuters Institute 2024 Digital News Report found that trust in news brands, while historically low, did not decline further in 2023 despite the AI content explosion. The market is segmenting, not collapsing.",
-   "bigger_picture": "Every major shift in writing technology — the printing press, desktop publishing, blogging, social media — triggered identical predictions about the death of authentic authorship. What actually happened each time was a bifurcation: commodity content commoditized further while distinctive human voice commanded premium value. AI accelerates that bifurcation. The writers most at risk are those producing undifferentiated content; the writers least at risk are those with original perspective, reporting, and voice. That is not destruction — it is a reorganization that the industry has navigated before and is already navigating now.",
-   "data_points": [
-    {
-     "n": "50%+",
-     "l": "Revenue growth among Substack's top human-authored newsletters in 2023"
-    },
-    {
-     "n": "57%",
-     "l": "Share of respondents concerned about AI misinformation per 2023 Edelman Trust Barometer — concern is not the same as eroded trust in quality outlets"
-    },
-    {
-     "n": "0",
-     "l": "Net decline in trust scores for established news brands in Reuters Institute 2024 report despite AI content surge"
-    }
-   ],
-   "tags": [
-    "AI",
-    "media",
-    "writing",
-    "trust"
-   ],
-   "generated": "2026-11-14T13:15:30.200913+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Data centers are forcing lower-income and rural communities to pay higher energy prices to subsidize Big Tech",
-   "verdict": "Partial",
-   "verdict_summary": "Rate impacts on existing ratepayers are a documented and legitimate concern, but the economic picture is substantially more complex and largely positive for the communities hosting data centers.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "Cornell's research points to a real policy problem. When utilities must upgrade grid infrastructure to serve large-scale data center loads, those capital costs can be socialized across the existing ratepayer base through rate cases — meaning residents who derive no direct benefit from a hyperscale facility may see incremental increases in their electricity bills. This is not a hypothetical: utility commission filings in Virginia, Georgia, and Texas have documented cost-allocation disputes where data center load growth preceded rate adjustment requests. Rural and lower-income households, who spend a higher share of income on energy, feel these incremental increases more acutely.",
-   "what_data_shows": "The Cornell framing omits the substantial offsetting economic picture. A single large data center — typically 100-500MW — generates between $1.5B and $9B in direct economic output over a decade per Brookings Institution modeling, including construction jobs averaging $80,000+ annually, permanent operations roles, and local tax base expansion that funds schools and infrastructure. Virginia's data center corridor, home to 35% of the world's internet traffic, generates over $1B annually in state and local tax revenue. Multiple state utility commissions, including Virginia's SCC, are actively revising cost-allocation methodologies to ensure large commercial customers bear a proportionate share of infrastructure costs — the regulatory response is functioning.",
-   "bigger_picture": "The correct policy response to inequitable cost allocation is better utility regulation and transparent rate design — both of which are actively in progress. Framing this as Big Tech preying on rural residents ignores that data center investment has been one of the most significant drivers of economic activity in rural and post-industrial regions that have seen decades of disinvestment. The energy burden question is real and deserves rigorous regulatory attention; the solution is smarter cost allocation, not fewer data centers. The trend toward on-site renewable procurement and direct power purchase agreements by hyperscalers is also steadily reducing the grid upgrade burden that drives the concern in the first place.",
-   "data_points": [
-    {
-     "n": "$1B+",
-     "l": "Annual state and local tax revenue generated by Virginia's data center corridor alone"
-    },
-    {
-     "n": "35%",
-     "l": "Share of global internet traffic routed through Northern Virginia data centers, anchoring a massive regional economy"
-    },
-    {
-     "n": "$80,000+",
-     "l": "Average annual wage for data center construction jobs, well above median in most rural host counties"
-    }
-   ],
-   "tags": [
-    "energy",
-    "data centers",
-    "rural",
-    "equity"
-   ],
-   "generated": "2026-11-14T13:15:30.200913+00:00",
    "auto": true
   }
  ]
