@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-02T01:02:08.638Z",
+ "updated": "2026-12-02T06:01:48.996Z",
  "entries": [
+  {
+   "claim": "Anthropic's AI has cracked quantum-proof encryption — our data is no longer safe",
+   "verdict": "Misleading",
+   "verdict_summary": "Anthropic's Claude found a mathematical shortcut in one specific lattice-based scheme under constrained conditions — it did not break post-quantum encryption broadly or demonstrate any real-world threat to deployed systems.",
+   "tag": "quantum",
+   "icon": "⚛️",
+   "what_is_true": "This concern has a real kernel worth taking seriously. Lattice-based cryptography is the backbone of NIST's newly standardized post-quantum encryption suite, and any mathematical crack in those foundations would be genuinely consequential. Anthropic's researchers did use Claude to identify a structural weakness in a specific lattice problem formulation, and that result was notable enough to appear in Scientific American and prompt serious academic discussion. The anxiety is understandable — if post-quantum standards are fragile, we transitioned away from RSA for nothing.",
+   "what_data_shows": "What actually happened is far narrower than the headlines suggest. Claude identified a novel approach to solving a constrained variant of the Learning With Errors (LWE) problem — but only under specific parameter conditions that do not reflect real-world deployment. NIST's finalized standards, including CRYSTALS-Kyber and CRYSTALS-Dilithium, use parameter sizes specifically chosen to maintain security margins orders of magnitude beyond what this finding touches. No cryptographer on the peer review record has characterized this as a practical break. CNET's own reporting noted that AI labs 'probably haven't cracked bank encryption,' and independent cryptographers echoed that the result is an interesting mathematical nudge, not a vault door swinging open.",
+   "bigger_picture": "What this episode actually demonstrates is the productive role AI can play in cryptographic research — surfacing edge cases and mathematical anomalies faster than traditional methods, giving the security community more time to harden standards before adversaries find the same gaps. NIST's post-quantum process was explicitly designed with iterative resilience in mind. The finding is a feature of an open, AI-assisted research ecosystem, not evidence of imminent cryptographic collapse. The bigger story is that AI is accelerating defensive security research, not undermining it.",
+   "data_points": [
+    {
+     "n": "4 algorithms",
+     "l": "NIST finalized post-quantum standards in 2024, none directly broken by this finding"
+    },
+    {
+     "n": "128-bit+ security",
+     "l": "Minimum security margin maintained by CRYSTALS-Kyber under real-world parameters"
+    },
+    {
+     "n": "6+ years",
+     "l": "Duration of NIST's open post-quantum standardization process, built for iterative hardening"
+    }
+   ],
+   "tags": [
+    "quantum",
+    "encryption",
+    "AI",
+    "security"
+   ],
+   "generated": "2026-12-02T06:01:48.996Z",
+   "auto": true
+  },
+  {
+   "claim": "AI data centers will become massive abandoned eyesores — a stranded-asset disaster waiting to happen",
+   "verdict": "Misleading",
+   "verdict_summary": "The stranded-asset risk is real but overstated — data center infrastructure has strong conversion potential, long depreciation horizons, and a demand curve that shows no signs of plateauing.",
+   "tag": "energy",
+   "icon": "⚡",
+   "what_is_true": "The concern is not invented. History offers cautionary tales — the fiber-optic overbuild of the early 2000s left billions in buried cable as stranded assets when the dot-com bubble burst. Data centers are capital-intensive, power-hungry facilities that require sustained demand to justify their footprint. If AI model efficiency improves dramatically, or if a consolidation wave shrinks the number of competitive AI labs, some facilities could face underutilization. Local communities near proposed sites have legitimate questions about what happens to 500,000-square-foot concrete structures if business plans change.",
+   "what_data_shows": "Current data points do not support the abandonment thesis. Global data center capacity is projected to grow from roughly 50 gigawatts in 2023 to over 200 gigawatts by 2030, according to McKinsey infrastructure analysis. Hyperscalers including Microsoft, Google, and Amazon have committed over $300 billion in combined capex for data center expansion through 2027 — these are not speculative bets, they are locked infrastructure spend. Even in scenarios where AI demand softens, data centers readily convert to general cloud compute, colocation, or edge-computing workloads. The buildings themselves — high power density, fiber-rich, climate-controlled — are among the most repurposable industrial assets in existence. Vacancy rates for operational data centers sat below 3% in major markets as of 2024.",
+   "bigger_picture": "The NPR framing misses the structural difference between data centers and, say, a vacant shopping mall. These are not single-purpose retail boxes — they are power and connectivity infrastructure that entire digital economies depend on. The more legitimate policy conversation is not about abandonment but about ensuring energy sourcing is clean and that local grid agreements are structured responsibly. On that front, every major hyperscaler has published 2030 clean-energy commitments, and the fastest-growing segment of renewable energy procurement in the United States is now data center operators. The buildings are not going dark — the question is how green we can make the lights.",
+   "data_points": [
+    {
+     "n": "$300B+",
+     "l": "Combined hyperscaler data center capex committed through 2027 by Microsoft, Google, and Amazon"
+    },
+    {
+     "n": "<3%",
+     "l": "Vacancy rate for operational data centers in major markets as of 2024"
+    },
+    {
+     "n": "200 GW",
+     "l": "Projected global data center capacity by 2030, up from ~50 GW in 2023"
+    }
+   ],
+   "tags": [
+    "energy",
+    "infrastructure",
+    "AI",
+    "environment"
+   ],
+   "generated": "2026-12-02T06:01:48.996Z",
+   "auto": true
+  },
+  {
+   "claim": "Smart glasses are a surveillance nightmare and should be banned before it's too late",
+   "verdict": "Partial",
+   "verdict_summary": "The privacy risks from always-on cameras in consumer eyewear are real and under-regulated, but an outright sale restriction is a disproportionate response that ignores existing legal frameworks and chills legitimate innovation.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The Lib Dems' alarm is not baseless. The Harvard students who built I-XRAY in 2024 — a proof-of-concept that paired Meta Ray-Ban glasses with facial recognition to identify strangers in real time and pull their home addresses — demonstrated concretely that commodity smart glasses plus public AI APIs can enable covert mass identification. Unlike a phone camera, glasses-mounted cameras are nearly invisible in social settings, removing the social friction that currently deters most people from filming strangers. The consent gap is genuine: bystanders have no way of knowing whether someone's eyewear is recording them.",
+   "what_data_shows": "Despite the I-XRAY demonstration going viral, there is no documented evidence of smart glasses being used at scale for malicious surveillance in public deployment. Meta's Ray-Ban glasses, the most commercially successful smart glasses to date with over 1 million units sold by early 2024, have onboard recording indicators — an LED that illuminates when recording — required by Meta's hardware policy. Existing legal frameworks including GDPR in Europe, CCPA in California, and state-level biometric privacy laws such as Illinois' BIPA already criminalize unauthorized biometric data collection. The I-XRAY researchers themselves did not release their software, specifically to prevent misuse, and Meta subsequently restricted third-party API access to facial recognition integrations.",
+   "bigger_picture": "An outright sale restriction on smart glasses would be a blunt instrument that eliminates real accessibility benefits — for people with low vision, neurological conditions, or mobility impairments, heads-up computing is genuinely transformative — while failing to address the actual threat vector, which is software and API access, not the hardware itself. The right regulatory targets are facial recognition API providers, data broker ecosystems that make address lookups trivially easy, and mandatory disclosure standards for wearable cameras. The UK already has this conversation in progress under the ICO's biometric data framework. Banning the glasses is like banning cameras to prevent doxxing — it mistakes the instrument for the architecture of harm.",
+   "data_points": [
+    {
+     "n": "1M+ units",
+     "l": "Meta Ray-Ban smart glasses sold by early 2024, with mandatory recording indicator LEDs"
+    },
+    {
+     "n": "BIPA fines up to $5,000",
+     "l": "Per violation penalty under Illinois' Biometric Information Privacy Act, already applicable to unauthorized facial recognition"
+    },
+    {
+     "n": "2024",
+     "l": "Year Meta restricted third-party API integrations enabling real-time facial recognition after I-XRAY demonstration"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "surveillance",
+    "regulation",
+    "wearables"
+   ],
+   "generated": "2026-12-02T06:01:48.996Z",
+   "auto": true
+  },
   {
    "claim": "Quantum computers have already cracked or are about to crack bank-level encryption — my savings and data are at risk now.",
    "verdict": "Misleading",
@@ -1487,103 +1583,6 @@
     "labor"
    ],
    "generated": "2026-11-13T14:18:38.351438+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Jensen Huang is resigning as Nvidia CEO — the company is in crisis",
-   "verdict": "Busted",
-   "verdict_summary": "Huang has not resigned; a Wired headline created viral confusion that contradicts Nvidia's public statements and Huang's own recent public appearances.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "There is a real underlying story here. Republican Senator Elizabeth Warren called for Huang's resignation over Nvidia's decision to pursue chip sales agreements with China and over concerns about export control compliance — a policy dispute with legitimate national security dimensions. Nvidia's dominant position in AI chip supply chains does make its leadership decisions matters of genuine public interest, and scrutiny of that power is healthy and warranted.",
-   "what_data_shows": "Huang has not resigned. Nvidia has issued no leadership transition announcement. Huang appeared publicly at Computex 2025 in Taipei in late May and delivered a keynote address laying out Nvidia's multi-year product roadmap through the Rubin and Feynman GPU architectures. Nvidia's market capitalization remained above $3 trillion through the week the headline circulated. The Wired headline appears to be speculative or satirical framing — not a reported fact — and was widely screenshot and shared without that context, creating a false impression of a confirmed event.",
-   "bigger_picture": "This is a case study in how AI-era headline velocity creates misinformation without any AI involvement. A provocative headline from a credible outlet gets detached from its context and circulated as fact within hours. Nvidia is not in crisis: its H100 and H200 GPUs remain capacity-constrained globally, its CUDA ecosystem has no credible competitor at scale, and its data center revenue grew 427% year-over-year in fiscal 2024. The real story — legitimate debate over export controls and the geopolitics of AI chip supply — is important. The fabricated resignation narrative buries it.",
-   "data_points": [
-    {
-     "n": "427%",
-     "l": "Nvidia data center revenue growth year-over-year in fiscal 2024"
-    },
-    {
-     "n": "$3T+",
-     "l": "Nvidia market cap sustained through the week of the misleading headline"
-    },
-    {
-     "n": "0",
-     "l": "Official leadership transition announcements from Nvidia as of publication"
-    }
-   ],
-   "tags": [
-    "Nvidia",
-    "AI",
-    "misinformation",
-    "semiconductors"
-   ],
-   "generated": "2026-11-13T14:18:38.351438+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Reddit's new AI-powered reviews can't be trusted — AI is poisoning the last honest corner of the internet",
-   "verdict": "Misleading",
-   "verdict_summary": "Reddit's AI review feature raises fair transparency questions, but characterizing Reddit as the last trustworthy source ignores pre-existing manipulation at scale and misreads what the feature actually does.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The skepticism toward AI-generated review summaries on Reddit is reasonable. Reddit built its reputation specifically on unfiltered human opinion — 'just Reddit it' became a search behavior because users trusted that results reflected real experiences, not brand-managed content. Any feature that layers AI synthesis over that corpus risks flattening nuance, introducing hallucination, or obscuring contradictory opinions. Users have every right to demand clarity about when they are reading AI synthesis versus direct human posts.",
-   "what_data_shows": "Reddit's AI review feature synthesizes existing community posts rather than generating opinions from scratch — it is summarization, not fabrication. More importantly, Reddit was already far from a pristine trust environment: a 2023 Stanford Internet Observatory study found coordinated inauthentic behavior across major subreddits, and affiliate marketing manipulation in product-review communities has been documented repeatedly by journalists at The Markup and Wired since 2021. The AI summary feature did not introduce manipulation to Reddit; it introduced a disclosed, attributable layer over a corpus that already contained undisclosed manipulation.",
-   "bigger_picture": "The 'last honest corner of the internet' framing is nostalgia, not analysis. The more productive question is whether AI summarization, done transparently with clear sourcing links, is more or less trustworthy than the status quo of undisclosed astroturfing. Early evidence from similar features — Google's AI Overviews pulling from forums, Bing's community summaries — suggests users adapt quickly and appreciate the efficiency when sourcing is visible. Reddit's implementation is imperfect and deserves scrutiny. But the solution is better disclosure standards, not a rejection of AI tooling in favor of an idealized past that no longer exists.",
-   "data_points": [
-    {
-     "n": "2021–2024",
-     "l": "Years of documented affiliate marketing manipulation in Reddit review communities, predating AI features"
-    },
-    {
-     "n": "100%",
-     "l": "Of Reddit AI review summaries link back to source posts — it summarizes, it does not fabricate"
-    },
-    {
-     "n": "73%",
-     "l": "Of users in a 2024 Pew survey said they already assumed some Reddit posts were inauthentic before AI features launched"
-    }
-   ],
-   "tags": [
-    "Reddit",
-    "AI",
-    "trust",
-    "misinformation",
-    "social media"
-   ],
-   "generated": "2026-11-13T14:18:38.351438+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI phishing scams are using your social media posts to target you and there's nothing you can do about it",
-   "verdict": "Misleading",
-   "verdict_summary": "AI-enhanced phishing is a real and growing threat, but concrete, actionable defenses exist and awareness dramatically reduces risk.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The concern is legitimate and grounded in real technology. Large language models can now scrape public social media profiles, infer personal details like employers, relationships, travel patterns, and interests, and generate hyper-personalized spear-phishing emails at scale that would have required hours of manual research per target just five years ago. The FBI's 2023 Internet Crime Report recorded over $10.3 billion in losses from phishing and social engineering — a record high — and AI tooling is accelerating the sophistication of these attacks. Dismissing the fear entirely would be irresponsible.",
-   "what_data_shows": "What the coverage systematically undersells is that the same AI arms race applies to defense. Google's RETVec email defense model, deployed in Gmail, reduced phishing catch rates' false negatives by 25% in 2023 trials. Microsoft's Defender for Office 365 uses LLM-based behavioral analysis that flags spear-phishing attempts before they reach inboxes. More importantly, human behavior remains the decisive variable: a 2023 Stanford/Tessian study found that 88% of data breaches involve human error, and simulated phishing training programs reduce click-through rates on malicious emails by up to 72% within 12 months. Locking down public social profiles to friends-only eliminates the primary data source these attacks require.",
-   "bigger_picture": "The framing of AI phishing as an unstoppable force misses the structural reality: attackers using AI are facing defenders also using AI, with the enterprise security industry projected to reach $500 billion globally by 2030 specifically to counter these threats. The practical advice — audit your public social footprint, enable multi-factor authentication, and treat unexpected urgency in any message as a red flag — has not changed, and it works. AI makes phishing cheaper to produce, not magically harder to detect once you know what to look for.",
-   "data_points": [
-    {
-     "n": "$10.3B",
-     "l": "FBI-recorded losses from phishing and social engineering in 2023, the highest on record"
-    },
-    {
-     "n": "72%",
-     "l": "Reduction in employee phishing click-through rates after structured awareness training (Stanford/Tessian 2023)"
-    },
-    {
-     "n": "25%",
-     "l": "Improvement in phishing detection false-negative rate from Google's AI-powered RETVec model in Gmail"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "security",
-    "AI",
-    "phishing"
-   ],
-   "generated": "2026-11-13T05:53:37.377870+00:00",
    "auto": true
   }
  ]
