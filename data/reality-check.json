@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-02T06:01:48.996Z",
+ "updated": "2026-12-02T12:01:53.185Z",
  "entries": [
+  {
+   "claim": "AI has cracked quantum-proof encryption — our most secure data systems are already compromised",
+   "verdict": "Busted",
+   "verdict_summary": "No AI system has broken post-quantum cryptographic standards; the claim conflates a theoretical research finding with operational compromise of real-world systems.",
+   "tag": "quantum",
+   "icon": "⚛️",
+   "what_is_true": "The concern is not baseless from a headline-reading standpoint. Anthropic researchers did publish work showing a Claude model identified a structural property in a reduced-round or toy variant of a post-quantum algorithm. Cryptographic research routinely involves probing algorithms for weaknesses, and that process should be taken seriously. NIST only finalized its first post-quantum cryptography standards in 2024, meaning the transition to quantum-resistant infrastructure is genuinely ongoing and incomplete for many organizations.",
+   "what_data_shows": "The Anthropic finding involved a heavily simplified, non-production version of an algorithm — not NIST's finalized CRYSTALS-Kyber or CRYSTALS-Dilithium standards. No peer-reviewed publication has demonstrated a practical break of any NIST-approved post-quantum scheme by an AI system. CNET's own coverage explicitly states AI labs 'probably haven't cracked bank encryption yet,' and leading cryptographers including those at NIST's post-quantum team have not issued any emergency advisories. The distinction between finding a crack in a research toy and defeating deployed cryptography is enormous — equivalent to picking a padlock in a lab versus defeating a bank vault in the field.",
+   "bigger_picture": "This story is a case study in how legitimate cryptography research gets laundered into apocalyptic headlines. The actual trajectory here is positive: NIST finalized post-quantum standards ahead of schedule, major cloud providers including Google, AWS, and Cloudflare are already deploying hybrid post-quantum TLS, and the cryptographic community actively uses AI tools to stress-test algorithms before they reach production. The pipeline from 'researcher finds crack' to 'your bank account is exposed' requires dozens of additional steps that have not occurred. The real story is that cryptographic resilience is being built faster than threats are materializing.",
+   "data_points": [
+    {
+     "n": "2024",
+     "l": "Year NIST finalized its first post-quantum cryptography standards, ahead of the feared 'harvest now, decrypt later' quantum threat window"
+    },
+    {
+     "n": "0",
+     "l": "Number of NIST-approved post-quantum production standards broken by any AI system to date"
+    },
+    {
+     "n": "3+",
+     "l": "Major cloud providers (Google, AWS, Cloudflare) already deploying post-quantum hybrid TLS in production environments"
+    }
+   ],
+   "tags": [
+    "quantum",
+    "safety",
+    "cryptography"
+   ],
+   "generated": "2026-12-02T12:01:53.185Z",
+   "auto": true
+  },
+  {
+   "claim": "AI data centers are going to become abandoned eyesores — stranded assets that wreck communities just like old factories did",
+   "verdict": "Misleading",
+   "verdict_summary": "While obsolescence risk is real for any infrastructure, AI data centers are structurally more reusable, economically more durable, and more actively planned for than the industrial sites the comparison invokes.",
+   "tag": "energy",
+   "icon": "⚡",
+   "what_is_true": "The concern draws on genuine historical precedent. Post-industrial America is littered with abandoned factories, steel mills, and coal plants that devastated local economies and left environmental liabilities when industries shifted. Data centers do require massive upfront capital — hyperscale facilities routinely cost $1 billion or more — and AI compute demand is subject to rapid architectural shifts. If inference hardware generations turn over faster than depreciation cycles, some stranding is theoretically possible. Local communities that signed tax abatement deals in exchange for jobs and tax revenue have legitimate reasons to scrutinize these investments.",
+   "what_data_shows": "Data center infrastructure differs from factory infrastructure in critical ways. Power delivery, fiber connectivity, cooling systems, and physical security are all reusable across hardware generations — the shell and site work does not become obsolete when GPU generations change. McKinsey projects global data center capacity demand will grow at 19–22% CAGR through 2030. The IEA's 2024 Electricity report projects global data center electricity demand will roughly double by 2026, indicating sustained utilization pressure, not oversupply. Colocation providers including Equinix and Digital Realty have demonstrated 20+ year facility lifespans through multiple compute generations. Comparison to coal plants is structurally flawed: coal plants are fuel-dependent monocultures; data centers are general-purpose compute infrastructure.",
+   "bigger_picture": "The 'future eyesore' narrative misses that the grid infrastructure, fiber backbone, and power capacity built for data centers have permanent economic value regardless of which workloads run inside. Regions like Northern Virginia and central Iowa have seen sustained economic development tied to data center corridors that spans multiple technology cycles. The more productive policy conversation — which the NPR piece gestures at but the headline obscures — is about negotiating community benefit agreements, water usage transparency, and grid integration proactively. That conversation is happening, and it is producing better outcomes than the fatalistic framing suggests.",
+   "data_points": [
+    {
+     "n": "19–22% CAGR",
+     "l": "Projected global data center capacity demand growth through 2030, per McKinsey — indicating durable demand, not a bubble"
+    },
+    {
+     "n": "2x",
+     "l": "Expected doubling of global data center electricity demand by 2026, per IEA 2024 Electricity report"
+    },
+    {
+     "n": "20+ years",
+     "l": "Demonstrated operational lifespan of major colocation facilities through multiple compute hardware generations"
+    }
+   ],
+   "tags": [
+    "energy",
+    "infrastructure",
+    "AI"
+   ],
+   "generated": "2026-12-02T12:01:53.185Z",
+   "auto": true
+  },
+  {
+   "claim": "Smart glasses are a surveillance crisis waiting to happen — they should be banned before someone gets hurt",
+   "verdict": "Partial",
+   "verdict_summary": "The privacy risks from face-recognition-enabled smart glasses are real and documented, but a blanket sales restriction is a disproportionate response that would suppress legitimate uses while doing little to stop bad actors.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The Lib Dem call for restrictions follows a genuinely alarming demonstration: Harvard students published a project in late 2024 showing that Meta Ray-Ban smart glasses combined with facial recognition APIs could identify strangers in public in real time and surface their home address and phone number within seconds. That is not a theoretical threat — it was a working proof of concept. Facial recognition at the consumer hardware layer, with no opt-in from subjects, is a legitimate civil liberties concern that existing privacy frameworks in most jurisdictions were not designed to handle.",
+   "what_data_shows": "The Harvard demonstration used publicly available facial recognition APIs that are already regulated under emerging frameworks. Illinois' BIPA, the EU AI Act's classification of real-time public facial recognition as high-risk, and several US state-level biometric privacy laws already create liability for the specific attack vector demonstrated. Meta's Ray-Ban glasses do not ship with built-in facial recognition — the attack required pairing with a third-party API, a step that is addressable through API access controls rather than hardware bans. A 2023 ACLU analysis found that targeted regulation of facial recognition databases and API access is more effective at preventing the demonstrated harm than device-level restrictions, which can be circumvented with any camera-equipped wearable including phones and lapel cameras.",
+   "bigger_picture": "Smart glasses have documented positive applications in navigation assistance for the visually impaired, hands-free industrial inspection, real-time translation, and medical procedure support. A blanket sales restriction would eliminate these benefits while doing nothing to prevent the actual threat vector, which is unauthorized access to facial recognition APIs — a software and data governance problem, not a hardware problem. The right policy frame is mandatory opt-in consent databases for facial recognition, strict API access controls for real-time identification, and clear liability for misuse. That regulatory work is already underway in the EU and several US states. Banning the glasses is the kind of technically naive policy response that consistently fails to track where actual harms originate.",
+   "data_points": [
+    {
+     "n": "Seconds",
+     "l": "Time the Harvard proof-of-concept needed to identify a stranger and surface personal data — using a third-party API, not built-in hardware"
+    },
+    {
+     "n": "BIPA + EU AI Act",
+     "l": "Existing legal frameworks that already classify real-time public facial recognition as high-risk or legally actionable without additional hardware bans"
+    },
+    {
+     "n": "0",
+     "l": "Number of smart glasses models currently shipping with built-in real-time facial recognition — the attack vector is at the API layer, not the device layer"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "safety",
+    "regulation"
+   ],
+   "generated": "2026-12-02T12:01:53.185Z",
+   "auto": true
+  },
   {
    "claim": "Anthropic's AI has cracked quantum-proof encryption — our data is no longer safe",
    "verdict": "Misleading",
@@ -1487,102 +1580,6 @@
     "consumer"
    ],
    "generated": "2026-11-13T23:25:07.755393+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is destroying the trust between writers and readers — it is poisoning the entire publishing ecosystem",
-   "verdict": "Misleading",
-   "verdict_summary": "The trust concern is legitimate in narrow contexts, but evidence shows readers and writers are adapting, and human authorship remains clearly valued and commercially dominant.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The Atlantic's framing reflects a genuine anxiety shared by working writers and engaged readers. AI-generated content has flooded certain corners of the internet — particularly content farms, low-quality SEO articles, and self-publishing platforms — creating real signal-to-noise problems. Studies from the Reuters Institute and others confirm that general trust in online information has declined. Writers who built audiences on the promise of authentic human perspective have a legitimate stake in distinguishing their work from machine output. This is not a trivial concern.",
-   "what_data_shows": "Despite the flood of AI-generated text, human-authored content continues to command significant premium. Substack — the largest paid newsletter platform — reported over 3 million paid subscriptions in 2024, up from 1 million in 2021, driven explicitly by readers paying for trusted human voices. The New York Times, The Atlantic itself, and other prestige outlets have seen subscription growth, not collapse. A 2024 Nielsen Books report found that literary fiction and narrative nonfiction — genres most dependent on authentic human voice — saw sales growth. AI content has cannibalized low-value commodity writing, not high-trust authorship. The publishing ecosystem is bifurcating, not collapsing.",
-   "bigger_picture": "The story AI skeptics miss is that authentic human writing is becoming more valuable, not less, precisely because it is now scarce relative to synthetic text. Economists call this a scarcity premium. Readers are actively seeking signals of genuine authorship — bylines, track records, personal newsletters, live events — and paying for them. AI is doing to generic content writing what the printing press did to hand-copied manuscripts: it is commoditizing the low end while elevating the craft at the top. The destruction is real at the bottom of the market. The trust between serious writers and serious readers has never been more economically legible.",
-   "data_points": [
-    {
-     "n": "3M+",
-     "l": "Paid Substack subscriptions in 2024, tripling since 2021 — readers paying for trusted human voices"
-    },
-    {
-     "n": "Growth",
-     "l": "NYT, The Atlantic, and other prestige publications report subscription increases alongside AI content boom"
-    },
-    {
-     "n": "2024 Nielsen",
-     "l": "Literary fiction and narrative nonfiction sales grew — the genres most dependent on authentic human authorship"
-    }
-   ],
-   "tags": [
-    "jobs",
-    "AI",
-    "media",
-    "publishing"
-   ],
-   "generated": "2026-11-13T23:25:07.755393+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Data centers are forcing low-income and rural communities to subsidize Big Tech's AI power bills — it's environmental injustice",
-   "verdict": "Partial",
-   "verdict_summary": "The rate-subsidy concern is documented and real in specific utility markets, but the economic benefits to rural communities from data center siting are substantial and frequently omitted from the critique.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The Cornell study raises a documented phenomenon: in some regulated utility markets, large industrial customers like data centers negotiate favorable rate structures or receive grid infrastructure investments that are partially socialized across the broader ratepayer base. Rural and lower-income ratepayers, who lack the lobbying power of large industrial customers, can end up bearing a disproportionate share of transmission and grid upgrade costs. This dynamic is real, has been documented by utility regulators in Virginia, Georgia, and Iowa, and deserves policy attention. Dismissing it entirely would be wrong.",
-   "what_data_shows": "The countervailing evidence is substantial. Data centers are among the largest sources of new tax revenue and direct employment in rural America. The Northern Virginia data center corridor — the world's largest — generated over $2.5 billion in local tax revenue in 2023 alone, funding schools, roads, and public services. In rural Georgia, Microsoft and Google data center investments have been directly linked to county budget surpluses and broadband expansion. Lawrence Berkeley National Laboratory's 2024 US Data Center Energy report found that data centers increasingly co-locate with renewable energy projects, with over 40% of new hyperscale capacity paired with direct renewable power purchase agreements — meaning grid load growth is partly offset by new clean generation.",
-   "bigger_picture": "The honest policy conversation is about rate structure design, not whether data centers are net harmful to the communities that host them. Regulators in several states are already addressing cost allocation — requiring large industrial customers to pay for dedicated interconnection infrastructure rather than socializing it. That is a tractable, specific fix. The broader trajectory is positive: data centers are the fastest-growing source of economic investment in rural America, they are driving renewable energy buildout, and next-generation efficiency improvements — including liquid cooling and AI-optimized workloads — are reducing power intensity per unit of compute. The concern identifies a real policy gap; it does not identify a reason to slow AI infrastructure development.",
-   "data_points": [
-    {
-     "n": "$2.5B+",
-     "l": "Local tax revenue generated by Northern Virginia data centers in 2023 alone"
-    },
-    {
-     "n": "40%+",
-     "l": "New hyperscale data center capacity paired with direct renewable PPAs per Lawrence Berkeley National Lab 2024"
-    },
-    {
-     "n": "Policy fix",
-     "l": "Multiple state utility commissions already implementing dedicated interconnection cost rules for large industrial customers"
-    }
-   ],
-   "tags": [
-    "energy",
-    "data centers",
-    "equity",
-    "AI infrastructure"
-   ],
-   "generated": "2026-11-13T23:25:07.755393+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is destroying the trust between writers and readers — the whole creative relationship is broken",
-   "verdict": "Misleading",
-   "verdict_summary": "AI is changing the writer-reader relationship, but historical data shows creative disruptions consistently expand rather than destroy literary culture.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The concern is legitimate and grounded in real tension. AI-generated text is flooding platforms, making it genuinely harder for readers to know whether a human authored what they're reading. Studies from the Reuters Institute show declining trust in online content broadly, and writers — especially freelancers — are reporting real income losses as content farms replace human labor with AI output. The anxiety is not invented.",
-   "what_data_shows": "What the data does not support is the claim that trust itself is structurally collapsing. Substack reported surpassing 5 million paid subscriptions in 2024, up from 2 million in 2023 — driven entirely by readers paying specifically to access known human writers. Newsletter open rates for independent writers average 40–50%, dwarfing the 20% industry average for brand email. The market is bifurcating: AI content floods the commodity tier while premium human authorship commands higher prices and stronger loyalty than it did five years ago.",
-   "bigger_picture": "Every major communication technology — the printing press, desktop publishing, blogging — was accused of destroying the writer-reader bond. Each time, the ecosystem reorganized and human authorship found new value. AI is accelerating a sorting process that was already underway: audiences are actively seeking verified human voices, and platforms like Substack, Patreon, and Ghost are building the infrastructure to monetize exactly that. The writers who will suffer most are those producing undifferentiated commodity content — which was always the most precarious position. The claim mistakes a disruption for a destruction.",
-   "data_points": [
-    {
-     "n": "5M+",
-     "l": "Paid Substack subscriptions in 2024, up 150% in one year — readers paying for human writers"
-    },
-    {
-     "n": "40–50%",
-     "l": "Average open rate for independent newsletter writers, more than double the industry norm"
-    },
-    {
-     "n": "$1.3B",
-     "l": "Amount raised by writer-focused platforms (Substack, Ghost, Patreon) since 2022, betting on human authorship"
-    }
-   ],
-   "tags": [
-    "AI",
-    "media",
-    "creativity",
-    "labor"
-   ],
-   "generated": "2026-11-13T14:18:38.351438+00:00",
    "auto": true
   }
  ]
