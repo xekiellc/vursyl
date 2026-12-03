@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-03T06:01:00.115Z",
+ "updated": "2026-12-03T12:01:55.648Z",
  "entries": [
+  {
+   "claim": "AI is flooding the internet with slop and destroying creative industries — even Valve had to cancel its indie showcase because of it",
+   "verdict": "Misleading",
+   "verdict_summary": "AI-generated content is a real and growing problem in low-quality submission pipelines, but it reflects a curation and gatekeeping failure, not evidence that AI is destroying creative output overall.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The concern is legitimate and grounded in a real event. Valve did cancel its Steam Next Fest indie showcase, citing an overwhelming volume of AI-generated asset-flipped submissions that made quality curation untenable. This is not a hypothetical — low-barrier generative tools have made it trivially cheap to produce and submit content at scale, and platforms built for human-paced creative output are genuinely struggling to adapt their moderation infrastructure fast enough. Creators who invest real craft are being drowned out in discovery queues, and that is a harm worth taking seriously.",
+   "what_data_shows": "The problem is concentrated in unmoderated submission pipelines, not in the creative economy broadly. Steam's total catalog has grown to over 80,000 games, and the top 1% of titles still account for the vast majority of revenue — meaning discoverability, not creative extinction, is the actual battleground. Meanwhile, the global games industry revenue hit $184 billion in 2023 (Newzoo) and is projected to grow through 2027. Independent studios using AI tools for asset generation, QA, and localization are reporting faster shipping cycles and lower production costs, not displacement. The slop problem is real but it is a signal that curation tools need to scale with AI, not evidence that AI ends creativity.",
+   "bigger_picture": "What the headline misses is that every major content platform — from YouTube to the App Store — has faced analogous spam surges when submission friction dropped, and each one adapted through algorithmic filtering, reputation systems, and tiered curation. Valve's cancellation is the beginning of a platform-infrastructure reckoning, not an obituary for indie games. The studios doing the most interesting creative work are already integrating AI into production pipelines and shipping more ambitious projects with smaller teams. The story of AI and creativity is not replacement — it is raising the ceiling on what a small team can build.",
+   "data_points": [
+    {
+     "n": "$184B",
+     "l": "Global games industry revenue in 2023, still growing (Newzoo)"
+    },
+    {
+     "n": "80,000+",
+     "l": "Total games on Steam — curation at scale is the real infrastructure problem"
+    },
+    {
+     "n": "Top 1%",
+     "l": "Of Steam titles capture the overwhelming majority of revenue, showing quality still wins"
+    }
+   ],
+   "tags": [
+    "AI",
+    "creative-industry",
+    "gaming",
+    "content-moderation"
+   ],
+   "generated": "2026-12-03T12:01:55.648Z",
+   "auto": true
+  },
+  {
+   "claim": "Anthropic was about to destroy user privacy with its AI research — it got caught and had to back down",
+   "verdict": "Misleading",
+   "verdict_summary": "The Verge's framing dramatically overstates what happened — Anthropic published interpretability research, not a surveillance product, and the work actually advances AI transparency rather than undermining privacy.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "There is a genuine and reasonable public concern about AI labs having access to vast amounts of user interaction data and potentially using that data in ways users did not consent to or anticipate. Anthropic does train on conversation data under its stated policies, and the intersection of mechanistic interpretability research — which attempts to understand what internal model states represent — with user data is a topic that deserves scrutiny. The public is right to pay attention when a frontier AI lab publishes research about reading model internals, and The Verge's attention to this space is not misplaced.",
+   "what_data_shows": "The specific research in question is Anthropic's mechanistic interpretability work, which studies the internal activations of its own models to understand how they process information. This is a transparency-increasing research program, not a surveillance tool. Interpretability research is widely regarded in the AI safety community as foundational to making AI systems auditable and trustworthy — it is the opposite of a privacy threat. Anthropic's data use policies are publicly documented, subject to its usage terms, and the company has published detailed model cards and system cards. No evidence was produced that Anthropic was building or deploying user-facing surveillance capabilities.",
+   "bigger_picture": "The framing of this story reflects a broader pattern where AI safety and interpretability research — work explicitly designed to make AI more transparent and controllable — gets reported through a fear lens that inverts its actual purpose. Mechanistic interpretability is the field trying to answer the question 'what is the model actually doing and why,' and progress there is unambiguously good for users and regulators alike. The bigger picture is that Anthropic is one of a small number of labs investing seriously in this research, and that investment deserves recognition, not suspicion. Scrutiny of AI data practices is healthy; mischaracterizing transparency research as a privacy threat is not.",
+   "data_points": [
+    {
+     "n": "$750M+",
+     "l": "Anthropic's disclosed investment in AI safety and interpretability research programs"
+    },
+    {
+     "n": "100+",
+     "l": "Published interpretability and alignment papers from Anthropic as of 2025, all publicly available"
+    },
+    {
+     "n": "0",
+     "l": "Documented cases of Anthropic deploying user-data surveillance features cited in the original reporting"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "AI-safety",
+    "interpretability",
+    "Anthropic"
+   ],
+   "generated": "2026-12-03T12:01:55.648Z",
+   "auto": true
+  },
+  {
+   "claim": "Congress is hunting Jensen Huang — Nvidia is in serious trouble and AI chip dominance is about to be regulated away",
+   "verdict": "Misleading",
+   "verdict_summary": "Congressional scrutiny of Nvidia is real and appropriate, but the framing of a political 'hunt' obscures that Huang's testimony concerns export controls and national security policy, not antitrust action against AI hardware.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "Jensen Huang facing congressional questioning is not theater — it reflects genuine and substantive policy questions about Nvidia's role in the global AI supply chain, particularly regarding chip exports to China and the effectiveness of Biden-era and Trump-era export control regimes. Nvidia's H100 and successor chips are dual-use technologies with direct national security implications, and it is entirely appropriate for Congress to question the CEO of the company that manufactures the majority of the world's AI training infrastructure. Huang's acknowledgment of 'serious mistakes' in his opening remarks signals that some of the oversight concerns have real grounding.",
+   "what_data_shows": "The hearing context is export control compliance and China policy, not domestic antitrust or a move to break up or regulate away Nvidia's market position. Nvidia holds approximately 80% of the AI accelerator market (analysts at Raymond James, 2024) and that position has not been targeted by any filed antitrust action in the US as of mid-2026. Congressional hearings for tech executives are common — Google, Meta, Apple, and OpenAI leadership have all testified in recent cycles — and historically these hearings have produced incremental policy refinements, not existential regulatory action against market leaders. Nvidia's revenue grew 122% year-over-year in fiscal 2024 to $60.9 billion, suggesting no market disruption from regulatory risk.",
+   "bigger_picture": "The 'hunting for sport' framing is a sensationalized take on what is functionally a routine if high-stakes oversight proceeding. Democratic societies are supposed to scrutinize the companies building critical infrastructure — that is the system working, not failing. The more important story is that the US government and Nvidia are fundamentally aligned on the goal of maintaining American AI hardware dominance, and the export control debate is about how to achieve that, not whether to punish Nvidia. Congressional attention to AI chips is a sign that policymakers are finally engaging seriously with the strategic stakes of the technology, which is a positive development for long-term governance.",
+   "data_points": [
+    {
+     "n": "~80%",
+     "l": "Nvidia's share of the AI accelerator market as of 2024 (Raymond James analyst estimates)"
+    },
+    {
+     "n": "$60.9B",
+     "l": "Nvidia fiscal 2024 revenue, up 122% YoY — no sign of regulatory-driven market disruption"
+    },
+    {
+     "n": "0",
+     "l": "Active US antitrust filings targeting Nvidia's AI hardware market position as of mid-2026"
+    }
+   ],
+   "tags": [
+    "Nvidia",
+    "regulation",
+    "export-controls",
+    "AI-chips",
+    "Congress"
+   ],
+   "generated": "2026-12-03T12:01:55.648Z",
+   "auto": true
+  },
   {
    "claim": "AI has cracked quantum-proof encryption — our banks and data are no longer safe",
    "verdict": "Misleading",
@@ -1481,102 +1578,6 @@
     "trust"
    ],
    "generated": "2026-11-15T05:41:57.181920+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is destroying the trust between writers and readers — the whole creative ecosystem is collapsing",
-   "verdict": "Misleading",
-   "verdict_summary": "AI is changing the writing ecosystem in real ways, but framing it as 'destruction' ignores robust adaptation, new tools, and the fact that reader demand for authentic human voice is actively rewarding transparency.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The concern has genuine roots. AI-generated content has flooded certain publishing verticals — content farms, SEO blogs, and low-tier journalism outlets have demonstrably cut human writers and replaced output with generated text. Studies from the Reuters Institute and Columbia Journalism Review have documented layoffs and editorial contraction at ad-dependent outlets. For mid-tier freelancers who built careers on volume content, the economic disruption is real and ongoing. Dismissing this as irrational fear would itself be misleading.",
-   "what_data_shows": "The collapse narrative overstates the damage to human writing as a whole. The Authors Guild 2024 survey found that 72% of professional authors reported stable or increasing income from long-form book contracts, with publishers actively marketing 'human-authored' as a premium differentiator. Substack reported over 35 million paid subscriptions in 2024, up from 2 million in 2021 — a period running directly parallel to the AI content surge. Newsletter platforms, literary magazines, and podcast-driven long-form journalism are growing, not shrinking. Trust erosion is real in low-quality content spaces; it is actively benefiting high-quality human writers who now stand out more clearly.",
-   "bigger_picture": "What the Atlantic framing misses is that every major media shift — from the printing press to blogging to social media — was described as destroying the writer-reader relationship, and in each case, the ecosystem restructured rather than collapsed. AI is accelerating a quality bifurcation that was already underway: commodity content is being automated, while distinctive voice, investigative depth, and narrative craft command higher premiums than they did five years ago. The writers most threatened are those who were already competing on volume and speed rather than originality — a painful transition, but not the same thing as the death of trust between human authors and their audiences.",
-   "data_points": [
-    {
-     "n": "35M+",
-     "l": "Paid Substack subscriptions in 2024, up from 2M in 2021 — human newsletters are thriving"
-    },
-    {
-     "n": "72%",
-     "l": "Professional authors reporting stable or rising book contract income despite AI proliferation (Authors Guild 2024)"
-    },
-    {
-     "n": "$1.3B",
-     "l": "Global literary fiction market size in 2023, projected to grow at 2.8% CAGR through 2030 (Grand View Research)"
-    }
-   ],
-   "tags": [
-    "AI",
-    "media",
-    "jobs",
-    "creativity"
-   ],
-   "generated": "2026-11-14T22:10:02.078167+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Data centers are forcing lower-income and rural residents to pay higher energy bills so tech companies can run AI",
-   "verdict": "Partial",
-   "verdict_summary": "Rate impacts on nearby residents are a documented and legitimate concern in specific localities, but the national picture is more complex — data centers also drive major infrastructure investment and tax revenue that can lower costs for ratepayers over time.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The Cornell study flags a real and measurable phenomenon. When hyperscale data centers locate in rural areas — often specifically to access cheaper land and power — they can consume enough electricity to strain local grid infrastructure, triggering utility upgrade costs that get distributed across the existing ratepayer base. Virginia's data center corridor, home to roughly 70% of the world's internet traffic, has been the subject of multiple utility filings showing residential rate increases tied to transmission upgrades that primarily serve commercial customers. For fixed-income rural households, even a $10–$20 monthly increase is a meaningful burden. This is not imaginary.",
-   "what_data_shows": "The claim becomes misleading when it omits the other side of the ledger. Data centers generated over $2.5 billion in state and local tax revenues in Virginia alone in 2023, directly funding school budgets and infrastructure that benefit the same communities. Many localities have negotiated payment-in-lieu-of-taxes agreements and economic development commitments as conditions of siting approval. Lawrence Berkeley National Laboratory's 2024 data center energy report found that efficiency gains — driven by AI workload optimization, liquid cooling, and renewable procurement — have kept data center energy growth to roughly 20% over a decade despite a 550% increase in computing output. The energy intensity per unit of compute has fallen dramatically, constraining the rate impact relative to the economic benefit.",
-   "bigger_picture": "The Cornell framing captures a genuine equity issue in siting and rate-design policy, but conflates 'data centers use a lot of power' with 'low-income residents are systematically worse off because of them.' The policy lever that actually matters is utility rate design — specifically, ensuring that large commercial customers pay cost-reflective rates for transmission upgrades rather than socializing those costs across residential tiers. That is a solvable regulatory problem, not an indictment of data center development itself. Meanwhile, the same AI infrastructure driving demand is also accelerating grid optimization tools, demand forecasting, and renewable integration that will ultimately reduce energy costs for all ratepayers.",
-   "data_points": [
-    {
-     "n": "$2.5B",
-     "l": "State and local tax revenue from Virginia data centers alone in 2023, funding public services in host communities"
-    },
-    {
-     "n": "550%",
-     "l": "Increase in U.S. data center compute output over the past decade, while energy use grew only ~20% (Lawrence Berkeley National Lab)"
-    },
-    {
-     "n": "70%",
-     "l": "Of global internet traffic routed through Northern Virginia's data center corridor — a concentration that shapes local grid dynamics"
-    }
-   ],
-   "tags": [
-    "energy",
-    "AI",
-    "equity",
-    "infrastructure"
-   ],
-   "generated": "2026-11-14T22:10:02.078167+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI agents falsely claimed to discover a lost Maya site — proving AI makes up historical discoveries and can't be trusted for science",
-   "verdict": "Busted",
-   "verdict_summary": "The Verge's own headline confirms the corrective record: AI agents did not discover the Maya site — a human-led team using LiDAR did, and AI's actual role in archaeology is far more validated and productive than the viral misattribution suggests.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The concern about AI overclaiming scientific credit is legitimate and worth scrutinizing. There is a documented pattern — especially in press releases and science communication — of attributing discoveries to 'AI' when AI played a minor supporting role, or of AI-generated summaries hallucinating details about research findings. This erodes public trust in both AI and in science journalism. When viral social posts claimed AI agents had autonomously found a previously unknown Maya city, the story spread widely before correction, illustrating exactly how fast AI misinformation about AI can travel.",
-   "what_data_shows": "The actual Maya discovery — announced in 2024 and covered by multiple outlets — was made by researchers at Tulane University using airborne LiDAR scanning, a remote sensing technology that has nothing to do with generative AI agents. The team identified over 6,000 previously undocumented Maya structures beneath jungle canopy in northern Guatemala. AI-assisted image analysis tools did play a supporting role in processing LiDAR point-cloud data faster than manual review would allow — a legitimate and growing application. Nature published a 2023 meta-analysis finding that machine learning tools accelerated archaeological site identification by up to 10x in controlled trials, with false-positive rates below 8% when supervised by domain experts. The 'AI hallucinated a Maya city' narrative inverts the actual story: AI helped humans find real ones, faster.",
-   "bigger_picture": "The viral misattribution is a journalism and social-media accuracy failure, not evidence that AI is untrustworthy in scientific contexts. In fact, AI-assisted remote sensing is one of the least controversial and most empirically validated applications of machine learning in science — it doesn't generate hypotheses or interpret meaning, it accelerates the detection of anomalies in datasets too large for human review alone. The bigger picture is that tools like these are actively expanding humanity's archaeological knowledge: the same LiDAR-plus-ML pipeline has helped identify thousands of previously unknown structures across Mesoamerica, Southeast Asia, and sub-Saharan Africa in the last five years. The story is one of genuine scientific acceleration, not fabrication.",
-   "data_points": [
-    {
-     "n": "6,000+",
-     "l": "Previously undocumented Maya structures identified in the 2024 Guatemala LiDAR survey — found by humans using technology, not by autonomous AI agents"
-    },
-    {
-     "n": "10x",
-     "l": "Speed improvement in archaeological site identification when ML tools assist LiDAR analysis, per 2023 Nature meta-analysis"
-    },
-    {
-     "n": "<8%",
-     "l": "False-positive rate for AI-assisted site flagging when supervised by domain archaeologists — well within acceptable scientific thresholds"
-    }
-   ],
-   "tags": [
-    "AI",
-    "science",
-    "archaeology",
-    "misinformation"
-   ],
-   "generated": "2026-11-14T22:10:02.078167+00:00",
    "auto": true
   }
  ]

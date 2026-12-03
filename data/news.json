@@ -1,47 +1,188 @@
 {
- "updated": "2026-12-03T06:01:00.115Z",
+ "updated": "2026-12-03T12:01:55.648Z",
  "items": [
   {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI",
+   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "NVIDIA",
    "category": "compute",
-   "published": "2026-12-02T08:00:00.000Z"
+   "published": "2026-12-02T21:58:18.000Z"
   },
   {
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
    "source": "OpenAI",
    "category": "ai",
+   "published": "2026-12-02T20:00:00.000Z"
+  },
+  {
+   "title": "Drupal AI Initiative: Drupal AI Summit Paris 2026: Session Recap & Slide Decks",
+   "url": "https://www.drupal.org/about/ai/initiatives/blog/drupal-ai-summit-paris-2026-session-recap-slide-decks",
+   "source": "Drupal.org",
+   "category": "ai",
+   "published": "2026-12-02T11:54:08.000Z"
+  },
+  {
+   "title": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA",
+   "url": "https://biztoc.com/x/96ad32d7de44c2ad",
+   "source": "Biztoc.com",
+   "category": "compute",
+   "published": "2026-12-02T11:49:18.000Z"
+  },
+  {
+   "title": "HPE and Nvidia expand AI agent management and cost visibility tools",
+   "url": "https://biztoc.com/x/89c82a66a2dbb66e",
+   "source": "Biztoc.com",
+   "category": "compute",
+   "published": "2026-12-02T11:48:38.000Z"
+  },
+  {
+   "title": "Apple Looks to AI Chatbots to Help Sell Its Devices",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-looks-to-ai-chatbots-to-help-sell-its-devices/",
+   "source": "pymnts.com",
+   "category": "ai",
+   "published": "2026-12-02T11:45:19.000Z"
+  },
+  {
+   "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/",
+   "source": "Help Net Security",
+   "category": "ai",
+   "published": "2026-12-02T11:40:30.000Z"
+  },
+  {
+   "title": "Antseed’s peer-to-peer AI network surpasses one trillion tokens in seven months",
+   "url": "https://coinjournal.net/news/antseeds-peer-to-peer-ai-network-surpasses-one-trillion-tokens-in-seven-months/",
+   "source": "Coinjournal.net",
+   "category": "ai",
+   "published": "2026-12-02T11:38:34.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Jio Platforms, Accenture join hands to set up $480 million AI venture",
+   "url": "https://www.business-standard.com/companies/news/jio-platforms-accenture-join-hands-to-set-up-480-million-ai-venture-126120200800_1.html",
+   "source": "Business Standard",
+   "category": "ai",
+   "published": "2026-12-02T11:27:04.000Z"
+  },
+  {
+   "title": "Karnataka's Anthropic partnership puts AI skills and public services at the centre of its technology strategy",
+   "url": "https://timesofindia.indiatimes.com/technology/aiq/karnatakas-anthropic-partnership-puts-ai-skills-and-public-services-at-the-centre-of-its-technology-strategy/articleshow/136371342.cms",
+   "source": "The Times of India",
+   "category": "ai",
+   "published": "2026-12-02T11:18:30.000Z"
+  },
+  {
+   "title": "Insilico’s CEO created a non-opioid painkiller with AI and tested it on himself",
+   "url": "https://biztoc.com/x/5ed9d788371213f2",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-12-02T11:00:16.000Z"
+  },
+  {
+   "title": "Samsung’s humanoid robot could self-swap its dual batteries",
+   "url": "https://www.sammobile.com/news/samsungs-humanoid-robot-could-self-swap-its-dual-batteries/",
+   "source": "SamMobile",
+   "category": "robotics",
+   "published": "2026-12-02T10:22:02.000Z"
+  },
+  {
+   "title": "Exponential Gain in Clock Precision Using Quantum Correlated Ticks",
+   "url": "https://link.aps.org/doi/10.1103/ftym-1117",
+   "source": "Aps.org",
+   "category": "quantum",
+   "published": "2026-12-02T10:00:00.000Z"
+  },
+  {
+   "title": "AI Can Predict Who’s at High Risk for Cavities",
+   "url": "https://goodmenproject.com/featured-content/ai-can-predict-whos-at-high-risk-for-cavities/",
+   "source": "The Good Men Project",
+   "category": "health",
+   "published": "2026-12-02T09:30:39.000Z"
+  },
+  {
+   "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+   "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/",
+   "source": "InfoQ.com",
+   "category": "ai",
+   "published": "2026-12-02T09:00:00.000Z"
+  },
+  {
+   "title": "Xpeng plans to sell Turing chips to rival automakers and robotics companies",
+   "url": "https://technode.com/2026/12/02/xpeng-plans-to-sell-turing-chips-to-rival-automakers-and-robotics-companies/",
+   "source": "TechNode",
+   "category": "robotics",
+   "published": "2026-12-02T05:13:04.000Z"
+  },
+  {
+   "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion",
+   "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+   "source": "TechNode",
+   "category": "robotics",
+   "published": "2026-12-02T05:11:59.000Z"
+  },
+  {
+   "title": "XPENG’s IRON humanoid robot eyes 2027 sales at an EV-like price",
+   "url": "https://technode.com/2026/12/02/xpengs-iron-humanoid-robot-eyes-2027-sales-at-an-ev-like-price/",
+   "source": "TechNode",
+   "category": "robotics",
+   "published": "2026-12-02T03:52:12.000Z"
+  },
+  {
+   "title": "Mr.Robot opens Robotique at Mid Valley Megamall KL, featuring over 30 robotics and AI gadgets",
+   "url": "https://soyacincau.com/2026/12/02/mr-robot-robotique-mid-valley-kl-robotics-ai-gadgets/",
+   "source": "SoyaCincau.com",
+   "category": "robotics",
+   "published": "2026-12-02T02:36:46.000Z"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "Nvidia.com",
+   "category": "robotics",
+   "published": "2026-12-02T01:19:00.000Z"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-02T01:05:00.000Z"
+  },
+  {
+   "title": "Built to be fixed: Ubtech's Walker S3 shows China's humanoid race now turns on repair time, repeat orders",
+   "url": "https://www.digitimes.com/news/a20261201PD213/robot-s3-commercial-production-industrial.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-02T00:22:55.000Z"
+  },
+  {
+   "title": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
+   "url": "https://www.nature.com/articles/s41586-026-11360-3",
+   "source": "Nature.com",
+   "category": "health",
    "published": "2026-12-02T00:00:00.000Z"
   },
   {
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI",
-   "category": "ai",
+   "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+   "url": "https://www.nature.com/articles/s41586-026-11346-1",
+   "source": "Nature.com",
+   "category": "quantum",
    "published": "2026-12-02T00:00:00.000Z"
   },
   {
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-02T00:00:00.000Z"
+   "title": "Robot Makers Find Their Next Payday in Their Own Software",
+   "url": "https://biztoc.com/x/898d1d126ce390d5",
+   "source": "Biztoc.com",
+   "category": "robotics",
+   "published": "2026-12-01T23:53:50.000Z"
   },
   {
-   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
    "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T23:13:57.000Z"
-  },
-  {
-   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T22:23:50.000Z"
+   "category": "compute",
+   "published": "2026-12-01T22:12:59.000Z"
   },
   {
    "title": "Children, AI, and chatbots",
@@ -49,6 +190,55 @@
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-01T22:00:00.000Z"
+  },
+  {
+   "title": "A new form of memory helps robots learn complex skills",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "source": "MIT News AI",
+   "category": "robotics",
+   "published": "2026-12-01T21:35:00.000Z"
+  },
+  {
+   "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+   "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+   "source": "Nvidia.com",
+   "category": "compute",
+   "published": "2026-12-01T19:08:45.000Z"
+  },
+  {
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-01T18:00:22.000Z"
+  },
+  {
+   "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+   "url": "https://sidequestpays.com/",
+   "source": "Sidequestpays.com",
+   "category": "ai",
+   "published": "2026-12-01T17:55:43.000Z"
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "health",
+   "published": "2026-12-01T17:01:46.000Z"
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "published": "2026-12-01T16:58:29.000Z"
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI",
+   "category": "compute",
+   "published": "2026-12-01T16:30:00.000Z"
   },
   {
    "title": "New Raspberry Pi alternative offers a 9 TOPS NPU, up to 16 GB of RAM, M.2, and Wi-Fi 6",
@@ -147,6 +337,20 @@
    "source": "Wccftech",
    "category": "compute",
    "published": "2026-12-01T10:40:10.000Z"
+  },
+  {
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-01T10:00:52.000Z"
+  },
+  {
+   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "source": "NVIDIA",
+   "category": "ai",
+   "published": "2026-12-01T10:00:47.000Z"
   },
   {
    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
@@ -429,11 +633,25 @@
    "published": "2026-11-30T21:37:00.000Z"
   },
   {
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-30T21:00:00.000Z"
+  },
+  {
    "title": "New AI model predicts hidden disease risks from body shape",
    "url": "https://www.news-medical.net/news/20261130/New-AI-model-predicts-hidden-disease-risks-from-body-shape.aspx",
    "source": "News-Medical.Net",
    "category": "health",
    "published": "2026-11-30T20:07:27.000Z"
+  },
+  {
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "source": "Microsoft Research",
+   "category": "ai",
+   "published": "2026-11-30T17:00:54.000Z"
   },
   {
    "title": "Samsung may unveil its HE and HR next-gen robots at CES 2027",
@@ -511,6 +729,13 @@
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "title": "A new model helps AI and humans team up effectively",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-30T05:00:00.000Z"
   },
   {
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -34776,188 +35001,6 @@
    "source": "Fox News",
    "category": "robotics",
    "published": "2026-08-17T12:12:27+00:00"
-  },
-  {
-   "title": "Health Gorilla Appoints Lidia Niecko-Najjum as Chief Legal Officer and Ryan Smith as Chief Technology Officer",
-   "url": "https://www.prnewswire.com/news-releases/health-gorilla-appoints-lidia-niecko-najjum-as-chief-legal-officer-and-ryan-smith-as-chief-technology-officer-302852281.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T12:11:00+00:00"
-  },
-  {
-   "title": "OncoC4 Announces First Patient Dosing in Phase 1 Clinical Trial of ONC-783 for the Treatment of Advanced Solid Tumors",
-   "url": "https://www.prnewswire.com/news-releases/oncoc4-announces-first-patient-dosing-in-phase-1-clinical-trial-of-onc-783-for-the-treatment-of-advanced-solid-tumors-302852411.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T12:00:00+00:00"
-  },
-  {
-   "title": "28bio Launches CNS-3D Plasticity Organoids to Assess Drug Effects on Human Learning and Memory",
-   "url": "https://www.prnewswire.com/news-releases/28bio-launches-cns-3d-plasticity-organoids-to-assess-drug-effects-on-human-learning-and-memory-302852425.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T12:00:00+00:00"
-  },
-  {
-   "title": "Cerbo Launches AI Scribe, a Native AI Charting Experience Built for Direct-Pay, Functional, and Integrative Medicine Practices",
-   "url": "https://www.prnewswire.com/news-releases/cerbo-launches-ai-scribe-a-native-ai-charting-experience-built-for-direct-pay-functional-and-integrative-medicine-practices-302852822.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T11:53:00+00:00"
-  },
-  {
-   "title": "Global Unichip Corp hits new all-time high as July sales surge 158% year-over-year",
-   "url": "https://cryptobriefing.com/guc-stock-all-time-high-july-sales-surge/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T11:49:48+00:00"
-  },
-  {
-   "title": "Pulsenmore Receives Second AI Grant Within One Month: Israel Innovation Authority Approves $1.27 Million for SmartScan AI Program",
-   "url": "https://www.prnewswire.com/news-releases/pulsenmore-receives-second-ai-grant-within-one-month-israel-innovation-authority-approves-1-27-million-for-smartscan-ai-program-302852764.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T11:00:00+00:00"
-  },
-  {
-   "title": "Unitree’s New Robot Hits 12.66 m/s — Faster Than Usain Bolt Ever Ran",
-   "url": "https://biztoc.com/x/000a60e3a591f8a7",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-17T10:35:42+00:00"
-  },
-  {
-   "title": "Solid Power Eyes 2027 Electrolyte Output, Korea JV to Scale Solid-State Batteries",
-   "url": "https://www.marketbeat.com/instant-alerts/solid-power-eyes-2027-electrolyte-output-korea-jv-to-scale-solid-state-batteries-2026-08-17/?utm_source=yahoofinance&amp;utm_medium=yahoofinance",
-   "source": "MarketBeat",
-   "category": "compute",
-   "published": "2026-08-17T10:01:57+00:00"
-  },
-  {
-   "title": "TCS launches new agentic AI to transform drug development at scale",
-   "url": "https://www.business-standard.com/markets/capital-market-news/tcs-launches-new-agentic-ai-to-transform-drug-development-at-scale-126081700767_1.html",
-   "source": "Business Standard",
-   "category": "ai",
-   "published": "2026-08-17T10:01:31+00:00"
-  },
-  {
-   "title": "How their mother’s death spurred two brothers to speed up the drug discovery process through AI",
-   "url": "https://financialpost.com/technology/canadian-startup-using-ai-to-speed-up-drug-discovery",
-   "source": "Financial Post",
-   "category": "health",
-   "published": "2026-08-17T10:00:22+00:00"
-  },
-  {
-   "title": "Robotera plans IPO in Hong Kong as humanoid robot funding hits overdrive",
-   "url": "https://cryptobriefing.com/robotera-ipo-hong-kong-humanoid-robots/",
-   "source": "Crypto Briefing",
-   "category": "robotics",
-   "published": "2026-08-17T07:10:26+00:00"
-  },
-  {
-   "title": "Draft SHANTI Rules 2026: Government proposes nuclear liability, insurance framework for operators",
-   "url": "https://economictimes.indiatimes.com/news/india/draft-shanti-rules-2026-government-proposes-nuclear-liability-insurance-framework-for-operators/articleshow/133289194.cms",
-   "source": "The Times of India",
-   "category": "compute",
-   "published": "2026-08-17T06:48:57+00:00"
-  },
-  {
-   "title": "Ingenic launches IPO to join wave of mainland China chipmakers raising funds in Hong Kong",
-   "url": "https://biztoc.com/x/46597dd9dfa4506a",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-17T06:45:18+00:00"
-  },
-  {
-   "title": "What Nvidia's $500 billion Wall Street deal signals about the AI boom",
-   "url": "https://biztoc.com/x/2280de1b0849153f",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-17T06:29:55+00:00"
-  },
-  {
-   "title": "LG-Nvidia physical AI partnership speeds up as robotics chief reportedly heads to South Korea",
-   "url": "https://www.digitimes.com/news/a20260817PD220/lg-robotics-partnership-robot-development.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-17T06:28:36+00:00"
-  },
-  {
-   "title": "Best AI Models Compared: ChatGPT vs Gemini vs Claude",
-   "url": "https://www.geeky-gadgets.com/best-large-language-models-comparison/",
-   "source": "Geeky Gadgets",
-   "category": "ai",
-   "published": "2026-08-17T06:13:00+00:00"
-  },
-  {
-   "title": "China's Vertilite commits US$741M to InP laser chips for AI optical interconnects",
-   "url": "https://www.digitimes.com/news/a20260817PD215/inp-laser-chips-communications-manufacturing.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-17T06:09:23+00:00"
-  },
-  {
-   "title": "Nvidia closing in on US$100B credit guarantee deal for OpenAI's Ohio data center",
-   "url": "https://www.digitimes.com/news/a20260817VL215/nvidia-openai-data-center-infrastructure-chips.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-17T06:09:22+00:00"
-  },
-  {
-   "title": "Linux 7.2 debuts, Linus Torvalds says ‘new normal’ means he had to do it now ... or never?",
-   "url": "https://www.theregister.com/os-platforms/2026/08/17/linux-72-debuts-linus-torvalds-says-new-normal-means-he-had-to-do-it-now-or-never/5288250",
-   "source": "Theregister.com",
-   "category": "compute",
-   "published": "2026-08-17T06:01:32+00:00"
-  },
-  {
-   "title": "GitHub Copilot’s Latest Update Bets on Model Choice, Not Model Loyalty",
-   "url": "https://devops.com/github-copilots-latest-update-bets-on-model-choice-not-model-loyalty/",
-   "source": "DevOps.com",
-   "category": "ai",
-   "published": "2026-08-17T06:00:05+00:00"
-  },
-  {
-   "title": "Benchmarking Local LLM Inference with Quantized Models on Windows",
-   "url": "https://www.c-sharpcorner.com/article/benchmarking-local-llm-inference-with-quantized-models-on-windows/",
-   "source": "C-sharpcorner.com",
-   "category": "ai",
-   "published": "2026-08-17T05:30:19+00:00"
-  },
-  {
-   "title": "The Defender’s Window",
-   "url": "https://openai.com/index/the-defenders-window",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-17T05:30:00+00:00"
-  },
-  {
-   "title": "Akita eyes AI data center that could become Japan’s largest",
-   "url": "https://biztoc.com/x/5c0c88f60670ee35",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-17T05:14:12+00:00"
-  },
-  {
-   "title": "Luckfox Lyra PLC – A Linux-based Rockchip RK3506B industrial controller with RS232, RS422, RS485, CAN bus, and relays",
-   "url": "https://www.cnx-software.com/2026/08/17/luckfox-lyra-plc-a-linux-based-rockchip-rk3506b-industrial-controller-with-rs232-rs422-rs485-can-bus-and-relays/",
-   "source": "CNX Software",
-   "category": "compute",
-   "published": "2026-08-17T05:10:23+00:00"
-  },
-  {
-   "title": "Linux 7.2 Arrives With Cache Aware Scheduling After More Than a Year of Work",
-   "url": "https://itsfoss.com/news/linux-kernel-7-2-release/",
-   "source": "Itsfoss.com",
-   "category": "compute",
-   "published": "2026-08-17T05:08:16+00:00"
-  },
-  {
-   "title": "Henlius and Sandoz Enter Strategic Collaboration to Unlock Global Value of Biosimilars Platform",
-   "url": "https://www.prnewswire.com/news-releases/henlius-and-sandoz-enter-strategic-collaboration-to-unlock-global-value-of-biosimilars-platform-302852556.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T04:08:00+00:00"
   }
  ]
 }
