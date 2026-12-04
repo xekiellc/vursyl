@@ -1,33 +1,384 @@
 {
- "updated": "2026-12-04T12:01:00.039Z",
+ "updated": "2026-12-04T18:01:49.866Z",
  "items": [
   {
-   "title": "Could AI be used to predict pregnancy complications?",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "source": "MIT News AI",
-   "category": "health",
-   "published": "2026-12-03T22:00:00.000Z"
-  },
-  {
-   "title": "Seeing the future with enterprise AI",
-   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-   "source": "MIT News AI",
-   "category": "ai",
-   "published": "2026-12-03T21:35:00.000Z"
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-03T08:00:00.000Z"
+   "published": "2026-12-04T16:00:00.000Z"
   },
   {
-   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
    "source": "NVIDIA",
-   "category": "breakthroughs",
-   "published": "2026-12-02T21:58:18.000Z"
+   "category": "compute",
+   "published": "2026-12-03T23:53:06.000Z"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:41:53.000Z"
+  },
+  {
+   "title": "Google rolls out medical AI model MedGemma 2",
+   "url": "https://biztoc.com/x/789f5f3d10f469f6",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-12-03T17:58:43.000Z"
+  },
+  {
+   "title": "recallic-engine added to PyPI",
+   "url": "https://pypi.org/project/recallic-engine/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:57:25.000Z"
+  },
+  {
+   "title": "recallic-engine 0.1.0",
+   "url": "https://pypi.org/project/recallic-engine/0.1.0/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:57:25.000Z"
+  },
+  {
+   "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
+   "url": "https://biztoc.com/x/5fc02df8b98bca81",
+   "source": "Biztoc.com",
+   "category": "ai",
+   "published": "2026-12-03T17:57:23.000Z"
+  },
+  {
+   "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+   "source": "Nvidia.com",
+   "category": "compute",
+   "published": "2026-12-03T17:56:52.000Z"
+  },
+  {
+   "title": "Robots are finally folding towels",
+   "url": "https://www.popsci.com/technology/robots-folding-towels/",
+   "source": "Popular Science",
+   "category": "robotics",
+   "published": "2026-12-03T17:53:00.000Z"
+  },
+  {
+   "title": "agent-supply-chain-auditor added to PyPI",
+   "url": "https://pypi.org/project/agent-supply-chain-auditor/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:51:38.000Z"
+  },
+  {
+   "title": "sleap-connect 0.1.0a1",
+   "url": "https://pypi.org/project/sleap-connect/0.1.0a1/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:50:55.000Z"
+  },
+  {
+   "title": "ai-recap added to PyPI",
+   "url": "https://pypi.org/project/ai-recap/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:49:44.000Z"
+  },
+  {
+   "title": "nlp2sql 0.2.0rc23",
+   "url": "https://pypi.org/project/nlp2sql/0.2.0rc23/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:49:40.000Z"
+  },
+  {
+   "title": "Anthropic shares jump over 9% to record high, adding $140 billion in market value",
+   "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-jump-over-9-to-record-high-adding-140-billion-in-market-value/articleshow/136430540.cms",
+   "source": "Economictimes.com",
+   "category": "ai",
+   "published": "2026-12-03T17:46:46.000Z"
+  },
+  {
+   "title": "limen-agents 0.6.5",
+   "url": "https://pypi.org/project/limen-agents/0.6.5/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:45:51.000Z"
+  },
+  {
+   "title": "recallic-haystack 0.3.2",
+   "url": "https://pypi.org/project/recallic-haystack/0.3.2/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:45:21.000Z"
+  },
+  {
+   "title": "langflow-recallic 0.1.2",
+   "url": "https://pypi.org/project/langflow-recallic/0.1.2/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:45:12.000Z"
+  },
+  {
+   "title": "recallic-pydantic-ai 0.1.2",
+   "url": "https://pypi.org/project/recallic-pydantic-ai/0.1.2/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:45:01.000Z"
+  },
+  {
+   "title": "agent-framework-recallic 0.1.2",
+   "url": "https://pypi.org/project/agent-framework-recallic/0.1.2/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:44:52.000Z"
+  },
+  {
+   "title": "crewai-recallic 0.1.2",
+   "url": "https://pypi.org/project/crewai-recallic/0.1.2/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:44:43.000Z"
+  },
+  {
+   "title": "llama-index-memory-recallic 0.2.3",
+   "url": "https://pypi.org/project/llama-index-memory-recallic/0.2.3/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:44:34.000Z"
+  },
+  {
+   "title": "Jaishankar meets Temasek chairman and Anthropic official to discuss investment and technology cooperation",
+   "url": "https://www.thehindubusinessline.com/info-tech/jaishankar-meets-temasek-chairman-and-anthropic-official-to-discuss-investment-and-technology-cooperation/article71774510.ece",
+   "source": "BusinessLine",
+   "category": "ai",
+   "published": "2026-12-03T17:44:31.000Z"
+  },
+  {
+   "title": "langchain-recallic 0.1.3",
+   "url": "https://pypi.org/project/langchain-recallic/0.1.3/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:44:24.000Z"
+  },
+  {
+   "title": "recallic 0.3.5",
+   "url": "https://pypi.org/project/recallic/0.3.5/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:44:14.000Z"
+  },
+  {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "Nvidia.com",
+   "category": "quantum",
+   "published": "2026-12-03T17:43:50.000Z"
+  },
+  {
+   "title": "nova-llm 0.7.0",
+   "url": "https://pypi.org/project/nova-llm/0.7.0/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:43:40.000Z"
+  },
+  {
+   "title": "variably-sdk 2.25.1",
+   "url": "https://pypi.org/project/variably-sdk/2.25.1/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-03T17:42:15.000Z"
+  },
+  {
+   "title": "A 35-year-old American voice-over artist feared artificial intelligence could replace her profession; after creating two digital versions of her voice, she now earns more than $4,500 a month through AI licensing",
+   "url": "https://timesofindia.indiatimes.com/world/us/a-35-year-old-american-voice-over-artist-feared-artificial-intelligence-could-replace-her-profession-after-creating-two-digital-versions-of-her-voice-she-now-earns-more-than-4500-a-month-through-ai-licensing/articleshow/136430290.cms",
+   "source": "The Times of India",
+   "category": "ai",
+   "published": "2026-12-03T17:41:43.000Z"
+  },
+  {
+   "title": "An AI trained on 168,000 surgeries just outperformed doctors at a critical medical task",
+   "url": "https://cryptoslate.com/an-ai-trained-on-168000-surgeries-just-outperformed-doctors-at-a-critical-medical-task/",
+   "source": "CryptoSlate",
+   "category": "health",
+   "published": "2026-12-03T17:40:25.000Z"
+  },
+  {
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "source": "Research.google",
+   "category": "health",
+   "published": "2026-12-03T17:15:59.000Z"
+  },
+  {
+   "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+   "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+   "source": "CNBC",
+   "category": "robotics",
+   "published": "2026-12-03T17:15:25.000Z"
+  },
+  {
+   "title": "Beijing moves to break humanoid robots' data silos",
+   "url": "https://www.digitimes.com/news/a20261203VL209/beijing-data-it-2028-2026.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-03T16:10:00.000Z"
+  },
+  {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "source": "NVIDIA",
+   "category": "health",
+   "published": "2026-12-03T16:00:33.000Z"
+  },
+  {
+   "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
+   "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
+   "source": "Ibtimes.com.au",
+   "category": "quantum",
+   "published": "2026-12-03T15:41:46.000Z"
+  },
+  {
+   "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+   "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+   "source": "Nvidia.com",
+   "category": "robotics",
+   "published": "2026-12-03T15:02:05.000Z"
+  },
+  {
+   "title": "Engineered bacteria delivering TNF-targeting RNA interference induce transcriptional changes associated with TNF silencing in inflammatory bowel disease",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364128",
+   "source": "Plos.org",
+   "category": "health",
+   "published": "2026-12-03T14:00:00.000Z"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-03T14:00:00.000Z"
+  },
+  {
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "title": "We went to a black tie gala with a robot artist",
+   "url": "https://www.dazeddigital.com/art-photography/article/71456/1/we-went-to-a-black-tie-gala-ai-da-robot-painter-moco-gallery-london",
+   "source": "Dazed",
+   "category": "robotics",
+   "published": "2026-12-03T10:55:00.000Z"
+  },
+  {
+   "title": "qubitscope 0.2.33",
+   "url": "https://pypi.org/project/qubitscope/0.2.33/",
+   "source": "Pypi.org",
+   "category": "quantum",
+   "published": "2026-12-03T08:26:33.000Z"
+  },
+  {
+   "title": "kuavo-humanoid-sdk-ws 1.5.3b398",
+   "url": "https://pypi.org/project/kuavo-humanoid-sdk-ws/1.5.3b398/",
+   "source": "Pypi.org",
+   "category": "robotics",
+   "published": "2026-12-03T07:11:22.000Z"
+  },
+  {
+   "title": "Meet Freesia Gaul, the Australian student who used free MIT courses to learn engineering and build an award-winning virtual reality glove that lets users feel objects in digital worlds",
+   "url": "https://timesofindia.indiatimes.com/science/discovery/meet-freesia-gaul-the-australian-student-who-used-free-mit-courses-to-learn-engineering-and-build-an-award-winning-virtual-reality-glove-that-lets-users-feel-objects-in-digital-worlds/articleshow/136402613.cms",
+   "source": "The Times of India",
+   "category": "ai",
+   "published": "2026-12-03T05:26:05.000Z"
+  },
+  {
+   "title": "kuavo-humanoid-sdk-ws 1.5.3b394",
+   "url": "https://pypi.org/project/kuavo-humanoid-sdk-ws/1.5.3b394/",
+   "source": "Pypi.org",
+   "category": "robotics",
+   "published": "2026-12-03T03:46:33.000Z"
+  },
+  {
+   "title": "kuavo-humanoid-sdk 1.5.3b394",
+   "url": "https://pypi.org/project/kuavo-humanoid-sdk/1.5.3b394/",
+   "source": "Pypi.org",
+   "category": "robotics",
+   "published": "2026-12-03T03:46:20.000Z"
+  },
+  {
+   "title": "What if robots could share the same brain? From factories to pharmacies, Robbyant is exploring the possibilities",
+   "url": "https://technode.com/2026/12/03/what-if-different-robots-could-share-the-same-brain-from-factories-to-pharmacies-robbyant-is-trying-to-make-it-happen/",
+   "source": "TechNode",
+   "category": "robotics",
+   "published": "2026-12-03T03:02:02.000Z"
+  },
+  {
+   "title": "Hyundai Motor opens $2 billion EV factory in South Korea",
+   "url": "https://www.channelnewsasia.com/business/hyundai-motor-opens-2-billion-ev-factory-in-south-korea-6600951",
+   "source": "CNA",
+   "category": "compute",
+   "published": "2026-12-03T02:23:27.000Z"
+  },
+  {
+   "title": "Hyundai Motor opens US$2 billion EV factory in South Korea",
+   "url": "https://www.channelnewsasia.com/business/hyundai-motor-opens-us2-billion-ev-factory-in-south-korea-6600951",
+   "source": "CNA",
+   "category": "compute",
+   "published": "2026-12-03T02:23:00.000Z"
+  },
+  {
+   "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+   "url": "https://www.nature.com/articles/s41567-026-03481-3",
+   "source": "Nature.com",
+   "category": "quantum",
+   "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "title": "Inhibition of the EBF1–ITGB8 axis in the bone marrow niche ameliorates hallmarks of myelofibrosis",
+   "url": "https://www.nature.com/articles/s41556-026-02130-4",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "title": "AgiBot hits a US$9 billion valuation; now its robots have to prove they work",
+   "url": "https://www.digitimes.com/news/a20261202VL224/robot-revenue-shipments.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-02T23:47:54.000Z"
+  },
+  {
+   "title": "Quantum computing breakthrough: New technique resets qubits 45 times faster",
+   "url": "https://www.digitaljournal.com/article/quantum-computing-breakthrough-new-technique-resets-qubits-45-times-faster/",
+   "source": "Digital Journal",
+   "category": "quantum",
+   "published": "2026-12-02T22:22:25.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-02T20:00:00.000Z"
+  },
+  {
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-02T20:00:00.000Z"
+  },
+  {
+   "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+   "url": "https://onlinemediacafe.com/business/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding/",
+   "source": "Onlinemediacafe.com",
+   "category": "quantum",
+   "published": "2026-12-02T18:22:49.000Z"
   },
   {
    "title": "Azim Premji puts $1.5 billion into venture firm to back AI, hardware",
@@ -219,27 +570,6 @@
    "published": "2026-12-02T09:00:00.000Z"
   },
   {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI",
-   "category": "compute",
-   "published": "2026-12-02T08:00:00.000Z"
-  },
-  {
-   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "source": "NVIDIA",
-   "category": "robotics",
-   "published": "2026-12-02T01:19:00.000Z"
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-02T01:05:00.000Z"
-  },
-  {
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "url": "https://openai.com/business/customer-stories/godaddy",
    "source": "OpenAI",
@@ -261,25 +591,25 @@
    "published": "2026-12-02T00:00:00.000Z"
   },
   {
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "source": "NVIDIA",
+   "category": "ai",
+   "published": "2026-12-01T23:13:57.000Z"
+  },
+  {
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "source": "NVIDIA",
+   "category": "ai",
+   "published": "2026-12-01T22:23:50.000Z"
+  },
+  {
    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
    "source": "NVIDIA",
    "category": "compute",
    "published": "2026-12-01T22:12:59.000Z"
-  },
-  {
-   "title": "Children, AI, and chatbots",
-   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-   "source": "MIT News AI",
-   "category": "ai",
-   "published": "2026-12-01T22:00:00.000Z"
-  },
-  {
-   "title": "A new form of memory helps robots learn complex skills",
-   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-   "source": "MIT News AI",
-   "category": "robotics",
-   "published": "2026-12-01T21:35:00.000Z"
   },
   {
    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
@@ -294,21 +624,6 @@
    "source": "Sidequestpays.com",
    "category": "ai",
    "published": "2026-12-01T17:55:43.000Z"
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "health",
-   "published": "2026-12-01T17:01:46.000Z",
-   "breakthrough": true
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "published": "2026-12-01T16:58:29.000Z"
   },
   {
    "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -708,13 +1023,6 @@
    "source": "Nextgov",
    "category": "ai",
    "published": "2026-11-30T21:37:00.000Z"
-  },
-  {
-   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-   "source": "MIT News AI",
-   "category": "breakthroughs",
-   "published": "2026-11-30T21:00:00.000Z"
   },
   {
    "title": "New AI model predicts hidden disease risks from body shape",
@@ -34693,307 +35001,6 @@
    "source": "Redhat.com",
    "category": "compute",
    "published": "2026-08-18T00:00:00+00:00"
-  },
-  {
-   "title": "SpaceX, NVIDIA push space AI from lunar exploration toward orbital data centers",
-   "url": "https://www.digitimes.com/news/a20260817PD212/spacex-data-launch-infrastructure-cost.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-17T23:50:03+00:00"
-  },
-  {
-   "title": "European industrial suppliers gain from AI data center buildout",
-   "url": "https://www.digitimes.com/news/a20260817PD202/industrial-technology-data-growth-revenue.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-17T23:49:01+00:00"
-  },
-  {
-   "title": "South Korea telcos pass KRW1 trillion in first-half AI data center revenue",
-   "url": "https://www.digitimes.com/news/a20260817PD200/revenue-data-center-telecom-capacity-2026.html",
-   "source": "Digitimes",
-   "category": "compute",
-   "published": "2026-08-17T23:48:27+00:00"
-  },
-  {
-   "title": "RFK Jr., Quaid Announce New Federal Actions on Lyme Disease",
-   "url": "https://www.breitbart.com/health/2026/08/17/rfk-jr-dennis-quaid-hhs-lyme-tick-borne-disease/",
-   "source": "Breitbart News",
-   "category": "health",
-   "published": "2026-08-17T23:32:26+00:00"
-  },
-  {
-   "title": "It’s Official: No Man Can Outrun Our Robot Overlords",
-   "url": "https://gizmodo.com/its-official-no-man-can-outrun-our-robot-overlords-2000799565",
-   "source": "Gizmodo.com",
-   "category": "robotics",
-   "published": "2026-08-17T21:51:56+00:00"
-  },
-  {
-   "title": "femPAQ Turns a $1.97 Period Kit Into an AI Health Front Desk",
-   "url": "https://www.siliconsnark.com/fempaq-turns-a-1-97-period-kit-into-an-ai-health-front-desk/",
-   "source": "Siliconsnark.com",
-   "category": "health",
-   "published": "2026-08-17T21:49:15+00:00"
-  },
-  {
-   "title": "Predicate Uses Voice & Vital Signs to Spot Health Risks",
-   "url": "https://www.hypepotamus.com/predicate-voice-vital-signs-healthcare-ai/",
-   "source": "Hypepotamus.com",
-   "category": "health",
-   "published": "2026-08-17T21:40:02+00:00"
-  },
-  {
-   "title": "Show HN: Gene Inspector Pro – I built a tool for exploring your own genome",
-   "url": "https://gene-inspector.pro/",
-   "source": "Gene-inspector.pro",
-   "category": "health",
-   "published": "2026-08-17T20:31:09+00:00"
-  },
-  {
-   "title": "Q&A: Rethinking how innovation happens",
-   "url": "https://news.mit.edu/2026/qa-eugene-fitzgerald-rethinking-how-innovation-happens-0817",
-   "source": "MIT News AI",
-   "category": "ai",
-   "published": "2026-08-17T19:50:00+00:00"
-  },
-  {
-   "title": "Stripe strikes mega-deal for OpenRouter",
-   "url": "https://biztoc.com/x/b4b4a584a2189db6",
-   "source": "Biztoc.com",
-   "category": "ai",
-   "published": "2026-08-17T18:42:32+00:00"
-  },
-  {
-   "title": "Apple will begin assembling Mac Minis at Foxconn's Houston plant later this year",
-   "url": "https://www.techspot.com/news/113507-apple-begin-assembling-mac-minis-foxconn-houston-plant.html",
-   "source": "TechSpot",
-   "category": "compute",
-   "published": "2026-08-17T18:38:00+00:00"
-  },
-  {
-   "title": "IREN delivers first AI cloud deployment to Microsoft under $9.7B deal",
-   "url": "https://cryptobriefing.com/iren-microsoft-ai-cloud-deployment-2/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T18:37:41+00:00"
-  },
-  {
-   "title": "Wispr Flow Raises $280 Million and Debuts Voice AI Model",
-   "url": "https://www.pymnts.com/news/investment-tracker/2026/wispr-flow-raises-280-million-and-debuts-voice-ai-model/",
-   "source": "pymnts.com",
-   "category": "ai",
-   "published": "2026-08-17T18:36:47+00:00"
-  },
-  {
-   "title": "Nvidia to provide up to $105 billion guarantee for OpenAI's Ohio data centre",
-   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-to-provide-up-to-105-billion-guarantee-for-openais-ohio-data-center/articleshow/133304965.cms",
-   "source": "The Times of India",
-   "category": "compute",
-   "published": "2026-08-17T18:34:20+00:00"
-  },
-  {
-   "title": "Show HN: HarnessRouter: Unified interface for agent harnesses",
-   "url": "https://github.com/harnessrouter/harnessrouter",
-   "source": "Github.com",
-   "category": "ai",
-   "published": "2026-08-17T18:33:38+00:00"
-  },
-  {
-   "title": "OpenAI Announces Massive Data Center In Ohio With $105 Billion Nvidia Guarantee",
-   "url": "https://news.slashdot.org/story/26/08/17/1831220/openai-announces-massive-data-center-in-ohio-with-105-billion-nvidia-guarantee",
-   "source": "Slashdot.org",
-   "category": "compute",
-   "published": "2026-08-17T18:33:00+00:00"
-  },
-  {
-   "title": "Pentagon pressure to move AI faster drives Smack's new funding round, CEO says",
-   "url": "https://www.channelnewsasia.com/business/pentagon-pressure-move-ai-faster-drives-smacks-new-funding-round-ceo-says-6324476",
-   "source": "CNA",
-   "category": "ai",
-   "published": "2026-08-17T18:31:55+00:00"
-  },
-  {
-   "title": "Britain Is Spending 22 Million Pounds to Grow Miniature Human Organs from NHS Patients and Test Drugs on Them",
-   "url": "https://www.medicaldaily.com/uk-organoids-drug-testing-cambridge-hub-477412",
-   "source": "Medical Daily",
-   "category": "health",
-   "published": "2026-08-17T18:31:10+00:00"
-  },
-  {
-   "title": "Siemens and Reinhausen turn up the voltage for hungry AI racks",
-   "url": "https://www.theregister.com/on-prem/2026/08/17/siemens-and-reinhausen-turn-up-the-voltage-for-hungry-ai-racks/5288565",
-   "source": "Theregister.com",
-   "category": "compute",
-   "published": "2026-08-17T18:30:11+00:00"
-  },
-  {
-   "title": "Mathematical framework connects biological principles to manufacturable, adaptive materials",
-   "url": "https://news.mit.edu/2026/mathematical-framework-connects-biological-principles-manufacturable-adaptive-material-0817",
-   "source": "Mit.edu",
-   "category": "breakthroughs",
-   "published": "2026-08-17T18:30:00+00:00"
-  },
-  {
-   "title": "Grok 4.6 ranks third on the Artificial Analysis Healthcare and Medical Index",
-   "url": "https://cryptobriefing.com/grok-4-6-healthcare-medical-index-ranking/",
-   "source": "Crypto Briefing",
-   "category": "ai",
-   "published": "2026-08-17T18:26:21+00:00"
-  },
-  {
-   "title": "Robinhood rolls out Agentic Trading for crypto and equities",
-   "url": "https://cryptobriefing.com/robinhood-agentic-trading-crypto-equities/",
-   "source": "Crypto Briefing",
-   "category": "ai",
-   "published": "2026-08-17T18:23:32+00:00"
-  },
-  {
-   "title": "Nvidia pledges $105B in credit support for OpenAI’s massive Ohio data center",
-   "url": "https://cryptobriefing.com/nvidia-105b-openai-ohio-data-center/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T18:21:05+00:00"
-  },
-  {
-   "title": "Developing Nemotron 3.5 Lightning NVFP4 with QAD Using NVIDIA Model Optimizer",
-   "url": "https://developer.nvidia.com/blog/developing-nemotron-3-5-lightning-nvfp4-with-qad-using-nvidia-model-optimizer/",
-   "source": "Nvidia.com",
-   "category": "ai",
-   "published": "2026-08-17T18:13:08+00:00"
-  },
-  {
-   "title": "Hollywood cuts first-ever AI copyright deal with TikTok’s ByteDance",
-   "url": "https://nypost.com/2026/08/17/business/hollywood-cuts-first-ever-ai-copyright-deal-with-tiktoks-bytedance/",
-   "source": "New York Post",
-   "category": "ai",
-   "published": "2026-08-17T18:10:08+00:00"
-  },
-  {
-   "title": "NVIDIA Nemotron 3.5 Lightning now available in Amazon SageMaker JumpStart",
-   "url": "https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-lightning-now-available-in-amazon-sagemaker-jumpstart/",
-   "source": "Amazon.com",
-   "category": "ai",
-   "published": "2026-08-17T18:06:33+00:00"
-  },
-  {
-   "title": "Venice crosses $100M in annualized revenue as privacy-first AI model gains traction",
-   "url": "https://cryptobriefing.com/venice-ai-100m-annualized-revenue/",
-   "source": "Crypto Briefing",
-   "category": "ai",
-   "published": "2026-08-17T17:57:15+00:00"
-  },
-  {
-   "title": "GPU Offload in Rust: Portable, Safe, and Fast",
-   "url": "https://arxiv.org/abs/2608.13759",
-   "source": "Arxiv.org",
-   "category": "compute",
-   "published": "2026-08-17T17:54:59+00:00"
-  },
-  {
-   "title": "The World’s Largest Electric Hybrid Aircraft Has Flown For The First Time",
-   "url": "https://www.ponoko.com/blog/ponoko/the-worlds-largest-electric-hybrid-aircraft-has-flown-for-the-first-time/",
-   "source": "Ponoko.com",
-   "category": "robotics",
-   "published": "2026-08-17T16:59:28+00:00"
-  },
-  {
-   "title": "Is Shipyard Welding the Right First Job for Humanoid Robots?",
-   "url": "https://spectrum.ieee.org/persona-ai-humanoid-robot-welding",
-   "source": "Ieee.org",
-   "category": "robotics",
-   "published": "2026-08-17T15:33:42+00:00"
-  },
-  {
-   "title": "First came self-driving cars. Now, Waymo veterans are building autonomous construction equipment.",
-   "url": "https://www.businessinsider.com/bedrock-robotics-construction-ai-excavators-2026-8#article",
-   "source": "Business Insider",
-   "category": "robotics",
-   "published": "2026-08-17T15:00:01+00:00"
-  },
-  {
-   "title": "OpenAI Locks In Lease for Huge Data Center in Ohio With Backing From Nvidia",
-   "url": "https://biztoc.com/x/0483e30ecc7d47fe",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-17T12:53:37+00:00"
-  },
-  {
-   "title": "Stripe acquires AI model gateway OpenRouter for $7 billion",
-   "url": "https://qz.com/stripe-acquiring-openrouter-ai-model-gateway-7-billion-081726",
-   "source": "Quartz India",
-   "category": "ai",
-   "published": "2026-08-17T12:48:18+00:00"
-  },
-  {
-   "title": "Nvidia invests up to $3B to support OpenAI’s Ohio AI campus",
-   "url": "https://cryptobriefing.com/nvidia-invests-billions-openai-ohio-ai-campus/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T12:47:05+00:00"
-  },
-  {
-   "title": "Duos Technologies signs $500M hosting deal with Axe Compute for 55 MW of AI data center capacity",
-   "url": "https://cryptobriefing.com/duos-technologies-500m-axe-compute-deal/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T12:44:20+00:00"
-  },
-  {
-   "title": "Nvidia to provide up to $105 billion guarantee for OpenAI's Ohio data center",
-   "url": "https://www.channelnewsasia.com/business/nvidia-provide-up-105-billion-guarantee-openais-ohio-data-center-6323971",
-   "source": "CNA",
-   "category": "compute",
-   "published": "2026-08-17T12:43:00+00:00"
-  },
-  {
-   "title": "Nvidia to invest $1.5 billion in SB Energy under OpenAI data center deal",
-   "url": "https://www.channelnewsasia.com/business/nvidia-invest-15-billion-in-sb-energy-under-openai-data-center-deal-6323971",
-   "source": "CNA",
-   "category": "compute",
-   "published": "2026-08-17T12:43:00+00:00"
-  },
-  {
-   "title": "Marketing Architects Research Gives Humans and AI a Shared Language for Creative Quality",
-   "url": "https://apnews.com/press-release/business-wire/press-release-e88151b288bc40e0ab58d40d16878cc3",
-   "source": "Associated Press",
-   "category": "ai",
-   "published": "2026-08-17T12:42:13+00:00"
-  },
-  {
-   "title": "Nolla Health Expands Medical Advisory Board and Clinical Leadership to Help Shape the Future of AI-Powered Healthcare",
-   "url": "https://www.prnewswire.com/news-releases/nolla-health-expands-medical-advisory-board-and-clinical-leadership-to-help-shape-the-future-of-ai-powered-healthcare-302851984.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-17T12:42:00+00:00"
-  },
-  {
-   "title": "Indian startups chase emerging global market with physical AI robots",
-   "url": "https://www.business-standard.com/companies/start-ups/indian-startups-bet-on-physical-ai-robots-as-global-market-takes-shape-126081700773_1.html",
-   "source": "Business Standard",
-   "category": "robotics",
-   "published": "2026-08-17T12:39:20+00:00"
-  },
-  {
-   "title": "Intersignal Demonstrates Cross-Model Semantic State Transfer Between Local AI Systems",
-   "url": "https://www.prnewswire.com/news-releases/intersignal-demonstrates-cross-model-semantic-state-transfer-between-local-ai-systems-302852565.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-17T12:39:00+00:00"
-  },
-  {
-   "title": "Nebius, CoreWeave Get Major AI Boost as Data Center Prices Keep Rising",
-   "url": "https://biztoc.com/x/d4f91f76a193eb09",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-17T12:37:58+00:00"
-  },
-  {
-   "title": "AI companies look to the ocean as a place to put more data centers",
-   "url": "https://theconversation.com/ai-companies-look-to-the-ocean-as-a-place-to-put-more-data-centers-289180",
-   "source": "The Conversation Africa",
-   "category": "compute",
-   "published": "2026-08-17T12:37:12+00:00"
   }
  ]
 }
