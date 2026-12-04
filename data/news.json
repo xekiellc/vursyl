@@ -1,26 +1,40 @@
 {
- "updated": "2026-12-03T18:01:49.738Z",
+ "updated": "2026-12-04T00:00:58.219Z",
  "items": [
   {
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
    "source": "NVIDIA",
-   "category": "quantum",
-   "published": "2026-12-03T17:43:50.000Z"
+   "category": "compute",
+   "published": "2026-12-03T23:41:53.000Z"
   },
   {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "source": "NVIDIA",
+   "title": "Could AI be used to predict pregnancy complications?",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "source": "MIT News AI",
    "category": "health",
-   "published": "2026-12-03T16:00:33.000Z"
+   "published": "2026-12-03T22:00:00.000Z"
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
+   "title": "Seeing the future with enterprise AI",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-12-03T21:35:00.000Z"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-03T14:00:00.000Z"
+   "published": "2026-12-03T08:00:00.000Z"
+  },
+  {
+   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "NVIDIA",
+   "category": "breakthroughs",
+   "published": "2026-12-02T21:58:18.000Z"
   },
   {
    "title": "Azim Premji puts $1.5 billion into venture firm to back AI, hardware",
@@ -55,8 +69,7 @@
    "url": "https://www.ibtimes.com.au/ai-assisted-riemann-hypothesis-proof-prize-review-1879703",
    "source": "Ibtimes.com.au",
    "category": "breakthroughs",
-   "published": "2026-12-02T17:37:28.000Z",
-   "breakthrough": true
+   "published": "2026-12-02T17:37:28.000Z"
   },
   {
    "title": "Nvidia and SpaceX Unveil Kyber Galaxy, a Half-Ton AI Supercomputer Built to Run Data Centers in Orbit by 2027",
@@ -213,6 +226,27 @@
    "published": "2026-12-02T09:00:00.000Z"
   },
   {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "OpenAI",
+   "category": "compute",
+   "published": "2026-12-02T08:00:00.000Z"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "NVIDIA",
+   "category": "robotics",
+   "published": "2026-12-02T01:19:00.000Z"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-02T01:05:00.000Z"
+  },
+  {
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "url": "https://openai.com/business/customer-stories/godaddy",
    "source": "OpenAI",
@@ -234,18 +268,11 @@
    "published": "2026-12-02T00:00:00.000Z"
   },
   {
-   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
    "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T23:13:57.000Z"
-  },
-  {
-   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T22:23:50.000Z"
+   "category": "compute",
+   "published": "2026-12-01T22:12:59.000Z"
   },
   {
    "title": "Children, AI, and chatbots",
@@ -253,6 +280,13 @@
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-01T22:00:00.000Z"
+  },
+  {
+   "title": "A new form of memory helps robots learn complex skills",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "source": "MIT News AI",
+   "category": "robotics",
+   "published": "2026-12-01T21:35:00.000Z"
   },
   {
    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
@@ -267,6 +301,14 @@
    "source": "Sidequestpays.com",
    "category": "ai",
    "published": "2026-12-01T17:55:43.000Z"
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "health",
+   "published": "2026-12-01T17:01:46.000Z",
+   "breakthrough": true
   },
   {
    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -675,6 +717,13 @@
    "published": "2026-11-30T21:37:00.000Z"
   },
   {
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "source": "MIT News AI",
+   "category": "breakthroughs",
+   "published": "2026-11-30T21:00:00.000Z"
+  },
+  {
    "title": "New AI model predicts hidden disease risks from body shape",
    "url": "https://www.news-medical.net/news/20261130/New-AI-model-predicts-hidden-disease-risks-from-body-shape.aspx",
    "source": "News-Medical.Net",
@@ -764,6 +813,13 @@
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "title": "A new model helps AI and humans team up effectively",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-11-30T05:00:00.000Z"
   },
   {
    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -34945,62 +35001,6 @@
    "source": "The Conversation Africa",
    "category": "compute",
    "published": "2026-08-17T12:37:12+00:00"
-  },
-  {
-   "title": "China's Unitree unveils 'Superman' robot as fervour builds ahead of Shanghai debut",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-humanoid-robot-maker-unitree-123559978.html",
-   "source": "Yahoo Entertainment",
-   "category": "robotics",
-   "published": "2026-08-17T12:35:59+00:00"
-  },
-  {
-   "title": "Securing the Infrastructure of Intelligence",
-   "url": "https://blogs.nvidia.com/blog/securing-the-infrastructure-of-intelligence/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-08-17T12:34:51+00:00"
-  },
-  {
-   "title": "Securing the Infrastructure of Intelligence",
-   "url": "https://blogs.nvidia.com/?p=97752&preview=true&preview_id=97752",
-   "source": "Nvidia.com",
-   "category": "compute",
-   "published": "2026-08-17T12:34:51+00:00"
-  },
-  {
-   "title": "YMX's Adam Buttgenbach Honored as Fleet Innovator Amid Growing Focus on Optimized and Autonomous Yard Operations",
-   "url": "https://www.prnewswire.com/news-releases/ymxs-adam-buttgenbach-honored-as-fleet-innovator-amid-growing-focus-on-optimized-and-autonomous-yard-operations-302852464.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-17T12:34:00+00:00"
-  },
-  {
-   "title": "NVIDIA Guarantees SB Energy's PORTS-Pike Technology Campus in Ohio to Exclusively Host NVIDIA AI Compute",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-guarantees-sb-energy-s-ports-pike-technology-campus-in-ohio-to-exclusively-host-nvidia-ai-compute",
-   "source": "Nvidia.com",
-   "category": "compute",
-   "published": "2026-08-17T12:33:00+00:00"
-  },
-  {
-   "title": "Hanbat National University Researchers Reveal Physics-informed AI for Rapid Optimization of Thermal Energy Storage Systems",
-   "url": "https://www.prnewswire.com/news-releases/hanbat-national-university-researchers-reveal-physics-informed-ai-for-rapid-optimization-of-thermal-energy-storage-systems-302852422.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-17T12:32:00+00:00"
-  },
-  {
-   "title": "WhiteFiber Inc. agrees to acquire North Carolina property for up to $60M as it pivots from crypto mining to AI data centers",
-   "url": "https://cryptobriefing.com/whitefiber-north-carolina-ai-data-center-acquisition/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-17T12:31:55+00:00"
-  },
-  {
-   "title": "Industrial Robot Installations Hit Record Highs Amid Labor Shortage Crisis",
-   "url": "https://financialpost.com/globe-newswire/industrial-robot-installations-hit-record-highs-amid-labor-shortage-crisis",
-   "source": "Financial Post",
-   "category": "robotics",
-   "published": "2026-08-17T12:31:42+00:00"
   }
  ]
 }
