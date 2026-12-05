@@ -1,26 +1,139 @@
 {
- "updated": "2026-12-04T18:01:49.866Z",
+ "updated": "2026-12-05T00:01:50.777Z",
  "items": [
   {
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "A generative AI-driven framework for multi-scale sentiment analysis in social media public opinion monitoring",
+   "url": "https://www.nature.com/articles/s41598-026-82439-0.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "What the world’s biggest AI research conference reveals about the future of the field",
+   "url": "https://www.nature.com/articles/d41586-026-02726-8",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "Room-temperature quantum entanglement in a van der Waals material",
+   "url": "https://www.nature.com/articles/s41563-026-02805-1",
+   "source": "Nature.com",
+   "category": "quantum",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
+   "url": "https://www.nature.com/articles/s41565-026-02319-6",
+   "source": "Nature.com",
+   "category": "quantum",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-04T16:00:00.000Z"
+   "published": "2026-12-04T00:00:00.000Z"
   },
   {
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-12-03T23:53:06.000Z"
+   "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "source": "CNBC",
+   "category": "ai",
+   "published": "2026-12-03T23:53:46.000Z"
   },
   {
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-   "source": "NVIDIA",
+   "title": "Amazon Enters the Open Model Race With Ergo",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/",
+   "source": "pymnts.com",
+   "category": "ai",
+   "published": "2026-12-03T23:53:23.000Z"
+  },
+  {
+   "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+   "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+   "source": "SiliconANGLE News",
+   "category": "ai",
+   "published": "2026-12-03T23:46:33.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Ogun senator trains 300 youths in AI, cybersecurity",
+   "url": "https://punchng.com/ogun-senator-trains-300-youths-in-ai-cybersecurity/",
+   "source": "The Punch",
+   "category": "ai",
+   "published": "2026-12-03T23:36:05.000Z"
+  },
+  {
+   "title": "Digital skills, innovation drive Nigeria’s economic growth",
+   "url": "https://punchng.com/digital-skills-innovation-drive-nigerias-economic-growth/",
+   "source": "The Punch",
+   "category": "ai",
+   "published": "2026-12-03T23:36:05.000Z"
+  },
+  {
+   "title": "An iPhone with 12 GB of RAM handled an AI workload spanning 69.5 GB of data",
+   "url": "https://cryptoslate.com/an-iphone-with-12-gb-of-ram-handled-an-ai-workload-spanning-69-5-gb-of-data/",
+   "source": "CryptoSlate",
    "category": "compute",
-   "published": "2026-12-03T23:41:53.000Z"
+   "published": "2026-12-03T22:50:13.000Z"
+  },
+  {
+   "title": "Agility Robotics Stock Spikes on Humanoid Air Force Contract",
+   "url": "https://biztoc.com/x/14a7be0aff38e814",
+   "source": "Biztoc.com",
+   "category": "robotics",
+   "published": "2026-12-03T22:17:10.000Z"
+  },
+  {
+   "title": "Kern Medical Expands Relationship with Oracle Health to Advance Connected Care and Reduce Administrative Burden",
+   "url": "https://finance.yahoo.com/healthcare/articles/kern-medical-expands-relationship-oracle-130300452.html",
+   "source": "Yahoo Entertainment",
+   "category": "health",
+   "published": "2026-12-03T22:07:37.000Z"
+  },
+  {
+   "title": "Could AI be used to predict pregnancy complications?",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "source": "Mit.edu",
+   "category": "health",
+   "published": "2026-12-03T22:00:00.000Z"
+  },
+  {
+   "title": "Seeing the future with enterprise AI",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-12-03T21:35:00.000Z"
+  },
+  {
+   "title": "Global Health and Social Care Technology Market Report 2026-2030 | Capitalize on 9% CAGR in AI, Telemedicine and Remote Care with Oracle, Abbott, Medtronic and Philips",
+   "url": "https://finance.yahoo.com/healthcare/articles/global-health-social-care-technology-144400064.html",
+   "source": "Yahoo Entertainment",
+   "category": "health",
+   "published": "2026-12-03T21:17:30.000Z"
+  },
+  {
+   "title": "Anthropic to set up first applied AI lab in India",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/anthropic-to-set-up-first-applied-ai-lab-in-india/articleshow/136433985.cms",
+   "source": "The Times of India",
+   "category": "ai",
+   "published": "2026-12-03T20:24:59.000Z"
+  },
+  {
+   "title": "KGMU to unveil 24-hour blood test for breast cancer",
+   "url": "https://timesofindia.indiatimes.com/city/lucknow/kgmu-to-unveil-24-hour-blood-test-for-breast-cancer/articleshow/136433766.cms",
+   "source": "The Times of India",
+   "category": "health",
+   "published": "2026-12-03T19:42:44.000Z"
+  },
+  {
+   "title": "OpenEvidence Offers Free EHR Integration to Every US Health System",
+   "url": "https://biztoc.com/x/ff87edcd4ce9706a",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-12-03T19:15:16.000Z"
   },
   {
    "title": "Google rolls out medical AI model MedGemma 2",
@@ -56,13 +169,6 @@
    "source": "Nvidia.com",
    "category": "compute",
    "published": "2026-12-03T17:56:52.000Z"
-  },
-  {
-   "title": "Robots are finally folding towels",
-   "url": "https://www.popsci.com/technology/robots-folding-towels/",
-   "source": "Popular Science",
-   "category": "robotics",
-   "published": "2026-12-03T17:53:00.000Z"
   },
   {
    "title": "agent-supply-chain-auditor added to PyPI",
@@ -170,13 +276,6 @@
    "published": "2026-12-03T17:44:14.000Z"
   },
   {
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-   "source": "Nvidia.com",
-   "category": "quantum",
-   "published": "2026-12-03T17:43:50.000Z"
-  },
-  {
    "title": "nova-llm 0.7.0",
    "url": "https://pypi.org/project/nova-llm/0.7.0/",
    "source": "Pypi.org",
@@ -226,53 +325,11 @@
    "published": "2026-12-03T16:10:00.000Z"
   },
   {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "source": "NVIDIA",
-   "category": "health",
-   "published": "2026-12-03T16:00:33.000Z"
-  },
-  {
    "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
    "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
    "source": "Ibtimes.com.au",
    "category": "quantum",
    "published": "2026-12-03T15:41:46.000Z"
-  },
-  {
-   "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-   "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-   "source": "Nvidia.com",
-   "category": "robotics",
-   "published": "2026-12-03T15:02:05.000Z"
-  },
-  {
-   "title": "Engineered bacteria delivering TNF-targeting RNA interference induce transcriptional changes associated with TNF silencing in inflammatory bowel disease",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364128",
-   "source": "Plos.org",
-   "category": "health",
-   "published": "2026-12-03T14:00:00.000Z"
-  },
-  {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T14:00:00.000Z"
-  },
-  {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
-   "title": "We went to a black tie gala with a robot artist",
-   "url": "https://www.dazeddigital.com/art-photography/article/71456/1/we-went-to-a-black-tie-gala-ai-da-robot-painter-moco-gallery-london",
-   "source": "Dazed",
-   "category": "robotics",
-   "published": "2026-12-03T10:55:00.000Z"
   },
   {
    "title": "qubitscope 0.2.33",
@@ -282,18 +339,18 @@
    "published": "2026-12-03T08:26:33.000Z"
   },
   {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-03T08:00:00.000Z"
+  },
+  {
    "title": "kuavo-humanoid-sdk-ws 1.5.3b398",
    "url": "https://pypi.org/project/kuavo-humanoid-sdk-ws/1.5.3b398/",
    "source": "Pypi.org",
    "category": "robotics",
    "published": "2026-12-03T07:11:22.000Z"
-  },
-  {
-   "title": "Meet Freesia Gaul, the Australian student who used free MIT courses to learn engineering and build an award-winning virtual reality glove that lets users feel objects in digital worlds",
-   "url": "https://timesofindia.indiatimes.com/science/discovery/meet-freesia-gaul-the-australian-student-who-used-free-mit-courses-to-learn-engineering-and-build-an-award-winning-virtual-reality-glove-that-lets-users-feel-objects-in-digital-worlds/articleshow/136402613.cms",
-   "source": "The Times of India",
-   "category": "ai",
-   "published": "2026-12-03T05:26:05.000Z"
   },
   {
    "title": "kuavo-humanoid-sdk-ws 1.5.3b394",
@@ -356,15 +413,14 @@
    "url": "https://www.digitaljournal.com/article/quantum-computing-breakthrough-new-technique-resets-qubits-45-times-faster/",
    "source": "Digital Journal",
    "category": "quantum",
-   "published": "2026-12-02T22:22:25.000Z",
-   "breakthrough": true
+   "published": "2026-12-02T22:22:25.000Z"
   },
   {
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-02T20:00:00.000Z"
+   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-02T21:58:18.000Z"
   },
   {
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -570,6 +626,20 @@
    "published": "2026-12-02T09:00:00.000Z"
   },
   {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "NVIDIA",
+   "category": "robotics",
+   "published": "2026-12-02T01:19:00.000Z"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-02T01:05:00.000Z"
+  },
+  {
    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
    "url": "https://openai.com/business/customer-stories/godaddy",
    "source": "OpenAI",
@@ -591,25 +661,25 @@
    "published": "2026-12-02T00:00:00.000Z"
   },
   {
-   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T23:13:57.000Z"
-  },
-  {
-   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-01T22:23:50.000Z"
-  },
-  {
    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
    "source": "NVIDIA",
    "category": "compute",
    "published": "2026-12-01T22:12:59.000Z"
+  },
+  {
+   "title": "Children, AI, and chatbots",
+   "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-12-01T22:00:00.000Z"
+  },
+  {
+   "title": "A new form of memory helps robots learn complex skills",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "source": "MIT News AI",
+   "category": "robotics",
+   "published": "2026-12-01T21:35:00.000Z"
   },
   {
    "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
@@ -624,6 +694,20 @@
    "source": "Sidequestpays.com",
    "category": "ai",
    "published": "2026-12-01T17:55:43.000Z"
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "health",
+   "published": "2026-12-01T17:01:46.000Z"
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "published": "2026-12-01T16:58:29.000Z"
   },
   {
    "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -34917,90 +35001,6 @@
    "source": "PRNewswire",
    "category": "robotics",
    "published": "2026-08-18T06:00:00+00:00"
-  },
-  {
-   "title": "NEXTDC Receives Frost & Sullivan's 2026 Australia Competitive Strategy Leadership Recognition for Excellence in Data Center Services Innovation and Growth",
-   "url": "https://www.prnewswire.com/news-releases/nextdc-receives-frost--sullivans-2026-australia-competitive-strategy-leadership-recognition-for-excellence-in-data-center-services-innovation-and-growth-302852677.html",
-   "source": "PRNewswire",
-   "category": "compute",
-   "published": "2026-08-18T06:00:00+00:00"
-  },
-  {
-   "title": "Unitree says its new humanoid reaches 12.66 m/s and jumps 2 meters",
-   "url": "https://technode.com/2026/08/18/unitree-says-its-new-humanoid-reaches-12-66-m-s-and-jumps-2-meters/",
-   "source": "TechNode",
-   "category": "robotics",
-   "published": "2026-08-18T05:41:19+00:00"
-  },
-  {
-   "title": "Ingenic launches HK$3.2 billion Hong Kong share offering",
-   "url": "https://technode.com/2026/08/18/ingenic-launches-hk3-2-billion-hong-kong-share-offering/",
-   "source": "TechNode",
-   "category": "compute",
-   "published": "2026-08-18T05:26:20+00:00"
-  },
-  {
-   "title": "From seats to outcomes: Where enterprise AI value will accrue",
-   "url": "https://timesofindia.indiatimes.com/toi-blogs/digital-life/from-seats-to-outcomes-where-enterprise-ai-value-will-accrue/articleshow/133311490.cms",
-   "source": "The Times of India",
-   "category": "ai",
-   "published": "2026-08-18T05:01:24+00:00"
-  },
-  {
-   "title": "How Southeast Asia and the Gulf Can Shape the Future of AI",
-   "url": "https://thediplomat.com/2026/08/how-southeast-asia-and-the-gulf-can-shape-the-future-of-ai/",
-   "source": "The Diplomat",
-   "category": "ai",
-   "published": "2026-08-18T01:14:00+00:00"
-  },
-  {
-   "title": "Cursor launches Origin code hosting service to compete with GitHub",
-   "url": "https://siliconangle.com/2026/08/17/cursor-launches-origin-code-hosting-service-to-compete-with-github/",
-   "source": "SiliconANGLE News",
-   "category": "ai",
-   "published": "2026-08-18T01:05:13+00:00"
-  },
-  {
-   "title": "Follow-Up Thoughts on Watermarking Schemes for AI-Generated Text",
-   "url": "https://daringfireball.net/2026/08/follow-up_thoughts_on_watermarking",
-   "source": "Daringfireball.net",
-   "category": "ai",
-   "published": "2026-08-18T00:55:13+00:00"
-  },
-  {
-   "title": "Show HN: Cogni: MCP memory for LLMs, with no LLM in the retrieval path",
-   "url": "https://getcogni.io/",
-   "source": "Getcogni.io",
-   "category": "ai",
-   "published": "2026-08-18T00:21:14+00:00"
-  },
-  {
-   "title": "The use of AI in biotechnology is changing faster than the rules governing either technology",
-   "url": "https://theconversation.com/the-use-of-ai-in-biotechnology-is-changing-faster-than-the-rules-governing-either-technology-289796",
-   "source": "The Conversation Africa",
-   "category": "health",
-   "published": "2026-08-18T00:11:14+00:00"
-  },
-  {
-   "title": "How NVIDIA scales expertise with ChatGPT Work",
-   "url": "https://openai.com/index/nvidia/chatgpt-work",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-18T00:00:00+00:00"
-  },
-  {
-   "title": "Edge-on perovskite detectors with suppressed shallow traps for counting X-ray photons at medical computed tomography fluxes",
-   "url": "https://www.nature.com/articles/s41566-026-01992-2",
-   "source": "Nature.com",
-   "category": "health",
-   "published": "2026-08-18T00:00:00+00:00"
-  },
-  {
-   "title": "llm-d: Breaking the cost and capacity barriers",
-   "url": "https://www.redhat.com/en/blog/llm-d-breaking-cost-and-capacity-barriers",
-   "source": "Redhat.com",
-   "category": "compute",
-   "published": "2026-08-18T00:00:00+00:00"
   }
  ]
 }
