@@ -1,12 +1,118 @@
 {
- "updated": "2026-12-05T18:01:02.503Z",
+ "updated": "2026-12-06T00:01:46.673Z",
  "items": [
   {
-   "title": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-04T16:00:00.000Z"
+   "published": "2026-12-05T09:00:00.000Z"
+  },
+  {
+   "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+   "url": "https://www.nature.com/articles/s41467-026-79748-3.pdf",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-05T00:00:00.000Z"
+  },
+  {
+   "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "source": "Nature.com",
+   "category": "breakthroughs",
+   "published": "2026-12-05T00:00:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
+   "url": "https://www.nature.com/articles/s41467-026-79831-9",
+   "source": "Nature.com",
+   "category": "compute",
+   "published": "2026-12-05T00:00:00.000Z"
+  },
+  {
+   "title": "Hit fast-forward on Wi Fi security for the quantum era",
+   "url": "https://blogs.cisco.com/networking/hit-fast-forward-on-wi-fi-security-for-the-quantum-era",
+   "source": "Cisco.com",
+   "category": "compute",
+   "published": "2026-12-04T23:49:44.000Z"
+  },
+  {
+   "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+   "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+   "source": "SiliconANGLE News",
+   "category": "ai",
+   "published": "2026-12-04T23:46:31.000Z"
+  },
+  {
+   "title": "AWS เปิดตัว Project C2 เครื่องมือตรวจจับบั๊กที่หายากในซอฟต์แวร์ด้วย LLM",
+   "url": "https://www.blognone.com/node/152316",
+   "source": "Blognone.com",
+   "category": "ai",
+   "published": "2026-12-04T23:38:25.000Z"
+  },
+  {
+   "title": "Light reveals the invisible flaws in next-generation semiconductors",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+   "source": "Science Daily",
+   "category": "compute",
+   "published": "2026-12-04T23:20:33.000Z"
+  },
+  {
+   "title": "Alice & Bob Joins HPE’s Quantum Scaling Alliance, Aiming Cat Qubits at HPE Cray Supercomputers",
+   "url": "https://www.storagereview.com/news/alice-bob-hpe-quantum-scaling-alliance-cat-qubits-cray-supercomputers",
+   "source": "Storagereview.com",
+   "category": "quantum",
+   "published": "2026-12-04T19:13:49.000Z"
+  },
+  {
+   "title": "Video Friday: The Robot You’ll Want to Hug",
+   "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+   "source": "Ieee.org",
+   "category": "robotics",
+   "published": "2026-12-04T17:00:01.000Z"
+  },
+  {
+   "title": "Show HN: I wrote a (free) book on Quantum Computing for Software Engineers",
+   "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+   "source": "Leanpub.com",
+   "category": "quantum",
+   "published": "2026-12-04T14:52:53.000Z"
+  },
+  {
+   "title": "Mitigating dynamic crosstalk with optimal control",
+   "url": "https://link.aps.org/doi/10.1103/ygy7-q86j",
+   "source": "Aps.org",
+   "category": "quantum",
+   "published": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "title": "Approximate error correction for quantum simulations of SU(2) lattice gauge theories",
+   "url": "https://link.aps.org/doi/10.1103/ny6t-42jr",
+   "source": "Aps.org",
+   "category": "quantum",
+   "published": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "title": "Structured-light-mediated hybrid entanglement between photon polarization and electronic orbital angular momentum",
+   "url": "https://link.aps.org/doi/10.1103/5qn8-yxrn",
+   "source": "Aps.org",
+   "category": "quantum",
+   "published": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "title": "Coherent collective response in many-qubit systems for dark matter detection",
+   "url": "https://link.aps.org/doi/10.1103/vztf-s6t6",
+   "source": "Aps.org",
+   "category": "quantum",
+   "published": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-04T00:00:00.000Z"
   },
   {
    "title": "A generative AI-driven framework for multi-scale sentiment analysis in social media public opinion monitoring",
@@ -51,18 +157,18 @@
    "published": "2026-12-03T23:53:23.000Z"
   },
   {
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-12-03T23:53:06.000Z"
-  },
-  {
    "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
    "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
    "source": "SiliconANGLE News",
    "category": "ai",
    "published": "2026-12-03T23:46:33.000Z"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:41:53.000Z"
   },
   {
    "title": "Ogun senator trains 300 youths in AI, cybersecurity",
@@ -98,6 +204,20 @@
    "source": "Yahoo Entertainment",
    "category": "health",
    "published": "2026-12-03T22:07:37.000Z"
+  },
+  {
+   "title": "Could AI be used to predict pregnancy complications?",
+   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "source": "MIT News AI",
+   "category": "health",
+   "published": "2026-12-03T22:00:00.000Z"
+  },
+  {
+   "title": "Seeing the future with enterprise AI",
+   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-12-03T21:35:00.000Z"
   },
   {
    "title": "Global Health and Social Care Technology Market Report 2026-2030 | Capitalize on 9% CAGR in AI, Telemedicine and Remote Care with Oracle, Abbott, Medtronic and Philips",
@@ -268,14 +388,6 @@
    "published": "2026-12-03T17:44:14.000Z"
   },
   {
-   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-   "source": "NVIDIA",
-   "category": "quantum",
-   "published": "2026-12-03T17:43:50.000Z",
-   "breakthrough": true
-  },
-  {
    "title": "nova-llm 0.7.0",
    "url": "https://pypi.org/project/nova-llm/0.7.0/",
    "source": "Pypi.org",
@@ -325,13 +437,6 @@
    "published": "2026-12-03T16:10:00.000Z"
   },
   {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "source": "NVIDIA",
-   "category": "health",
-   "published": "2026-12-03T16:00:33.000Z"
-  },
-  {
    "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
    "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
    "source": "Ibtimes.com.au",
@@ -339,25 +444,18 @@
    "published": "2026-12-03T15:41:46.000Z"
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T14:00:00.000Z"
-  },
-  {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T12:00:00.000Z"
-  },
-  {
    "title": "qubitscope 0.2.33",
    "url": "https://pypi.org/project/qubitscope/0.2.33/",
    "source": "Pypi.org",
    "category": "quantum",
    "published": "2026-12-03T08:26:33.000Z"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-03T08:00:00.000Z"
   },
   {
    "title": "kuavo-humanoid-sdk-ws 1.5.3b398",
@@ -430,8 +528,15 @@
    "published": "2026-12-02T22:22:25.000Z"
   },
   {
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-02T21:58:18.000Z"
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-12-02T20:00:00.000Z"
@@ -631,6 +736,13 @@
    "source": "InfoQ.com",
    "category": "ai",
    "published": "2026-12-02T09:00:00.000Z"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "NVIDIA",
+   "category": "robotics",
+   "published": "2026-12-02T01:19:00.000Z"
   },
   {
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -34889,118 +35001,6 @@
    "source": "CNBC",
    "category": "health",
    "published": "2026-08-18T11:00:01+00:00"
-  },
-  {
-   "title": "Partnering with CodeAI to prepare the first AI generation",
-   "url": "https://openai.com/index/partnering-with-codeai",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-18T11:00:00+00:00"
-  },
-  {
-   "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
-   "url": "https://openai.com/index/chatgpt-for-teens",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-18T11:00:00+00:00"
-  },
-  {
-   "title": "Move aside, Usain Bolt! Watch as a humanoid robot dubbed 'Superman' sets a new world speed record - hitting 28.3mph",
-   "url": "https://www.dailymail.com/sciencetech/article-16060485/humanoid-robot-superman-world-speed-record.html",
-   "source": "Dailymail.com",
-   "category": "robotics",
-   "published": "2026-08-18T10:48:06+00:00"
-  },
-  {
-   "title": "Fractal Wins US$17M+ Multi-Year AI Deal with a Fortune 500® U.S. Healthcare Organization",
-   "url": "https://www.thehindubusinessline.com/brandhub/pr-release/fractal-wins-us-17m-multi-year-ai-deal-with-a-fortune-500-u-s-healthcare-organization/article71359921.ece",
-   "source": "BusinessLine",
-   "category": "health",
-   "published": "2026-08-18T10:02:39+00:00"
-  },
-  {
-   "title": "Millions of Americans Are Already Using AI for Health Questions. Function Lets Members Bring Personal Biology Into the Conversation.",
-   "url": "https://www.prnewswire.com/news-releases/millions-of-americans-are-already-using-ai-for-health-questions-function-lets-members-bring-personal-biology-into-the-conversation-302853565.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-18T10:00:00+00:00"
-  },
-  {
-   "title": "2,056 humanoid robots march to Beijing for China's biggest real-world test",
-   "url": "https://www.digitimes.com/news/a20260818VL212/beijing-robot-robotics-performance-2026.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-18T09:05:51+00:00"
-  },
-  {
-   "title": "Chinese company unveils new ‘Superman’ humanoid robot",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/8/18/chinese-company-unveils-new-superman-humanoid-robot",
-   "source": "Al Jazeera English",
-   "category": "robotics",
-   "published": "2026-08-18T08:10:36+00:00"
-  },
-  {
-   "title": "LG ELECTRONICS ACCELERATES ROBOTICS COLLABORATION WITH NVIDIA",
-   "url": "https://www.prnewswire.com/news-releases/lg-electronics-accelerates-robotics-collaboration-with-nvidia-302853855.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-18T08:07:00+00:00"
-  },
-  {
-   "title": "Samsung deepens humanoid push with new robotics lab",
-   "url": "https://www.digitimes.com/news/a20260818VL210/samsung-robotics-robot-manufacturing-data.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-18T06:55:00+00:00"
-  },
-  {
-   "title": "Nvidia to provide $105bn guarantee for OpenAI data centre",
-   "url": "https://www.rte.ie/news/business/2026/0818/1588314-nvidia-to-provide-105bn-guarantee-for-openai-data-centre/",
-   "source": "RTE",
-   "category": "compute",
-   "published": "2026-08-18T06:50:38+00:00"
-  },
-  {
-   "title": "OpenAI to lease massive new AI data center in US, backed by Nvidia",
-   "url": "https://www.hurriyetdailynews.com/openai-to-lease-massive-new-ai-data-center-in-us-backed-by-nvidia-225752",
-   "source": "Hurriyet Daily News",
-   "category": "compute",
-   "published": "2026-08-18T06:48:54+00:00"
-  },
-  {
-   "title": "Minisforum MS02 Ultra Fits an NVIDIA RTX 4060 in 4.8L",
-   "url": "https://www.geeky-gadgets.com/ms02-ultra-mini-pc-desktop-gpu/",
-   "source": "Geeky Gadgets",
-   "category": "compute",
-   "published": "2026-08-18T06:45:00+00:00"
-  },
-  {
-   "title": "Alibaba Qwen 3.8 Rivals Claude Opus with Local 13.5GB RAM Operation",
-   "url": "https://www.geeky-gadgets.com/qwen-3-8-glm-5-3-benchmarks/",
-   "source": "Geeky Gadgets",
-   "category": "ai",
-   "published": "2026-08-18T06:17:00+00:00"
-  },
-  {
-   "title": "Scientists may have finally proved that “empty” space isn’t really empty",
-   "url": "https://www.sciencedaily.com/releases/2026/08/260815065007.htm",
-   "source": "Science Daily",
-   "category": "breakthroughs",
-   "published": "2026-08-18T06:08:04+00:00"
-  },
-  {
-   "title": "VeriSilicon reports 91% first-half revenue growth as AI orders reach 90%",
-   "url": "https://technode.com/2026/08/18/verisilicon-reports-91-first-half-revenue-growth-as-ai-orders-reach-90/",
-   "source": "TechNode",
-   "category": "compute",
-   "published": "2026-08-18T06:06:39+00:00"
-  },
-  {
-   "title": "China’s Unitree unveils ‘Superman’ robot as fervor builds ahead of Shanghai debut",
-   "url": "https://biztoc.com/x/19f82f98b8540146",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-18T06:04:11+00:00"
   }
  ]
 }
