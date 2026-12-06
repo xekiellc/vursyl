@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-06T12:00:59.921Z",
+ "updated": "2026-12-06T18:00:57.616Z",
  "items": [
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-05T09:00:00.000Z"
-  },
   {
    "title": "Amazon Releases Free Coding AI Tool Ergo, Competing With Anthropic, a Company It Backs",
    "url": "https://www.naturalnews.com/2026-12-05-amazon-releases-free-coding-ai-tool-ergo.html",
@@ -107,12 +100,11 @@
    "published": "2026-12-04T23:20:33.000Z"
   },
   {
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-04T00:00:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-04T16:00:00.000Z"
   },
   {
    "title": "A generative AI-driven framework for multi-scale sentiment analysis in social media public opinion monitoring",
@@ -157,11 +149,25 @@
    "published": "2026-12-03T23:53:23.000Z"
   },
   {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:53:06.000Z"
+  },
+  {
    "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
    "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
    "source": "SiliconANGLE News",
    "category": "ai",
    "published": "2026-12-03T23:46:33.000Z"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:41:53.000Z"
   },
   {
    "title": "Ogun senator trains 300 youths in AI, cybersecurity",
@@ -197,13 +203,6 @@
    "source": "Yahoo Entertainment",
    "category": "health",
    "published": "2026-12-03T22:07:37.000Z"
-  },
-  {
-   "title": "Could AI be used to predict pregnancy complications?",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "source": "MIT News AI",
-   "category": "health",
-   "published": "2026-12-03T22:00:00.000Z"
   },
   {
    "title": "Global Health and Social Care Technology Market Report 2026-2030 | Capitalize on 9% CAGR in AI, Telemedicine and Remote Care with Oracle, Abbott, Medtronic and Philips",
@@ -374,6 +373,14 @@
    "published": "2026-12-03T17:44:14.000Z"
   },
   {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "NVIDIA",
+   "category": "quantum",
+   "published": "2026-12-03T17:43:50.000Z",
+   "breakthrough": true
+  },
+  {
    "title": "nova-llm 0.7.0",
    "url": "https://pypi.org/project/nova-llm/0.7.0/",
    "source": "Pypi.org",
@@ -423,11 +430,25 @@
    "published": "2026-12-03T16:10:00.000Z"
   },
   {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "source": "NVIDIA",
+   "category": "health",
+   "published": "2026-12-03T16:00:33.000Z"
+  },
+  {
    "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
    "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
    "source": "Ibtimes.com.au",
    "category": "quantum",
    "published": "2026-12-03T15:41:46.000Z"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-03T14:00:00.000Z"
   },
   {
    "title": "How we measure alignment",
@@ -442,13 +463,6 @@
    "source": "Pypi.org",
    "category": "quantum",
    "published": "2026-12-03T08:26:33.000Z"
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T08:00:00.000Z"
   },
   {
    "title": "kuavo-humanoid-sdk-ws 1.5.3b398",
@@ -519,13 +533,6 @@
    "source": "Digital Journal",
    "category": "quantum",
    "published": "2026-12-02T22:22:25.000Z"
-  },
-  {
-   "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "source": "NVIDIA",
-   "category": "compute",
-   "published": "2026-12-02T21:58:18.000Z"
   },
   {
    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
