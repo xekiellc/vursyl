@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-07T00:00:56.069Z",
+ "updated": "2026-12-07T06:01:50.260Z",
  "items": [
+  {
+   "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "source": "CNBC",
+   "category": "ai",
+   "published": "2026-12-06T06:00:01.000Z"
+  },
+  {
+   "title": "Study Links Chromogranin A to Cognitive Resilience in Brains With Alzheimer’s Markers",
+   "url": "https://www.naturalnews.com/2026-12-06-study-links-chromogranin-a-cognitive-resilience-in-brains.html",
+   "source": "Naturalnews.com",
+   "category": "health",
+   "published": "2026-12-06T06:00:00.000Z"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Huggingface.co",
+   "category": "ai",
+   "published": "2026-12-06T05:47:02.000Z"
+  },
+  {
+   "title": "Post-Quantum Cryptography, Explained",
+   "url": "https://pqc101.com/",
+   "source": "Pqc101.com",
+   "category": "breakthroughs",
+   "published": "2026-12-06T05:47:02.000Z"
+  },
+  {
+   "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+   "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+   "source": "VentureBeat",
+   "category": "ai",
+   "published": "2026-12-06T05:47:02.000Z"
+  },
+  {
+   "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+   "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+   "source": "InfoQ.com",
+   "category": "compute",
+   "published": "2026-12-06T05:30:00.000Z"
+  },
+  {
+   "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+   "url": "https://github.com/csa7mdm/a2a-gateway",
+   "source": "Github.com",
+   "category": "compute",
+   "published": "2026-12-06T05:17:00.000Z"
+  },
+  {
+   "title": "SPEECH BY MR TAN KIAT HOW, SENIOR MINISTER OF STATE, MINISTRY OF DIGITAL DEVELOPMENT AND INFORMATION & MINISTRY OF HEALTH, AT THE 2ND INTERNATIONAL AI IN MEDICINE CONFERENCE, 4 DECEMBER 2026",
+   "url": "https://www.moh.gov.sg/newsroom/speech-by-mr-tan-kiat-how--senior-minister-of-state--ministry-of-digital-development-and-information---ministry-of-health--at-the-2nd-international-ai-in-medicine-conference--4-december-2026/",
+   "source": "Moh.gov.sg",
+   "category": "health",
+   "published": "2026-12-06T02:36:13.000Z"
+  },
+  {
+   "title": "Screening performance of AI-enhanced clinical and radiographic models for CMR-detected left ventricular enlargement",
+   "url": "https://www.nature.com/articles/s41598-026-83000-9.pdf",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-06T00:00:00.000Z"
+  },
+  {
+   "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+   "url": "https://www.nature.com/articles/s41467-026-80347-5.pdf",
+   "source": "Nature.com",
+   "category": "robotics",
+   "published": "2026-12-06T00:00:00.000Z"
+  },
+  {
+   "title": "CDS donates AI machine to UCH for cancer research",
+   "url": "https://punchng.com/cds-donates-ai-machine-to-uch-for-cancer-research/",
+   "source": "The Punch",
+   "category": "health",
+   "published": "2026-12-05T23:35:37.000Z"
+  },
+  {
+   "title": "Biotech CEO Self-Tests a Pain Pill That AI Devised",
+   "url": "https://www.newser.com/story/400955/biotech-ceo-self-tests-a-pain-pill-that-ai-devised.html",
+   "source": "Newser",
+   "category": "health",
+   "published": "2026-12-05T23:18:45.000Z"
+  },
+  {
+   "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+   "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+   "source": "Electrek",
+   "category": "robotics",
+   "published": "2026-12-05T22:16:15.000Z"
+  },
+  {
+   "title": "England’s new blood test hunts down mystery cancers through stray DNA | Dagens.com",
+   "url": "https://www.dagens.com/health/englands-new-blood-test-hunts-down-mystery-cancers-through-stray-dna",
+   "source": "Dagens.com",
+   "category": "health",
+   "published": "2026-12-05T18:12:12.000Z"
+  },
+  {
+   "title": "Delivery drones, droids and deep data",
+   "url": "https://torontosun.com/technology/amazon-web-services-reinvent-2026-las-vegas-delivery-drones-droids-and-deep-data",
+   "source": "Toronto Sun",
+   "category": "robotics",
+   "published": "2026-12-05T15:21:26.000Z"
+  },
+  {
+   "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+   "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+   "source": "Www.gov.uk",
+   "category": "quantum",
+   "published": "2026-12-05T09:00:03.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "category": "breakthroughs",
+   "published": "2026-12-05T09:00:00.000Z"
+  },
   {
    "title": "Amazon Releases Free Coding AI Tool Ergo, Competing With Anthropic, a Company It Backs",
    "url": "https://www.naturalnews.com/2026-12-05-amazon-releases-free-coding-ai-tool-ergo.html",
@@ -100,11 +220,11 @@
    "published": "2026-12-04T23:20:33.000Z"
   },
   {
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-04T00:00:00.000Z"
+   "published": "2026-12-04T16:00:00.000Z"
   },
   {
    "title": "A generative AI-driven framework for multi-scale sentiment analysis in social media public opinion monitoring",
@@ -149,11 +269,25 @@
    "published": "2026-12-03T23:53:23.000Z"
   },
   {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:53:06.000Z"
+  },
+  {
    "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
    "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
    "source": "SiliconANGLE News",
    "category": "ai",
    "published": "2026-12-03T23:46:33.000Z"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-03T23:41:53.000Z"
   },
   {
    "title": "Ogun senator trains 300 youths in AI, cybersecurity",
@@ -189,20 +323,6 @@
    "source": "Yahoo Entertainment",
    "category": "health",
    "published": "2026-12-03T22:07:37.000Z"
-  },
-  {
-   "title": "Could AI be used to predict pregnancy complications?",
-   "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "source": "MIT News AI",
-   "category": "health",
-   "published": "2026-12-03T22:00:00.000Z"
-  },
-  {
-   "title": "Seeing the future with enterprise AI",
-   "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-   "source": "MIT News AI",
-   "category": "ai",
-   "published": "2026-12-03T21:35:00.000Z"
   },
   {
    "title": "Global Health and Social Care Technology Market Report 2026-2030 | Capitalize on 9% CAGR in AI, Telemedicine and Remote Care with Oracle, Abbott, Medtronic and Philips",
@@ -373,6 +493,13 @@
    "published": "2026-12-03T17:44:14.000Z"
   },
   {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "NVIDIA",
+   "category": "quantum",
+   "published": "2026-12-03T17:43:50.000Z"
+  },
+  {
    "title": "nova-llm 0.7.0",
    "url": "https://pypi.org/project/nova-llm/0.7.0/",
    "source": "Pypi.org",
@@ -422,6 +549,13 @@
    "published": "2026-12-03T16:10:00.000Z"
   },
   {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "source": "NVIDIA",
+   "category": "health",
+   "published": "2026-12-03T16:00:33.000Z"
+  },
+  {
    "title": "Quantinuum Stock Surges as NSA Quantum Warning and Fault-Tolerant Computing Breakthrough Ignite Rally",
    "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
    "source": "Ibtimes.com.au",
@@ -429,11 +563,11 @@
    "published": "2026-12-03T15:41:46.000Z"
   },
   {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-03T12:00:00.000Z"
+   "published": "2026-12-03T14:00:00.000Z"
   },
   {
    "title": "qubitscope 0.2.33",
@@ -441,13 +575,6 @@
    "source": "Pypi.org",
    "category": "quantum",
    "published": "2026-12-03T08:26:33.000Z"
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-03T08:00:00.000Z"
   },
   {
    "title": "kuavo-humanoid-sdk-ws 1.5.3b398",
@@ -34874,118 +35001,6 @@
    "source": "PRNewswire",
    "category": "health",
    "published": "2026-08-18T16:06:00+00:00"
-  },
-  {
-   "title": "Tech-Enabled Rural Health Care Leader Hopscotch Primary Care Announces $53 Million in Latest Funding Round",
-   "url": "https://www.prnewswire.com/news-releases/tech-enabled-rural-health-care-leader-hopscotch-primary-care-announces-53-million-in-latest-funding-round-302854228.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-18T14:34:00+00:00"
-  },
-  {
-   "title": "Rhapsody Brings AI-Powered Payer Interoperability Suite to Connection Hub on Epic Showroom, Accelerating Integration for Epic Payer Customers",
-   "url": "https://www.prnewswire.com/news-releases/rhapsody-brings-ai-powered-payer-interoperability-suite-to-connection-hub-on-epic-showroom-accelerating-integration-for-epic-payer-customers-302854207.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-18T14:30:00+00:00"
-  },
-  {
-   "title": "CCID Media and RX China Join Forces for ROBOTECH 2026 with Expanded Real-World Robot Scenarios",
-   "url": "https://www.prnewswire.com/news-releases/ccid-media-and-rx-china-join-forces-for-robotech-2026-with-expanded-real-world-robot-scenarios-302853700.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-18T14:03:00+00:00"
-  },
-  {
-   "title": "The global race to make a practical quantum computer just took a big leap forward",
-   "url": "https://theconversation.com/the-global-race-to-make-a-practical-quantum-computer-just-took-a-big-leap-forward-286387",
-   "source": "The Conversation Africa",
-   "category": "quantum",
-   "published": "2026-08-18T12:53:56+00:00"
-  },
-  {
-   "title": "OpenAI launches ChatGPT for Teens, promising a more age-appropriate chatbot",
-   "url": "https://abcnews.com/Technology/wireStory/openai-launches-chatgpt-teens-promising-age-chatbot-135732018",
-   "source": "Abcnews.com",
-   "category": "ai",
-   "published": "2026-08-18T12:48:46+00:00"
-  },
-  {
-   "title": "Qwen3.8-27B matches Claude Opus 4.6 on coding benchmarks, runs on consumer GPUs",
-   "url": "https://cryptobriefing.com/qwen-3-8-opus-level-consumer-gpus/",
-   "source": "Crypto Briefing",
-   "category": "ai",
-   "published": "2026-08-18T12:44:10+00:00"
-  },
-  {
-   "title": "Alibaba drops a laptop AI model days before Meta's move",
-   "url": "https://biztoc.com/x/a628c37c17c65fcf",
-   "source": "Biztoc.com",
-   "category": "ai",
-   "published": "2026-08-18T12:38:58+00:00"
-  },
-  {
-   "title": "Modulus Unveils Mix, an AI Service Built to Forget What Users Ask",
-   "url": "https://www.prnewswire.com/news-releases/modulus-unveils-mix-an-ai-service-built-to-forget-what-users-ask-302853519.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-18T12:38:00+00:00"
-  },
-  {
-   "title": "Mindstream Energy Expands Al-Risha AI Infrastructure Ecosystem with Park Place Technologies and Orange Jordan",
-   "url": "https://www.prnewswire.com/news-releases/mindstream-energy-expands-al-risha-ai-infrastructure-ecosystem-with-park-place-technologies-and-orange-jordan-302853541.html",
-   "source": "PRNewswire",
-   "category": "compute",
-   "published": "2026-08-18T12:36:00+00:00"
-  },
-  {
-   "title": "Nvidia backs new AI tool for nuclear industry in partnership with Microsoft",
-   "url": "https://cryptobriefing.com/nvidia-ai-tool-nuclear-industry-microsoft/",
-   "source": "Crypto Briefing",
-   "category": "breakthroughs",
-   "published": "2026-08-18T12:33:19+00:00"
-  },
-  {
-   "title": "Razorpay builds proprietary AI model Vulcan to boost payment success rates",
-   "url": "https://www.business-standard.com/industry/news/razorpay-builds-proprietary-ai-model-vulcan-to-boost-payment-success-rates-126081801078_1.html",
-   "source": "Business Standard",
-   "category": "ai",
-   "published": "2026-08-18T12:29:12+00:00"
-  },
-  {
-   "title": "Enlil Unveils Governed AI Foundation to Ready Medical Device Makers for AI-Assisted Regulatory Review",
-   "url": "https://www.prnewswire.com/news-releases/enlil-unveils-governed-ai-foundation-to-ready-medical-device-makers-for-ai-assisted-regulatory-review-302853600.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-18T12:04:00+00:00"
-  },
-  {
-   "title": "Samsung Health AI: Enterprise Multi-Agent System with LangGraph, RAG, and Memory",
-   "url": "https://www.c-sharpcorner.com/article/samsung-health-ai-enterprise-multi-agent-system-with-langgraph-rag-and-memory/",
-   "source": "C-sharpcorner.com",
-   "category": "ai",
-   "published": "2026-08-18T12:02:55+00:00"
-  },
-  {
-   "title": "FORT Robotics to Go Public via Business Combination with Newbury Street II Acquisition Corp to Advance the Safety of Physical AI",
-   "url": "https://www.prnewswire.com/news-releases/fort-robotics-to-go-public-via-business-combination-with-newbury-street-ii-acquisition-corp-to-advance-the-safety-of-physical-ai-302854023.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-18T11:30:00+00:00"
-  },
-  {
-   "title": "Silex Technology Launches EP-200N Edge AI System-on-Module for Industrial and Medical Devices",
-   "url": "https://www.prnewswire.com/news-releases/silex-technology-launches-ep-200n-edge-ai-system-on-module-for-industrial-and-medical-devices-302853269.html",
-   "source": "PRNewswire",
-   "category": "compute",
-   "published": "2026-08-18T11:18:00+00:00"
-  },
-  {
-   "title": "The startup using AI to help rare disease families develop custom treatments",
-   "url": "https://www.cnbc.com/2026/08/18/the-startup-using-ai-to-help-build-custom-treatments-for-rare-diseases.html",
-   "source": "CNBC",
-   "category": "health",
-   "published": "2026-08-18T11:00:01+00:00"
   }
  ]
 }
