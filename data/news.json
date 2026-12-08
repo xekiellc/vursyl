@@ -1,19 +1,34 @@
 {
- "updated": "2026-12-08T12:01:41.038Z",
+ "updated": "2026-12-08T18:00:59.227Z",
  "items": [
+  {
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-08T16:12:03.000Z"
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "published": "2026-12-08T14:20:38.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-08T05:00:00.000Z"
+  },
   {
    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
    "source": "NVIDIA",
    "category": "compute",
    "published": "2026-12-07T23:05:46.000Z"
-  },
-  {
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-07T22:09:17.000Z"
   },
   {
    "title": "What does it mean to be a scientist in a world with AI?",
@@ -34,8 +49,7 @@
    "url": "https://homm3arena.com/report",
    "source": "Homm3arena.com",
    "category": "ai",
-   "published": "2026-12-07T11:43:42.000Z",
-   "breakthrough": true
+   "published": "2026-12-07T11:43:42.000Z"
   },
   {
    "title": "Priscilla Chan-backed grant helps mother bring rare disease gene therapy to trials",
@@ -253,6 +267,13 @@
    "source": "Www.gov.uk",
    "category": "quantum",
    "published": "2026-12-05T09:00:03.000Z"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-05T09:00:00.000Z"
   },
   {
    "title": "Amazon Releases Free Coding AI Tool Ergo, Competing With Anthropic, a Company It Backs",
@@ -34980,27 +35001,6 @@
    "source": "The Manila Times",
    "category": "robotics",
    "published": "2026-08-18T21:42:36+00:00"
-  },
-  {
-   "title": "Unitree IPO 5,550 Times Oversubscribed As UBS Says Grey Market Points To 3.5x Open",
-   "url": "https://biztoc.com/x/841e87724a01d4cf",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-18T21:32:37+00:00"
-  },
-  {
-   "title": "Databricks Document Intelligence: pushing the frontier for complex document extraction",
-   "url": "https://www.databricks.com/blog/databricks-document-intelligence-pushing-frontier-complex-document-extraction",
-   "source": "Databricks.com",
-   "category": "ai",
-   "published": "2026-08-18T21:05:03+00:00"
-  },
-  {
-   "title": "Unitree IPO latest: Chinese robotics company’s stock price will be closely watched in record-breaking trading debut",
-   "url": "https://biztoc.com/x/c68eeb4e5224bdbb",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-18T20:16:17+00:00"
   }
  ]
 }
