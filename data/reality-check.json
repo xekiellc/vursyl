@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-08T06:00:58.600Z",
+ "updated": "2026-12-08T12:01:41.038Z",
  "entries": [
+  {
+   "claim": "AI is breaking internet encryption — our passwords and bank data are no longer safe",
+   "verdict": "Misleading",
+   "verdict_summary": "AI found theoretical weaknesses in specific cryptographic implementations, not a live break of encryption protecting your data today.",
+   "tag": "safety",
+   "icon": "🔒",
+   "what_is_true": "The concern is not baseless. OpenAI and Anthropic researchers did identify weaknesses in certain cryptographic protocols when using AI-assisted analysis. Cryptography is not static — it has always required ongoing scrutiny, and any credible finding from frontier AI labs deserves serious attention from the security community. The 'harvest now, decrypt later' threat from quantum computing adds legitimate long-term urgency to cryptographic resilience.",
+   "what_data_shows": "The findings relate to vulnerabilities in specific implementations or theoretical attack surfaces — not a live, working break of AES-256, RSA, or TLS as deployed today. No researcher has demonstrated real-time decryption of traffic protected by modern standards. NIST finalized its first post-quantum cryptography standards in August 2024 — CRYSTALS-Kyber and CRYSTALS-Dilithium — precisely because the field proactively prepares for future threats. AI-assisted cryptanalysis is a research tool that helps defenders find and patch weaknesses before adversaries do, which is the system working as intended.",
+   "bigger_picture": "Headlines conflating 'researchers found a weakness' with 'your bank account is exposed' are a category error. The history of cryptography is a history of discovered weaknesses being patched and replaced with stronger standards — that cycle is continuing, not collapsing. AI accelerating vulnerability discovery is a net positive for defenders, who can patch faster than attackers can weaponize. The real story here is that frontier AI labs are proactively contributing to cryptographic security research, not undermining it.",
+   "data_points": [
+    {
+     "n": "August 2024",
+     "l": "NIST finalized first post-quantum cryptography standards, months before these headlines"
+    },
+    {
+     "n": "0 confirmed",
+     "l": "Live, real-world breaks of AES-256 or current TLS by any AI system"
+    },
+    {
+     "n": "3 algorithms",
+     "l": "NIST-approved post-quantum standards now available for organizations to adopt today"
+    }
+   ],
+   "tags": [
+    "cryptography",
+    "cybersecurity",
+    "AI-safety"
+   ],
+   "generated": "2026-12-08T12:01:41.038Z",
+   "auto": true
+  },
+  {
+   "claim": "AI cyberattacks are now hitting governments — AI is making us fundamentally less secure",
+   "verdict": "Misleading",
+   "verdict_summary": "AI-assisted cyberattacks are a real and growing threat, but the evidence shows AI is simultaneously the most powerful defensive tool available — framing this as one-sided is wrong.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "The DoorDash breach and the reported cyberattack on the Government of Canada are real incidents, and attributing offensive cyber capabilities to AI-assisted tooling is credible. Nation-state actors — Russia prominently among them, as MI6's chief reiterated — are actively deploying sophisticated cyber operations. AI does lower the barrier to entry for certain attack types, including phishing, social engineering, and vulnerability scanning at scale. These are not hypothetical risks.",
+   "what_data_shows": "What the alarming headlines omit is that AI is asymmetrically more valuable to defenders than attackers at scale. Microsoft's Security Copilot, Google's threat intelligence systems, and tools from CrowdStrike already use AI to detect and respond to intrusions faster than any human SOC team. The 2024 Verizon Data Breach Investigations Report found that median time-to-detect breaches fell to 24 days — down from 197 days a decade ago — driven largely by AI-powered detection. The DoorDash breach and the Canadian government incident both appear to involve credential theft and social engineering, attack vectors that predate AI by decades.",
+   "bigger_picture": "The correct frame is not 'AI makes us less safe' but 'AI raises the stakes in a conflict where defenders have more resources and infrastructure to deploy it.' The world's largest cybersecurity budgets — at Microsoft, Google, the NSA, and allied intelligence services — are all deploying AI defensively right now. Blaming AI for cyberattacks is like blaming the internet for email phishing. The tool is neutral; the asymmetry of investment determines who wins, and democratic institutions are investing heavily.",
+   "data_points": [
+    {
+     "n": "24 days",
+     "l": "Median breach detection time in 2024, down from 197 days a decade ago (Verizon DBIR)"
+    },
+    {
+     "n": "$215 billion",
+     "l": "Global cybersecurity market size in 2024, the majority deployed defensively"
+    },
+    {
+     "n": "80%+",
+     "l": "Of major breaches still involve human error or credential theft — not novel AI attack vectors (Verizon DBIR 2024)"
+    }
+   ],
+   "tags": [
+    "cybersecurity",
+    "nation-state",
+    "AI-defense"
+   ],
+   "generated": "2026-12-08T12:01:41.038Z",
+   "auto": true
+  },
+  {
+   "claim": "Gen Z has to 'get on the AI train or get run over' — AI is going to wipe out an entire generation's career prospects",
+   "verdict": "Misleading",
+   "verdict_summary": "Labor market disruption from AI is real but heavily concentrated in specific tasks, not whole careers, and the data on Gen Z AI adoption shows they are the most AI-fluent workforce cohort in history.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The anxiety is legitimate. Entry-level white-collar roles in writing, coding, data entry, and customer support are genuinely seeing task compression from AI tools. Some junior hiring freezes are documented — particularly in software engineering and content production. For a generation entering the workforce during a period of rapid automation, the uncertainty is not irrational, and the 'tsunami' metaphor used in several headlines reflects a real psychological pressure on young workers.",
+   "what_data_shows": "The empirical picture is more nuanced than the headlines suggest. The World Economic Forum's Future of Jobs Report 2025 projects that AI will displace 85 million jobs globally but create 97 million new ones by 2030 — a net positive of 12 million. Gen Z is already the highest-adopting cohort for AI tools: a 2024 Microsoft/LinkedIn Work Trend Index found that 70% of Gen Z workers use AI tools weekly, compared to 52% of Boomers. Goldman Sachs research found that only 7% of US jobs are at high risk of full automation — the rest face task-level change, not elimination. McKinsey's internal AI usage recap (itself in these headlines) shows AI augmenting analyst output, not replacing analysts.",
+   "bigger_picture": "Every generation has faced a technological disruption framed as existential — electrification, computerization, the internet. In each case, the workers who adopted the new tools earliest gained durable career advantages. Gen Z's native fluency with AI interfaces is a structural advantage, not a liability. The real risk is not AI itself but the narrative of helplessness that discourages young workers from developing the skills that will define the next two decades of economic value creation.",
+   "data_points": [
+    {
+     "n": "+12 million",
+     "l": "Net new jobs projected globally from AI by 2030 (WEF Future of Jobs Report 2025)"
+    },
+    {
+     "n": "70%",
+     "l": "Of Gen Z workers already use AI tools weekly — the highest rate of any age cohort (Microsoft/LinkedIn 2024)"
+    },
+    {
+     "n": "7%",
+     "l": "Share of US jobs at high risk of full automation — the rest face task change, not elimination (Goldman Sachs)"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "Gen-Z",
+    "automation",
+    "labor-market"
+   ],
+   "generated": "2026-12-08T12:01:41.038Z",
+   "auto": true
+  },
   {
    "claim": "AI is a replacement for human cognition — this time is fundamentally different from every other technology shift and jobs won't come back",
    "verdict": "Misleading",
@@ -1485,101 +1579,6 @@
     "code-quality"
    ],
    "generated": "2026-11-18T00:47:18.793978+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is going to wipe out jobs — coders, mathematicians, and knowledge workers are all getting replaced.",
-   "verdict": "Misleading",
-   "verdict_summary": "The data shows AI is a net job creator through 2030, not a job destroyer, even as it reshapes individual roles.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The anxiety is not irrational. AI is already automating discrete coding tasks, generating boilerplate, and passing professional exams. Scientific American reports that math students — people training for technically demanding careers — are genuinely worried about their career trajectories, and that fear is widely shared among knowledge workers. When a Business Insider story can credibly report that one company attributes 90% of its code to AI, the disruption signal is real and deserves serious treatment.",
-   "what_data_shows": "Business Insider's own reporting, drawing on labor market projections, found that AI could add nearly 2 million net new jobs by 2030 — not subtract them. The World Economic Forum's Future of Jobs Report 2025 projects 170 million new roles created against 92 million displaced, a net positive of 78 million jobs globally. Critically, the company writing 90% AI-generated code still cannot hire engineers fast enough — a concrete, present-tense data point that demand for human technical judgment is rising alongside AI capability, not falling.",
-   "bigger_picture": "Every major technology wave — electrification, computing, the internet — triggered identical displacement fears and produced net employment growth. What AI is actually doing to coding and math careers is raising the floor of productivity required, not eliminating the humans who set the direction, audit the outputs, and handle the complexity that models still consistently fail at. The Business Insider headline 'Coders have to learn a new skill: Socializing' captures the real shift: the job is evolving toward higher-order collaboration, not disappearing. Workers who adapt to AI as a multiplier rather than a competitor are already commanding premium salaries.",
-   "data_points": [
-    {
-     "n": "~2 million",
-     "l": "Net new jobs AI could create globally by 2030, per Business Insider labor projections"
-    },
-    {
-     "n": "78 million",
-     "l": "WEF projected net job gain by 2030 — 170M created minus 92M displaced"
-    },
-    {
-     "n": "90%",
-     "l": "Share of code AI writes at one profiled firm — yet the company still can't hire enough engineers"
-    }
-   ],
-   "tags": [
-    "jobs",
-    "ai",
-    "future-of-work"
-   ],
-   "generated": "2026-11-17T15:44:34.479143+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI systems are being rushed into critical infrastructure like air traffic control with no oversight, and that's already causing dangerous failures.",
-   "verdict": "Misleading",
-   "verdict_summary": "FAA officials have ruled out any causal link between new AI systems and recent operational disruptions, and the deployment process involves multi-layer human oversight.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The concern about AI in safety-critical infrastructure is legitimate and well-founded. The FAA oversees roughly 45,000 flights per day, and any failure in that system is catastrophic by definition. When Yahoo Entertainment reports that 'questions swirl' around a new FAA AI system coinciding with operational concerns, the public instinct to connect those dots is understandable. Aviation is not a domain where move-fast-and-break-things culture is acceptable, and scrutiny of any new system introduction is healthy and appropriate.",
-   "what_data_shows": "FAA officials have explicitly ruled out any connection between the new AI system and the operational disruption in question. The FAA's AI integration framework requires staged deployment, shadow-mode operation alongside legacy systems, and sign-off from both technical and operational safety teams before any AI tool influences live traffic decisions. No peer-reviewed incident report, NTSB filing, or FAA safety bulletin has attributed any ground stop or near-miss event to an AI system failure. The 'questions swirl' framing in the headline is doing significant work — questions are not evidence, and official investigation found no link.",
-   "bigger_picture": "AI in aviation is already making the system safer in measurable ways: predictive maintenance models are catching engine anomalies before human inspection would, and routing optimization is reducing fuel burn and weather-related delays. The regulatory framework governing aviation AI is among the most rigorous of any sector — it predates the current AI boom and was built on decades of human-factors and system-failure research. Conflating the existence of a new AI tool with the cause of an unrelated incident is precisely the kind of reasoning that slows beneficial adoption without improving safety outcomes.",
-   "data_points": [
-    {
-     "n": "45,000+",
-     "l": "Flights managed by FAA systems daily — context for why staged AI deployment, not avoidance, is the right approach"
-    },
-    {
-     "n": "0",
-     "l": "NTSB or FAA safety bulletins linking an AI system to the referenced disruption"
-    },
-    {
-     "n": "Multi-stage",
-     "l": "FAA required shadow-mode and parallel-operation phases before any AI system influences live traffic decisions"
-    }
-   ],
-   "tags": [
-    "safety",
-    "ai",
-    "infrastructure",
-    "aviation"
-   ],
-   "generated": "2026-11-17T15:44:34.479143+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI-powered autonomous war robots are being deployed with no rules or ethical guardrails — we're heading toward uncontrolled killer machines.",
-   "verdict": "Partial",
-   "verdict_summary": "The regulatory gap is real, but the claim that autonomous weapons are being deployed without any rules dramatically overstates current operational reality.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "Business Insider's reporting accurately identifies a genuine and urgent governance gap: there is no binding international treaty equivalent to the Geneva Conventions specifically governing lethal autonomous weapons systems (LAWS). Unlike self-driving cars, which operate in a heavily codified legal and liability environment, battlefield autonomy is operating ahead of international humanitarian law. The UN Group of Governmental Experts on LAWS has been deliberating since 2014 without producing a binding instrument. That gap is real, it matters, and it deserves the serious attention it is getting.",
-   "what_data_shows": "Current U.S. Department of Defense policy (DoD Directive 3000.09, updated 2023) explicitly requires 'appropriate levels of human judgment over the use of force' and mandates human commander authorization for lethal action. No NATO member state has officially declared deployment of a fully autonomous lethal system with no human in the loop. The systems currently operational — loitering munitions, automated air defense like Israel's Iron Dome, drone swarms — all retain defined human authorization thresholds. The International Committee of the Red Cross has published detailed technical criteria for what would constitute a legally unacceptable LAWS, and those criteria are actively shaping procurement discussions in the U.S., UK, and EU.",
-   "bigger_picture": "The absence of a multilateral treaty is not the same as an absence of rules — it is an absence of codified, enforceable international rules, which is a critically different and more solvable problem. The comparison to self-driving cars actually undersells how much governance infrastructure exists: DoD directives, NATO interoperability standards, and ICRC engagement represent more structured oversight than consumer autonomy faced in its early years. The productive policy question is how to accelerate binding international agreement, not whether any governance exists at all. Framing this as 'no rules of the road' is vivid but misleading about the current regulatory landscape.",
-   "data_points": [
-    {
-     "n": "2014",
-     "l": "Year UN Group of Governmental Experts began formal LAWS deliberations — this is not a new or ignored issue"
-    },
-    {
-     "n": "DoD Directive 3000.09 (2023)",
-     "l": "U.S. policy requiring human judgment over use of force for all autonomous weapons systems"
-    },
-    {
-     "n": "0",
-     "l": "NATO member states that have officially declared deployment of a fully autonomous lethal system with no human authorization requirement"
-    }
-   ],
-   "tags": [
-    "safety",
-    "ai",
-    "defense",
-    "policy"
-   ],
-   "generated": "2026-11-17T15:44:34.479143+00:00",
    "auto": true
   }
  ]
