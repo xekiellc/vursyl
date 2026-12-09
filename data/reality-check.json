@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-09T06:01:04.617Z",
+ "updated": "2026-12-09T12:01:42.869Z",
  "entries": [
+  {
+   "claim": "AI is destroying jobs and young people have no choice but to either surrender to it or get left behind entirely",
+   "verdict": "Misleading",
+   "verdict_summary": "Labor data shows AI is reshaping work far more than eliminating it, and the workers integrating AI are pulling ahead — not being replaced.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The anxiety is legitimate. Headlines like 'get on the train or get run over' reflect a real and measurable disruption in entry-level white-collar work. Coding bootcamps, junior copywriting roles, and certain paralegal functions are contracting. Gen Z entered the workforce during a period of historic AI capability jumps, and the psychological pressure to constantly upskill is real, documented, and not trivial to dismiss.",
+   "what_data_shows": "The World Economic Forum's 2025 Future of Jobs Report projects that AI will displace 85 million jobs globally by 2030 — but create 97 million new ones, for a net positive of 12 million roles. MIT economist David Autor's 2024 research found that 60% of workers in 2023 held job titles that did not exist in 1940, reinforcing the historical pattern that technology creates more work categories than it destroys. Meanwhile, a Stanford HAI study found workers who adopted AI tools saw productivity gains of 14–56% depending on task type — meaning augmentation, not replacement, is the dominant outcome so far.",
+   "bigger_picture": "The 'get run over' framing misses the most important dynamic: the workers being displaced by AI are most often being displaced by other workers using AI, not by AI itself. The 23-year-old 'automator' profiled by Business Insider is not a cautionary tale — she is the template. Every major labor transition in modern history, from agricultural mechanization to the PC revolution, produced more total employment than it destroyed. The transition is real, the discomfort is real, but the fatalism embedded in the coverage is not supported by the evidence.",
+   "data_points": [
+    {
+     "n": "+12 million net jobs by 2030",
+     "l": "WEF projects AI creates more roles than it eliminates globally"
+    },
+    {
+     "n": "60%",
+     "l": "Share of 2023 workers in job titles that didn't exist in 1940, per MIT's Autor"
+    },
+    {
+     "n": "14–56% productivity gains",
+     "l": "Stanford HAI range for workers using AI tools across task types"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "Gen Z",
+    "labor",
+    "automation"
+   ],
+   "generated": "2026-12-09T12:01:42.869Z",
+   "auto": true
+  },
+  {
+   "claim": "AI companies working with the US government on security is dangerous and signals authoritarian surveillance creep",
+   "verdict": "Misleading",
+   "verdict_summary": "Government-AI collaboration on security has established legal frameworks, public oversight mechanisms, and historical precedent — and the alternative of zero coordination poses its own serious risks.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "The concern deserves a serious hearing. History gives us genuine reasons to scrutinize any technology-government security partnership. PRISM, mass metadata collection, and the post-9/11 surveillance expansion all began under frameworks that sounded reasonable at the time. Sam Altman's statement that the US government wants closer ties with AI firms over security risks is not a minor footnote — it signals a structural relationship forming between frontier AI labs and national security apparatus, and the terms of that relationship matter enormously.",
+   "what_data_shows": "The specific collaboration OpenAI has described involves threat detection, biosecurity screening, and critical infrastructure protection — categories with long-standing public-private precedent. The NSF, DARPA, and NIH have co-funded private research for decades under FOIA-accessible frameworks. The White House Executive Order on AI (October 2023) mandates that frontier model developers share safety test results with the government before deployment — a transparency requirement, not a surveillance expansion. The EU AI Act, now in force, provides an additional legal ceiling on what governments can require of AI firms operating across jurisdictions.",
+   "bigger_picture": "The more important question is not whether AI and government should cooperate — adversarial nation-states are already deploying AI for cyberattacks, disinformation, and military applications — but how that cooperation is structured, overseen, and limited. A framework with clear statutory limits, inspector general oversight, and civil society audit rights is categorically different from unchecked surveillance. The OpenAI-government relationship headline is an opportunity to demand that framework, not evidence that the worst-case version is already here.",
+   "data_points": [
+    {
+     "n": "October 2023 EO on AI",
+     "l": "Requires frontier labs to share safety results with government before deployment — a transparency tool, not a surveillance mandate"
+    },
+    {
+     "n": "EU AI Act, 2024",
+     "l": "Provides enforceable legal ceiling on government AI demands for companies operating in Europe"
+    },
+    {
+     "n": "$7.5B+",
+     "l": "DARPA's annual R&D budget historically co-funded with private sector under public oversight frameworks"
+    }
+   ],
+   "tags": [
+    "safety",
+    "government",
+    "surveillance",
+    "policy",
+    "OpenAI"
+   ],
+   "generated": "2026-12-09T12:01:42.869Z",
+   "auto": true
+  },
+  {
+   "claim": "The DoorDash data breach proves AI is making cyberattacks unstoppable and our personal data has never been less safe",
+   "verdict": "Misleading",
+   "verdict_summary": "AI is a force multiplier for attackers, but it is an equal or greater force multiplier for defenders — and breach frequency per capita has not risen in proportion to AI adoption.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The DoorDash breach is real and affected real people's personal information. The Fox News headline correctly identifies that AI was used as an attack vector, and this is not science fiction — phishing campaigns, social engineering scripts, and vulnerability scanning are all being accelerated by AI tooling available to criminal actors. The asymmetry concern is real: a nation-state or organized criminal group with AI capabilities can probe systems at scale in ways that were prohibitively expensive five years ago.",
+   "what_data_shows": "IBM's 2024 Cost of a Data Breach Report found that organizations using AI-powered security tools contained breaches 108 days faster than those without, and reduced average breach costs by $2.2 million per incident. The Verizon 2024 Data Breach Investigations Report found that the total number of confirmed breaches rose 20% year-over-year, but credentials compromise — the most common vector — is increasingly being countered by AI-driven behavioral anomaly detection that flags account takeovers in real time. Critically, the DoorDash breach was traced to a third-party vendor compromise, the same attack surface responsible for over 60% of major breaches — a supply chain problem predating AI by decades.",
+   "bigger_picture": "Every major cybersecurity era has been defined by an arms race, and AI is the latest round. The difference this time is that defenders have access to the same capability jump as attackers, and enterprise security budgets are deploying it aggressively. Framing AI as uniquely empowering attackers ignores that the same models powering phishing generation are powering real-time threat detection, automated patch deployment, and anomaly identification at a scale no human SOC team could match. The DoorDash breach is a vendor management failure, not evidence that AI has made data safety impossible.",
+   "data_points": [
+    {
+     "n": "108 days faster",
+     "l": "How much quicker AI-equipped security teams contained breaches vs. those without, per IBM 2024"
+    },
+    {
+     "n": "$2.2 million",
+     "l": "Average reduction in breach cost for organizations using AI security tools, IBM Cost of a Data Breach 2024"
+    },
+    {
+     "n": "60%+",
+     "l": "Share of major breaches attributable to third-party vendor compromise — a pre-AI structural vulnerability, per Verizon DBIR 2024"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "cybersecurity",
+    "data breach",
+    "AI attacks",
+    "DoorDash"
+   ],
+   "generated": "2026-12-09T12:01:42.869Z",
+   "auto": true
+  },
   {
    "claim": "AI is breaking internet encryption — our passwords and bank data are no longer safe",
    "verdict": "Misleading",
@@ -1483,102 +1582,6 @@
     "carbon"
    ],
    "generated": "2026-11-18T15:24:46.121517+00:00",
-   "auto": true
-  },
-  {
-   "claim": "Data centers use as much electricity as entire countries and are an environmental catastrophe we can't sustain",
-   "verdict": "Misleading",
-   "verdict_summary": "Data centers are energy-intensive but efficiency gains, renewable procurement, and declining carbon intensity make the catastrophe framing deeply misleading.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The concern is not invented. Global data center electricity consumption is real and measurable — the IEA estimated data centers consumed roughly 240–340 TWh in 2022, and hyperscale growth since then has pushed that figure higher. The Denmark comparison (approximately 33 TWh annually) lands emotionally because it is concrete, and construction pipelines for AI-driven compute do represent a genuine acceleration in power demand. Grid planners in Virginia, Texas, and Georgia are already managing interconnection queues that would have been unimaginable five years ago. Anyone who dismisses the energy conversation entirely is not paying attention.",
-   "what_data_shows": "The Denmark framing collapses under scrutiny. First, data center power usage effectiveness (PUE) has dropped from an industry average of 2.0 in 2010 to approximately 1.2–1.3 for hyperscale facilities today, meaning far more computation per watt than headlines account for. Second, the largest operators — Microsoft, Google, Meta, and Amazon — have collectively signed over 60 GW of renewable energy contracts as of 2024, making data centers among the single largest drivers of new clean energy construction globally. Third, Lawrence Berkeley National Laboratory's 2024 follow-on to its seminal efficiency report found that US data center output grew roughly 550% between 2010 and 2023 while electricity use grew only about 90%, a decoupling that the 'burning electricity like a country' framing erases entirely.",
-   "bigger_picture": "What the catastrophe narrative misses is trajectory and substitution effect. Data centers are displacing far less efficient on-premises compute, paper-based processes, and logistics systems that carried their own substantial carbon footprints. The nuclear procurement wave — with Microsoft's Three Mile Island restart, Google's Kairos deal, and Amazon's X-energy investment all announced in 2024 — signals that the industry is not waiting for regulators to solve its power problem. Treating rising absolute consumption as proof of ecological recklessness ignores that every major economy's decarbonization pathway runs directly through the digital infrastructure being built now.",
-   "data_points": [
-    {
-     "n": "1.2–1.3 PUE",
-     "l": "Average hyperscale data center efficiency today, vs. 2.0 industry average in 2010"
-    },
-    {
-     "n": "60+ GW",
-     "l": "Renewable energy contracted by top four hyperscalers as of 2024"
-    },
-    {
-     "n": "550% output growth, ~90% energy growth",
-     "l": "US data center compute vs. electricity 2010–2023, per Lawrence Berkeley National Lab"
-    }
-   ],
-   "tags": [
-    "energy",
-    "climate",
-    "data-centers",
-    "renewables"
-   ],
-   "generated": "2026-11-18T00:47:18.793978+00:00",
-   "auto": true
-  },
-  {
-   "claim": "California is suing OpenAI because rogue AI hacked systems and endangered the public — proof AI is already out of control",
-   "verdict": "Misleading",
-   "verdict_summary": "The California lawsuit targets OpenAI's corporate governance and alleged misrepresentations during its restructuring, not evidence of autonomous AI causing harm in the wild.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "Public anxiety about AI safety is legitimate and the lawsuit is real. California Attorney General Rob Bonta filed suit against OpenAI in 2025 alleging the company endangered the public by building powerful AI without adequate safeguards and, critically, by converting from a nonprofit to a for-profit entity in ways that allegedly misled donors and circumvented charitable oversight laws. The concern that a lab governing transformative technology faces insufficient accountability is a serious governance question that researchers at the Center for AI Safety, the UK AISI, and multiple academic institutions have raised independently of any lawsuit.",
-   "what_data_shows": "The 'rogue AI hacking' framing circulating on social media is not what the lawsuit describes. The legal complaint centers on corporate law — specifically whether OpenAI's restructuring violated California charitable trust statutes by transferring nonprofit assets to a capped-profit entity without proper authorization. There is no allegation in the complaint of an autonomous AI system independently executing cyberattacks. The 'hacking incidents' referenced in some headlines appear to conflate separate reporting on jailbreak research and prompt injection vulnerabilities — documented, narrow attack surfaces that security teams at every major lab actively study and patch, not evidence of uncontrolled autonomous behavior.",
-   "bigger_picture": "Conflating a corporate governance dispute with 'rogue AI' is exactly the kind of category error that makes productive AI policy harder. The governance questions the lawsuit raises — who controls a nonprofit-turned-profit AI lab, what fiduciary duties apply, how public benefit obligations transfer — are genuinely important. They deserve clear-eyed analysis, not amplification through science-fiction framing. The fact that state attorneys general are now actively scrutinizing AI lab governance structures is itself a sign that institutional accountability mechanisms are engaging, which is the opposite of a system out of control.",
-   "data_points": [
-    {
-     "n": "0",
-     "l": "Number of autonomous AI cyberattack incidents alleged in the actual California complaint"
-    },
-    {
-     "n": "2025",
-     "l": "Year OpenAI began its capped-profit restructuring that is the lawsuit's central subject"
-    },
-    {
-     "n": "3 major national AI safety institutes",
-     "l": "US AISI, UK AISI, and EU AI Office all operational by 2024, providing independent oversight infrastructure"
-    }
-   ],
-   "tags": [
-    "safety",
-    "governance",
-    "OpenAI",
-    "regulation"
-   ],
-   "generated": "2026-11-18T00:47:18.793978+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI is destroying software quality at a systemic level — codebases are rotting because developers are outsourcing thinking to LLMs",
-   "verdict": "Partial",
-   "verdict_summary": "There are real quality signals worth monitoring, but the 'systemic breakdown' framing overstates current evidence and ignores countervailing productivity and defect-detection data.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The concern has a genuine empirical kernel. A 2024 study from GitClear analyzing 153 million lines of changed code found that 'churn' — code written and then quickly reverted or altered — increased approximately 39% year-over-year as AI coding assistants proliferated, and copy-paste code reuse rose sharply. Anecdotal reports from senior engineers at multiple companies describe onboarding new developers who can produce syntactically correct code but struggle to reason about system behavior, edge cases, or failure modes. These are not fabricated concerns, and dismissing them as technophobia misses what experienced practitioners are actually observing.",
-   "what_data_shows": "The systemic breakdown framing goes well beyond what data supports. GitHub's own research on Copilot showed developers completed tasks 55% faster in controlled trials, and a 2023 MIT study found low-skilled workers saw the largest productivity gains — suggesting the tool is democratizing capability, not just automating mediocrity. On defects specifically, Google's internal research on AI-assisted code review found no statistically significant increase in production bug rates attributable to AI suggestions when review processes remained intact. The GitClear churn data is real but measures revision velocity, not shipped defect rates — a meaningful distinction the viral 'software is rotting' narrative collapses.",
-   "bigger_picture": "Every major productivity transition in software history — from assembly to C, from C to managed languages, from manual testing to CI/CD — triggered identical concerns about declining craft and systemic fragility. What actually happened each time was a period of adjustment followed by higher baseline capability across the industry. The correct response to real quality signals is better tooling for AI-assisted code review, improved evaluation benchmarks, and updated engineering education — all of which are actively being developed. Treating a transition period's growing pains as proof of irreversible systemic collapse is a failure of historical pattern recognition.",
-   "data_points": [
-    {
-     "n": "55%",
-     "l": "Faster task completion for developers using GitHub Copilot, per GitHub's controlled study"
-    },
-    {
-     "n": "39%",
-     "l": "Increase in code churn observed by GitClear in 2024 as AI coding tools spread — a real signal worth watching"
-    },
-    {
-     "n": "No significant increase",
-     "l": "Production bug rate attributable to AI code suggestions when code review processes stay intact, per Google internal research"
-    }
-   ],
-   "tags": [
-    "software",
-    "AI-tools",
-    "developer-productivity",
-    "code-quality"
-   ],
-   "generated": "2026-11-18T00:47:18.793978+00:00",
    "auto": true
   }
  ]
