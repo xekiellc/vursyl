@@ -1,26 +1,34 @@
 {
- "updated": "2026-12-10T00:00:59.520Z",
+ "updated": "2026-12-10T06:01:04.132Z",
  "items": [
   {
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-09T18:00:00.000Z"
-  },
-  {
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
    "source": "MIT News AI",
-   "category": "quantum",
-   "published": "2026-12-09T11:30:00.000Z"
+   "category": "ai",
+   "published": "2026-12-10T05:00:00.000Z"
   },
   {
-   "title": "A better way to identify unknown molecules",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
    "source": "MIT News AI",
    "category": "health",
-   "published": "2026-12-09T10:00:00.000Z"
+   "published": "2026-12-09T16:25:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-09T16:00:00.000Z"
+  },
+  {
+   "title": "Designing deep-learning models that require less memory and power when deployed",
+   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "source": "MIT News AI",
+   "category": "compute",
+   "published": "2026-12-09T05:00:00.000Z"
   },
   {
    "title": "Canva unveils Cora, rebuilding its agentic AI platform from the ground up",
@@ -72,6 +80,13 @@
    "published": "2026-12-08T17:10:43.000Z"
   },
   {
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "NVIDIA",
+   "category": "compute",
+   "published": "2026-12-08T16:12:03.000Z"
+  },
+  {
    "title": "AI fuels China’s pet economy",
    "url": "https://www.manilatimes.net/2026/12/09/business/foreign-business/ai-fuels-chinas-pet-economy/2486121",
    "source": "The Manila Times",
@@ -90,8 +105,7 @@
    "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
    "source": "SiliconANGLE News",
    "category": "quantum",
-   "published": "2026-12-08T15:30:43.000Z",
-   "breakthrough": true
+   "published": "2026-12-08T15:30:43.000Z"
   },
   {
    "title": "Can ChatGPT recognize psoriasis from a photo? What the research found",
@@ -106,6 +120,13 @@
    "source": "Yahoo Entertainment",
    "category": "health",
    "published": "2026-12-08T15:07:43.000Z"
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "published": "2026-12-08T14:20:38.000Z"
   },
   {
    "title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
@@ -192,13 +213,6 @@
    "published": "2026-12-08T07:22:42.000Z"
   },
   {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
    "title": "China shows off latest robots, jets and drones at expo",
    "url": "https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338",
    "source": "ABC News (AU)",
@@ -225,13 +239,6 @@
    "source": "NVIDIA",
    "category": "compute",
    "published": "2026-12-07T23:05:46.000Z"
-  },
-  {
-   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-   "source": "NVIDIA",
-   "category": "ai",
-   "published": "2026-12-07T22:09:17.000Z"
   },
   {
    "title": "Amravati quantum computer will be comparable to best systems in the world",
