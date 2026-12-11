@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:00:59.063Z",
+ "updated": "2026-12-11T00:00:58.458Z",
  "items": [
   {
    "title": "Accurate, robust transcription for real-world audio",
@@ -30,6 +30,13 @@
    "published": "2026-12-10T13:59:25.000Z"
   },
   {
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-10T08:00:00.000Z"
+  },
+  {
    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
    "source": "MIT News AI",
@@ -37,11 +44,145 @@
    "published": "2026-12-10T05:00:00.000Z"
   },
   {
+   "title": "Teaching AI With Empathy — and an Eye on the Future",
+   "url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+   "source": "Edsurge.com",
+   "category": "ai",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "How AI will reshape the world of fashion in Italy",
+   "url": "https://www.repubblica.it/en/europe/news/2026/12/10/news/how_ai_will_reshape_fashion_luxury_retail_italy_agentic_commerce-425783130/",
+   "source": "La Repubblica",
+   "category": "ai",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "New AlphaFold model maps hidden chemical signals in cells",
+   "url": "https://www.nature.com/articles/d41586-026-04042-7",
+   "source": "Nature.com",
+   "category": "breakthroughs",
+   "published": "2026-12-10T00:00:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results",
+   "url": "https://www.nature.com/articles/s41591-026-04780-1",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches",
+   "url": "https://www.nature.com/articles/s41591-026-04738-3",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Quantum-enhanced graphene–plasmonic metasurface spr biosensor for ultrasensitive multiplex cancer biomarker detection",
+   "url": "https://www.nature.com/articles/s41598-026-73119-0.pdf",
+   "source": "Nature.com",
+   "category": "quantum",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Toward plant single-cell metabolomics atlases",
+   "url": "https://www.nature.com/articles/s41592-026-03405-2",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+   "url": "https://www.nature.com/articles/s41467-026-79927-2.pdf",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Dell, Red Hat, and OpenAI collaborate to bring Codex to Dell AI Factory",
+   "url": "https://www.redhat.com/en/blog/dell-red-hat-and-openai-collaborate-bring-codex-dell-ai-factory",
+   "source": "Redhat.com",
+   "category": "compute",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Fault-Tolerant Training on Spot GPU Droplets: Checkpoint, Resume, and Keep Your Run Alive",
+   "url": "https://www.digitalocean.com/community/tutorials/spot-gpu-droplets-fault-tolerance",
+   "source": "Digitalocean.com",
+   "category": "compute",
+   "published": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+   "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+   "source": "Nvidia.com",
+   "category": "compute",
+   "published": "2026-12-09T23:51:07.000Z"
+  },
+  {
+   "title": "White House Recruits Cybersecurity Engineers to Deploy AI Against Cyber Threats",
+   "url": "https://www.pymnts.com/cybersecurity/2026/white-house-recruits-cybersecurity-engineers-to-deploy-ai-against-cyber-threats/",
+   "source": "pymnts.com",
+   "category": "ai",
+   "published": "2026-12-09T23:42:11.000Z"
+  },
+  {
+   "title": "Access Innovations Launches Powerful New Platform Connecting AI Agents with Authoritative Knowledge To Work With Information in Context",
+   "url": "https://www.sspnet.org/access-innovations-launches-powerful-new-platform-connecting-ai-agents-with-authoritative-knowledge-to-work-with-information-in-context/",
+   "source": "Sspnet.org",
+   "category": "ai",
+   "published": "2026-12-09T23:12:17.000Z"
+  },
+  {
+   "title": "The Company of Biologists, the American Association of Critical-Care Nurses, IWA Publishing, and Duke University Press Join Silverchair’s Research Bridge Pilot",
+   "url": "https://www.sspnet.org/the-company-of-biologists-the-american-association-of-critical-care-nurses-iwa-publishing-and-duke-university-press-join-silverchairs-research-bridge-pilot/",
+   "source": "Sspnet.org",
+   "category": "ai",
+   "published": "2026-12-09T23:04:51.000Z"
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "url": "https://biztoc.com/x/65dfd3e98da30c7a",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-12-09T22:33:45.000Z"
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "category": "health",
+   "published": "2026-12-09T22:21:38.000Z"
+  },
+  {
    "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
    "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-09T22:15:00.000Z"
+  },
+  {
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch",
+   "category": "robotics",
+   "published": "2026-12-09T21:17:22.000Z"
+  },
+  {
+   "title": "Advanced cardiac devices offer new hope for failing hearts: Experts",
+   "url": "https://timesofindia.indiatimes.com/city/pune/advanced-cardiac-devices-offer-new-hope-for-failing-hearts-experts/articleshow/136604084.cms",
+   "source": "The Times of India",
+   "category": "health",
+   "published": "2026-12-09T19:21:08.000Z"
+  },
+  {
+   "title": "Creative coding from algoraves to quantum computing",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+   "source": "Github.com",
+   "category": "quantum",
+   "published": "2026-12-09T18:29:37.000Z"
   },
   {
    "title": "World Mechanics debuts with $30M to open the black box of physical AI",
@@ -195,8 +336,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
    "source": "Blog.google",
    "category": "quantum",
-   "published": "2026-12-09T11:30:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-09T11:30:00.000Z"
   },
   {
    "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
@@ -234,11 +374,32 @@
    "published": "2026-12-09T10:00:00.000Z"
   },
   {
+   "title": "iqm-qubit-selector 2.1.1",
+   "url": "https://pypi.org/project/iqm-qubit-selector/2.1.1/",
+   "source": "Pypi.org",
+   "category": "quantum",
+   "published": "2026-12-09T09:30:30.000Z"
+  },
+  {
+   "title": "엑스와이지, 세미 휴머노이드 ‘듀스’ 모듈형 하드웨어 설계 방향 공개",
+   "url": "https://besuccess.com/?p=188685",
+   "source": "Besuccess.com",
+   "category": "robotics",
+   "published": "2026-12-09T05:12:23.000Z"
+  },
+  {
    "title": "Designing deep-learning models that require less memory and power when deployed",
    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-09T05:00:00.000Z"
+  },
+  {
+   "title": "breakwater-qec added to PyPI",
+   "url": "https://pypi.org/project/breakwater-qec/",
+   "source": "Pypi.org",
+   "category": "quantum",
+   "published": "2026-12-09T02:50:55.000Z"
   },
   {
    "title": "Observation of quantum entanglement between free electrons and photons",
@@ -34840,167 +35001,6 @@
    "source": "The Next Web",
    "category": "compute",
    "published": "2026-08-19T18:13:15+00:00"
-  },
-  {
-   "title": "verifiers 0.3.1.dev53",
-   "url": "https://pypi.org/project/verifiers/0.3.1.dev53/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T18:11:22+00:00"
-  },
-  {
-   "title": "tokenfold 0.4.1",
-   "url": "https://pypi.org/project/tokenfold/0.4.1/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T18:06:18+00:00"
-  },
-  {
-   "title": "Show HN: CIYA – Purely Deterministic AI",
-   "url": "https://iiio.app?u=showhn",
-   "source": "Iiio.app",
-   "category": "ai",
-   "published": "2026-08-19T18:05:38+00:00"
-  },
-  {
-   "title": "Indian startup Murf AI aims to compete with OpenAI in crowded voice arena",
-   "url": "https://www.business-standard.com/technology/artificial-intelligence/indian-startup-murf-ai-aims-to-compete-with-openai-in-crowded-voice-arena-126081901405_1.html",
-   "source": "Business Standard",
-   "category": "ai",
-   "published": "2026-08-19T18:02:34+00:00"
-  },
-  {
-   "title": "impact-seg-konfai 1.8.1",
-   "url": "https://pypi.org/project/impact-seg-konfai/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T17:58:21+00:00"
-  },
-  {
-   "title": "Building Federated Multimodal AI Workflows with NVIDIA FLARE",
-   "url": "https://developer.nvidia.com/blog/building-federated-multimodal-ai-workflows-with-nvidia-flare/",
-   "source": "Nvidia.com",
-   "category": "ai",
-   "published": "2026-08-19T17:51:06+00:00"
-  },
-  {
-   "title": "How KFC and Taco Bell’s top technologist is embracing AI and automation across 63,000 restaurants",
-   "url": "https://fortune.com/2026/08/19/how-kfc-and-taco-bells-top-technologist-is-embracing-ai-and-automation-across-63000-restaurants/",
-   "source": "Fortune",
-   "category": "ai",
-   "published": "2026-08-19T17:50:08+00:00"
-  },
-  {
-   "title": "Marvell hands Google a $12.2bn share option in a custom-chip deal",
-   "url": "https://thenextweb.com/news/marvell-google-12-2bn-warrant-custom-chip-deal",
-   "source": "The Next Web",
-   "category": "compute",
-   "published": "2026-08-19T17:46:08+00:00"
-  },
-  {
-   "title": "Qualcomm teases two flagship smartphone chips ahead of putative Snapdragon Summit launch",
-   "url": "https://www.notebookcheck.net/Qualcomm-teases-two-flagship-smartphone-chips-ahead-of-putative-Snapdragon-Summit-launch.1373208.0.html",
-   "source": "Notebookcheck.net",
-   "category": "compute",
-   "published": "2026-08-19T17:36:00+00:00"
-  },
-  {
-   "title": "ocrsieve added to PyPI",
-   "url": "https://pypi.org/project/ocrsieve/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T17:32:36+00:00"
-  },
-  {
-   "title": "IN PHOTOS | Humanoid robots demonstrate their capabilities",
-   "url": "https://www.cbc.ca/news/world/beijing-robot-trade-show-scroller-9.7312395",
-   "source": "CBC News",
-   "category": "robotics",
-   "published": "2026-08-19T17:30:24+00:00"
-  },
-  {
-   "title": "SandboxAQ Makes AQCat Generally Available on Claude for High-Throughput Catalyst Screening",
-   "url": "https://www.prnewswire.com/news-releases/sandboxaq-makes-aqcat-generally-available-on-claude-for-high-throughput-catalyst-screening-302855491.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-19T16:40:00+00:00"
-  },
-  {
-   "title": "China robot makers show off latest humanoids as tech event draws surprise visit from Nvidia CEO’s daughter",
-   "url": "https://nypost.com/2026/08/19/business/china-robot-makers-show-off-humanoids-at-world-robot-conference/",
-   "source": "New York Post",
-   "category": "robotics",
-   "published": "2026-08-19T16:38:37+00:00"
-  },
-  {
-   "title": "Oracle Health Expands Clinical AI Agent with Automated Coding, Dictation, and Chart Review",
-   "url": "https://crweworld.com/article/news-provided-by-pr-newswire/3890407/oracle-health-expands-clinical-ai-agent-with-automated-coding-dictation-and-chart-review",
-   "source": "Crweworld.com",
-   "category": "health",
-   "published": "2026-08-19T16:26:49+00:00"
-  },
-  {
-   "title": "IKS Health Implements Scribble Select, an Ambient Scribe Interface, at Western Washington Medical Group",
-   "url": "https://apnews.com/press-release/business-wire/press-release-20fc3ffb4e8c4dc88c6c4e7cbe0545be",
-   "source": "Associated Press",
-   "category": "health",
-   "published": "2026-08-19T16:20:43+00:00"
-  },
-  {
-   "title": "Virtuals Protocol launches Eastworlds, a robotics data lab built to feed its tokenized AI economy",
-   "url": "https://cryptobriefing.com/virtuals-eastworlds-robotics-data-initiative/",
-   "source": "Crypto Briefing",
-   "category": "robotics",
-   "published": "2026-08-19T15:12:29+00:00"
-  },
-  {
-   "title": "Chinese Robotics Giant Unitree Soars In Stock Market Debut",
-   "url": "https://hardware.slashdot.org/story/26/08/19/0559230/chinese-robotics-giant-unitree-soars-in-stock-market-debut",
-   "source": "Slashdot.org",
-   "category": "robotics",
-   "published": "2026-08-19T15:00:00+00:00"
-  },
-  {
-   "title": "Robotics giant Unitree's shares surge in Shanghai debut",
-   "url": "https://biztoc.com/x/818199046b05b272",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-19T14:15:53+00:00"
-  },
-  {
-   "title": "Waymo pioneer Sebastian Thrun is building a stealth robotics startup",
-   "url": "https://thenextweb.com/news/sebastian-thrun-dulo-stealth-robotics-startup",
-   "source": "The Next Web",
-   "category": "robotics",
-   "published": "2026-08-19T13:25:50+00:00"
-  },
-  {
-   "title": "Unitree, famous for its dancing robots, surges by 460% on its trading debut, lifting valuation to $66 billion, far ahead of U.S. competitors",
-   "url": "https://biztoc.com/x/3491a26f47470674",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-19T13:14:52+00:00"
-  },
-  {
-   "title": "Unitree, famous for its dancing robots, surges by 460% on its trading debut, lifting valuation to $66 billion, far ahead of U.S. competitors",
-   "url": "https://fortune.com/2026/08/19/unitree-china-dancing-robots-ipo-trading-surge-valuation/",
-   "source": "Fortune",
-   "category": "robotics",
-   "published": "2026-08-19T12:51:35+00:00"
-  },
-  {
-   "title": "Analog Devices Q3 2026 earnings beat on AI data center demand",
-   "url": "https://biztoc.com/x/8011611cef14d560",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-19T12:47:01+00:00"
-  },
-  {
-   "title": "Cerebras Stock in Focus After New AI Chip Claims 30x Faster Inference Than GPUs",
-   "url": "https://biztoc.com/x/bdd9c79513504546",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-19T12:46:43+00:00"
   }
  ]
 }
