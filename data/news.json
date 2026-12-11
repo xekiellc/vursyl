@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-11T06:00:56.193Z",
+ "updated": "2026-12-11T12:01:07.318Z",
  "items": [
   {
    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
    "source": "Microsoft Research",
    "category": "ai",
-   "published": "2026-12-11T02:00:19.000Z",
-   "breakthrough": true
+   "published": "2026-12-11T02:00:19.000Z"
   },
   {
    "title": "Accurate, robust transcription for real-world audio",
@@ -36,6 +35,13 @@
    "source": "Google DeepMind",
    "category": "ai",
    "published": "2026-12-10T13:59:25.000Z"
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-10T12:00:00.000Z"
   },
   {
    "title": "Reconstructing molecular structures with AI",
@@ -456,6 +462,14 @@
    "source": "TechCrunch",
    "category": "robotics",
    "published": "2026-12-08T23:00:13.000Z"
+  },
+  {
+   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+   "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+   "source": "MIT News AI",
+   "category": "breakthroughs",
+   "published": "2026-12-08T21:50:00.000Z",
+   "breakthrough": true
   },
   {
    "title": "PM Modi likely to inaugurate Amaravati’s 120-qubit quantum computer on Feb 3",
@@ -34987,20 +35001,6 @@
    "source": "Pypi.org",
    "category": "ai",
    "published": "2026-08-19T18:19:45+00:00"
-  },
-  {
-   "title": "clawmetry 0.12.737",
-   "url": "https://pypi.org/project/clawmetry/0.12.737/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T18:14:24+00:00"
-  },
-  {
-   "title": "verifiers 0.3.1.dev54",
-   "url": "https://pypi.org/project/verifiers/0.3.1.dev54/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-19T18:14:06+00:00"
   }
  ]
 }
