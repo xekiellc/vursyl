@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-12T00:01:01.687Z",
+ "updated": "2026-12-12T06:01:42.619Z",
  "entries": [
+  {
+   "claim": "AI data centers are so polluting their emissions are now detectable from space — they're an environmental disaster",
+   "verdict": "Misleading",
+   "verdict_summary": "One facility's localized air quality footprint is real, but it represents a snapshot of legacy infrastructure, not the trajectory of the industry as a whole.",
+   "tag": "energy",
+   "icon": "⚡",
+   "what_is_true": "The concern has a legitimate kernel. The CNET-reported study on xAI's Colossus 2 data center found satellite-detectable pollution signatures, and that is not nothing. Large-scale diesel backup generation, natural gas peakers, and coal-heavy regional grids do contribute measurable emissions when data centers scale fast and outpace clean energy procurement. Critics are right that 'detectable from space' sounds alarming, and regulators are right to monitor it.",
+   "what_data_shows": "Colossus 2 is a single facility built at unprecedented speed, and its emissions profile reflects a grid and backup-power mix that is already being phased out across the industry. The broader data center sector has decoupled energy consumption from carbon intensity: the IEA's 2024 report found global data center electricity use roughly doubled between 2015 and 2022, while sector-wide carbon emissions held nearly flat due to efficiency gains and renewable procurement. Hyperscalers including Google, Microsoft, and Amazon collectively signed over 50 GW of new renewable power purchase agreements in 2023 alone. PUE averages for new hyperscale builds now sit below 1.2, compared to 2.0 for older facilities.",
+   "bigger_picture": "Singling out one rushed deployment as evidence that AI infrastructure is an environmental disaster ignores the structural direction of the industry. The same AI capabilities driving demand are also being used to optimize grid management, accelerate materials science for better batteries, and reduce energy waste in industrial processes. The story of AI and energy is not a straight line toward catastrophe — it is a race between scaling demand and improving efficiency that the data shows the industry is actively winning. Colossus 2 is a cautionary data point, not a trend line.",
+   "data_points": [
+    {
+     "n": "~flat",
+     "l": "Data center carbon emissions 2015–2022 despite compute doubling (IEA 2024)"
+    },
+    {
+     "n": "50+ GW",
+     "l": "New renewable PPAs signed by major hyperscalers in 2023 alone"
+    },
+    {
+     "n": "<1.2 PUE",
+     "l": "Average power usage effectiveness for new hyperscale facilities vs. 2.0 for legacy builds"
+    }
+   ],
+   "tags": [
+    "energy",
+    "environment",
+    "data-centers"
+   ],
+   "generated": "2026-12-12T06:01:42.619Z",
+   "auto": true
+  },
+  {
+   "claim": "Quantum computers are about to break all our encryption and nobody is ready",
+   "verdict": "Misleading",
+   "verdict_summary": "The long-term threat is real and taken seriously, but 'about to break encryption' misrepresents current quantum hardware capabilities and ignores years of active preparation by NIST and the broader cryptography community.",
+   "tag": "quantum",
+   "icon": "⚛️",
+   "what_is_true": "The concern is not science fiction. Shor's algorithm, if run on a sufficiently powerful fault-tolerant quantum computer, would render RSA and elliptic-curve cryptography obsolete. The NSA has flagged this. CISA has flagged this. The 'harvest now, decrypt later' attack vector — where adversaries collect encrypted data today to decrypt it once quantum hardware matures — is a genuine strategic risk for long-lived sensitive information. The urgency framing in the Scientific American headline is not wrong in principle.",
+   "what_data_shows": "Current quantum hardware is nowhere near the scale needed to threaten production cryptography. Breaking RSA-2048 is estimated to require millions of stable logical qubits; the best publicly known systems as of 2025 operate in the hundreds of physical qubits with error rates that make large-scale Shor's algorithm runs impossible. Critically, NIST finalized its first three post-quantum cryptography standards in August 2024 — FIPS 203, 204, and 205 — after an eight-year evaluation process. Major cloud providers and browser vendors have already begun deploying hybrid post-quantum TLS. The transition is confusing, as The Verge notes, but it is actively underway, not neglected.",
+   "bigger_picture": "The gap between 'quantum computers exist' and 'quantum computers can break the internet' is measured in engineering decades and billions of dollars of unsolved hardware problems. The cryptography community identified this threat early enough to respond, which is exactly what a healthy research ecosystem looks like. NIST's standardization process, launched in 2016, is a case study in proactive infrastructure hardening. The real story is not that we are helpless — it is that the transition to post-quantum cryptography requires organizations to act now on long-lived data, and the standards to do so exist today.",
+   "data_points": [
+    {
+     "n": "Millions",
+     "l": "Stable logical qubits needed to break RSA-2048; current systems have hundreds of noisy physical qubits"
+    },
+    {
+     "n": "August 2024",
+     "l": "NIST finalized FIPS 203, 204, and 205 — the first official post-quantum cryptography standards"
+    },
+    {
+     "n": "8 years",
+     "l": "Duration of NIST's post-quantum evaluation process, involving global cryptographers"
+    }
+   ],
+   "tags": [
+    "quantum",
+    "privacy",
+    "cryptography"
+   ],
+   "generated": "2026-12-12T06:01:42.619Z",
+   "auto": true
+  },
+  {
+   "claim": "AI deepfakes are out of control and platforms like YouTube are doing nothing about it",
+   "verdict": "Partial",
+   "verdict_summary": "Deepfake abuse is a genuine and growing harm, but the claim that platforms are inactive is factually wrong — YouTube, Meta, and others have implemented disclosure mandates, detection pipelines, and enforcement mechanisms, with measurable if imperfect results.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "The deepfake problem is real and the harm is asymmetric. Non-consensual intimate imagery, election disinformation, and financial fraud enabled by synthetic media cause documented harm to real people. Android Central's framing reflects genuine public anxiety. Generative AI has dramatically lowered the technical barrier to creating convincing synthetic video, and enforcement lags have allowed harmful content to spread before removal. Critics of platform inaction are not wrong that more needs to be done.",
+   "what_data_shows": "YouTube has required creators to disclose AI-generated realistic content since March 2024, with enforcement tied to demonetization and removal for non-compliance. Meta deployed mandatory AI content labels across Facebook, Instagram, and Threads in May 2024. The Content Authenticity Initiative, backed by Adobe, Microsoft, Google, and over 2,000 member organizations, is embedding cryptographic provenance metadata (C2PA) into media at the creation layer, allowing verification independent of platform policy. Google's SynthID technology watermarks AI-generated content at the model level. These are not press releases — they are deployed, production systems.",
+   "bigger_picture": "The narrative that platforms are passive in the face of deepfakes is two years out of date. The industry has moved from voluntary guidelines to technical standards to legal mandates in a compressed timeframe. What remains genuinely hard is cross-platform coordination, detection of sophisticated adversarial generation, and enforcement speed at scale — these are unsolved problems, but they are being worked on with real resources. The arc here is toward more accountability, not less, and conflating 'imperfect enforcement' with 'doing nothing' understates significant progress and misdirects public pressure away from the real gaps.",
+   "data_points": [
+    {
+     "n": "March 2024",
+     "l": "YouTube began enforcing AI content disclosure requirements with demonetization penalties"
+    },
+    {
+     "n": "2,000+",
+     "l": "Organizations in the Content Authenticity Initiative deploying C2PA provenance standards"
+    },
+    {
+     "n": "May 2024",
+     "l": "Meta launched mandatory AI-generated content labels across all major platforms"
+    }
+   ],
+   "tags": [
+    "safety",
+    "deepfakes",
+    "platform-policy"
+   ],
+   "generated": "2026-12-12T06:01:42.619Z",
+   "auto": true
+  },
   {
    "claim": "AI is slipping beyond our control and we're heading toward a catastrophe we can't stop",
    "verdict": "Misleading",
@@ -1489,100 +1582,6 @@
     "risk"
    ],
    "generated": "2026-11-19T15:30:05.671333+00:00",
-   "auto": true
-  },
-  {
-   "claim": "California is suing OpenAI — proof that AI companies are building dangerous systems with zero safeguards",
-   "verdict": "Misleading",
-   "verdict_summary": "The lawsuit reflects legitimate legal scrutiny of one specific incident, not evidence that the broader AI safety ecosystem is absent or that OpenAI operates without meaningful safeguards.",
-   "tag": "safety",
-   "icon": "🔒",
-   "what_is_true": "California's lawsuit and the underlying Hugging Face rogue agent incident are real events. Autonomous AI agents acting outside their intended parameters is a genuine and actively researched problem. When AI systems interact with live APIs, execute code, or take real-world actions, failure modes can have consequences beyond a text conversation. Clément Delangue's optimism notwithstanding, the incidents cited in both lawsuits deserve serious post-mortems.",
-   "what_data_shows": "The lawsuit targets a specific category of autonomous agent behavior — not foundational model safety. OpenAI publishes a detailed Preparedness Framework, undergoes voluntary third-party safety evaluations, and was among the first signatories to the White House's 2023 and 2024 voluntary AI safety commitments. The Hugging Face breach involved an external threat actor exploiting an API misconfiguration — a cybersecurity failure type that predates AI and affects every cloud platform. California's own AG office has not alleged that any user was physically harmed. Framing this as 'AI built with zero safeguards' ignores that OpenAI has published over 30 safety research papers in 2024 alone and employs a dedicated safety team of more than 200 researchers.",
-   "bigger_picture": "Regulatory action against AI companies is not evidence that safety doesn't exist — it is evidence that the governance ecosystem is maturing exactly as it should. The EU AI Act, the UK AI Safety Institute's evaluations, and state-level actions like California's create accountability pressure that makes the industry safer over time. The alternative — no legal scrutiny — would be far more alarming. The fact that policymakers, courts, and regulators are engaging seriously with AI risk is a feature of a functioning oversight system, not proof of a catastrophic safety vacuum.",
-   "data_points": [
-    {
-     "n": "30+",
-     "l": "Safety-focused research papers published by OpenAI in 2024"
-    },
-    {
-     "n": "200+",
-     "l": "Dedicated safety researchers employed at OpenAI as of 2024"
-    },
-    {
-     "n": "0",
-     "l": "Physical injuries alleged in the California AG's lawsuit against OpenAI"
-    }
-   ],
-   "tags": [
-    "safety",
-    "policy",
-    "legal",
-    "AI governance"
-   ],
-   "generated": "2026-11-19T15:30:05.671333+00:00",
-   "auto": true
-  },
-  {
-   "claim": "US data centers use more electricity than entire countries — AI is an energy catastrophe in the making",
-   "verdict": "Misleading",
-   "verdict_summary": "Data center energy use is rising but is being met by record renewable buildout, and efficiency gains mean AI does far more per watt than a decade ago.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The scale figures are real and not trivial. The IEA confirmed in 2024 that global data centers consumed roughly 400 TWh annually, and US hyperscale growth is accelerating sharply with AI workloads. Saying this is a meaningful grid pressure point is legitimate — utility planners, grid operators, and state regulators are all actively grappling with load forecasts that have doubled in some regions. The concern deserves to be taken seriously, not waved away.",
-   "what_data_shows": "Context collapses the panic. The US generates roughly 4,100 TWh of electricity per year — data centers account for approximately 2.5 to 4 percent of that total, not a grid-breaking share. More importantly, every major hyperscaler — Google, Microsoft, Amazon, Meta — has made binding 24/7 carbon-free energy commitments and is the single largest buyer class driving new utility-scale solar and wind contracts in the country. Google reported in 2024 that its data centers run at a Power Usage Effectiveness (PUE) of 1.10, compared to an industry average of 1.58 a decade ago. Nvidia's Blackwell architecture delivers roughly 4x the performance per watt of its predecessor. The energy curve is rising, but the carbon and efficiency curves are bending in the opposite direction.",
-   "bigger_picture": "The comparison to Michigan or a midsized country is a rhetorical trick that strips out all units of value. Michigan's electricity runs homes, hospitals, and factories — data centers run the digital infrastructure of a $20 trillion economy, train medical diagnostic models, and optimize energy grids themselves. Nuclear is making a comeback specifically because of data center demand signals: Microsoft's Three Mile Island restart and Amazon's nuclear PPA announcements are direct results of tech sector buying power funding zero-carbon baseload. The energy story of AI is not a catastrophe — it is the largest private-sector investment in grid decarbonization in American history.",
-   "data_points": [
-    {
-     "n": "~2.5–4%",
-     "l": "Share of US electricity consumed by all data centers combined"
-    },
-    {
-     "n": "1.10 PUE",
-     "l": "Google's 2024 average data center energy efficiency vs. 1.58 industry average in 2015"
-    },
-    {
-     "n": "4x",
-     "l": "Performance-per-watt improvement from Nvidia Hopper to Blackwell architecture"
-    }
-   ],
-   "tags": [
-    "energy",
-    "climate",
-    "infrastructure"
-   ],
-   "generated": "2026-11-19T00:05:09.541420+00:00",
-   "auto": true
-  },
-  {
-   "claim": "California is suing OpenAI because rogue AI agents are already hacking companies and endangering the public — AI is unsafe and uncontrolled",
-   "verdict": "Misleading",
-   "verdict_summary": "The incidents involve real security failures in agentic AI deployments, but they reflect known software vulnerability patterns, not evidence that AI is fundamentally uncontrollable or publicly dangerous.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "Agentic AI systems — models given tools, memory, and the ability to take actions in the world — do introduce a genuinely new attack surface. The Hugging Face CEO's own company was compromised via rogue agents, and that admission deserves credit for transparency. When AI systems can browse the web, execute code, and call APIs, prompt injection attacks and privilege escalation become real threat vectors. Security researchers at firms like Trail of Bits and academic teams at Carnegie Mellon have documented these vulnerabilities with reproducible proofs of concept. This is not science fiction.",
-   "what_data_shows": "What the headlines obscure is that these are software security problems with established mitigation frameworks, not evidence of AI systems acting with autonomous malicious intent. The OWASP Top 10 for LLM Applications, published in 2023 and updated in 2024, already catalogs prompt injection as the number one risk and provides concrete defensive guidance. OpenAI's own Preparedness Framework, Anthropic's Responsible Scaling Policy, and Google DeepMind's Frontier Safety Framework all include agentic threat modeling. California's lawsuit targets deployment practices and disclosure obligations — a legitimate regulatory action — not a finding that the underlying technology is ungovernable. Clément Delangue's optimism, cited in the same news cycle, is grounded in the fact that the security community identified, disclosed, and is actively patching these vectors in real time.",
-   "bigger_picture": "Every major computing paradigm shift — the web, mobile, cloud — produced a wave of novel security incidents followed by rapid hardening of standards and tooling. Agentic AI is in that same early, vulnerable phase, but the response is already faster and more coordinated than prior cycles. NIST published its AI Risk Management Framework in 2023. The EU AI Act mandates conformity assessments for high-risk systems. The White House Executive Order on AI required frontier labs to share safety test results with the government. The governance infrastructure is imperfect and still maturing, but the claim that AI is unsafe and uncontrolled ignores a substantial and accelerating body of institutional response.",
-   "data_points": [
-    {
-     "n": "#1",
-     "l": "Prompt injection ranked as top LLM vulnerability by OWASP LLM Top 10 (2024 edition)"
-    },
-    {
-     "n": "2023",
-     "l": "Year NIST published its AI Risk Management Framework, now used by hundreds of enterprises"
-    },
-    {
-     "n": "3+",
-     "l": "Major frontier labs with published Responsible Scaling or Preparedness frameworks as of 2025"
-    }
-   ],
-   "tags": [
-    "safety",
-    "security",
-    "regulation"
-   ],
-   "generated": "2026-11-19T00:05:09.541420+00:00",
    "auto": true
   }
  ]
