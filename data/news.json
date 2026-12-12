@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T18:00:53.457Z",
+ "updated": "2026-12-12T00:01:01.687Z",
  "items": [
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-11T19:00:00.000Z"
+  },
   {
    "title": "Easing power grid congestion",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -16,12 +23,123 @@
    "published": "2026-12-11T02:00:19.000Z"
   },
   {
+   "title": "Criminal judgment prediction via topological distillation and judicial logic",
+   "url": "https://www.nature.com/articles/s41598-026-83419-0.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+   "url": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+   "source": "Edsurge.com",
+   "category": "ai",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "Red Hat Collaborates with PureCS to Build Sovereign AI Foundation for the Largest Healthcare Group in the Middle East",
+   "url": "https://www.redhat.com/en/about/press-releases/purecs-builds-sovereign-ai-foundation-with-red-hat",
+   "source": "Redhat.com",
+   "category": "health",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+   "url": "https://www.nature.com/articles/d41586-026-04061-4",
+   "source": "Nature.com",
+   "category": "breakthroughs",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "A context-aware transformer with adaptive filtering for real-time small object detection in UAV imagery",
+   "url": "https://www.nature.com/articles/s41598-026-80470-9.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "EfficientNet-driven DeepLabV3+ with self-attention and strip pooling for fast and accurate brain tumour segmentation",
+   "url": "https://www.nature.com/articles/s41598-026-82404-x.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-11T00:00:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "917Ventures supports Whale’s Philippine expansion as demand for enterprise AI grows",
+   "url": "https://www.philstar.com/business/technology/2026/12/11/2576116/917ventures-supports-whales-philippine-expansion-demand-enterprise-ai-grows",
+   "source": "Philippine Star",
+   "category": "ai",
+   "published": "2026-12-10T23:53:20.000Z"
+  },
+  {
+   "title": "Trans-Sun Materials enters US humanoid robot supply chain",
+   "url": "https://www.digitimes.com/news/a20261210PD230/revenue-robot-supply-chain-2026-growth.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-10T23:53:09.000Z"
+  },
+  {
+   "title": "Gemtek November 2026 revenue rises 52.7% YoY as AI data center demand builds",
+   "url": "https://www.digitimes.com/news/a20261210PD222/gemtek-revenue-2026-capacity-gross-margin.html",
+   "source": "Digitimes",
+   "category": "compute",
+   "published": "2026-12-10T23:51:56.000Z"
+  },
+  {
+   "title": "Japa: Experts push AI, telemedicine to bridge healthcare workforce gaps",
+   "url": "https://punchng.com/japa-experts-push-ai-telemedicine-to-bridge-healthcare-workforce-gaps/",
+   "source": "The Punch",
+   "category": "health",
+   "published": "2026-12-10T23:37:18.000Z"
+  },
+  {
+   "title": "Turn your newsletter into a conversation with Amazon SES and Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/messaging-and-targeting/turn-your-newsletter-into-a-conversation-with-amazon-ses-and-amazon-bedrock-agentcore/",
+   "source": "Amazon.com",
+   "category": "ai",
+   "published": "2026-12-10T23:24:59.000Z"
+  },
+  {
+   "title": "IBM’s quantum forecast runs from nearly $5B by 2030 to $30B a year within a decade",
+   "url": "https://siliconangle.com/2026/12/10/ibms-quantum-forecast-runs-from-nearly-5b-by-2030-to-30b-a-year-within-a-decade/",
+   "source": "SiliconANGLE News",
+   "category": "quantum",
+   "published": "2026-12-10T23:20:09.000Z"
+  },
+  {
+   "title": "Power Genie Agents with SNOMED CT and other industry ontologies",
+   "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+   "source": "Databricks.com",
+   "category": "ai",
+   "published": "2026-12-10T21:54:03.000Z"
+  },
+  {
+   "title": "New ARPA-H mission investigates rapid cardiac aging in outer space",
+   "url": "https://www.news-medical.net/news/20261210/New-ARPA-H-mission-investigates-rapid-cardiac-aging-in-outer-space.aspx",
+   "source": "News-Medical.Net",
+   "category": "health",
+   "published": "2026-12-10T20:03:55.000Z"
+  },
+  {
+   "title": "AI robot brain can handle more than 40 household tasks",
+   "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+   "source": "Fox News",
+   "category": "robotics",
+   "published": "2026-12-10T19:15:13.000Z"
+  },
+  {
+   "title": "XPeng Shifts from EVs into AI Gear with Hong Kong Hub, Big Robotics Ambitions",
+   "url": "https://biztoc.com/x/f8d47d230fb885dc",
+   "source": "Biztoc.com",
+   "category": "robotics",
+   "published": "2026-12-10T17:24:49.000Z"
   },
   {
    "title": "Accurate, robust transcription for real-world audio",
@@ -29,6 +147,13 @@
    "source": "Google DeepMind",
    "category": "ai",
    "published": "2026-12-10T17:06:40.000Z"
+  },
+  {
+   "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+   "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+   "source": "Github.com",
+   "category": "ai",
+   "published": "2026-12-10T17:05:11.000Z"
   },
   {
    "title": "Investing in San Francisco",
@@ -59,6 +184,21 @@
    "published": "2026-12-10T12:00:00.000Z"
   },
   {
+   "title": "World First: Quantum Entanglement Achieved Between a Free Electron And a Photon",
+   "url": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon",
+   "source": "ScienceAlert",
+   "category": "quantum",
+   "published": "2026-12-10T09:00:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source": "Wired",
+   "category": "robotics",
+   "published": "2026-12-10T08:00:00.000Z"
+  },
+  {
    "title": "Reconstructing molecular structures with AI",
    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "source": "OpenAI",
@@ -71,6 +211,20 @@
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-10T05:00:00.000Z"
+  },
+  {
+   "title": "‘Major milestone’, says Sundar Pichai as Google brings first on-premises Quantum Computer to MIT",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/major-milestone-says-sundar-pichai-as-google-brings-first-on-premises-quantum-computer-to-mit/articleshow/136608782.cms",
+   "source": "The Times of India",
+   "category": "quantum",
+   "published": "2026-12-10T01:57:54.000Z"
+  },
+  {
+   "title": "Google inks its first commercial quantum computer deal with MIT",
+   "url": "https://siliconangle.com/2026/12/09/google-inks-its-first-commercial-quantum-computer-deal-with-mit/",
+   "source": "SiliconANGLE News",
+   "category": "quantum",
+   "published": "2026-12-10T00:03:05.000Z"
   },
   {
    "title": "Teaching AI With Empathy — and an Eye on the Future",
@@ -34847,160 +35001,6 @@
    "source": "Biztoc.com",
    "category": "compute",
    "published": "2026-08-20T04:27:52+00:00"
-  },
-  {
-   "title": "ASU welcomes inaugural class to its medicine and medical engineering school",
-   "url": "https://www.fox10phoenix.com/news/asu-welcomes-inaugural-class-its-medicine-medical-engineering-school",
-   "source": "FOX 10 News Phoenix",
-   "category": "health",
-   "published": "2026-08-20T03:35:56+00:00"
-  },
-  {
-   "title": "WRC 2026: Unitree GD01 mecha, Ubtech bionic U1 headline China's humanoid robot showcase",
-   "url": "https://www.digitimes.com/news/a20260820PD206/2026-robot-beijing-industrial-shipments.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-20T02:06:10+00:00"
-  },
-  {
-   "title": "LG targets 100,000 hours of robot training data ahead of 2027 humanoid debut",
-   "url": "https://www.digitimes.com/news/a20260819VL216/data-lg-training-robot-lg-electronics.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-20T01:56:24+00:00"
-  },
-  {
-   "title": "China dominates global robot shipments as World Robot Conference opens in Beijing",
-   "url": "https://www.digitimes.com/news/a20260819PD234/robot-robotics-beijing-shipments-worldwide.html",
-   "source": "Digitimes",
-   "category": "robotics",
-   "published": "2026-08-20T01:55:37+00:00"
-  },
-  {
-   "title": "ShieldAI XBAT Drone Fighters Can Give A Fighter Drone Wing to Every US Destroyer",
-   "url": "https://www.nextbigfuture.com/2026/08/shieldai-xbat-drone-fighters-can-give-a-fighter-drone-wing-to-every-us-destroyer.html",
-   "source": "Next Big Future",
-   "category": "robotics",
-   "published": "2026-08-20T01:32:04+00:00"
-  },
-  {
-   "title": "Hyundai Cuts Crash Test Review Time by 90% With AI",
-   "url": "https://biztoc.com/x/8323e65599294192",
-   "source": "Biztoc.com",
-   "category": "ai",
-   "published": "2026-08-20T01:08:24+00:00"
-  },
-  {
-   "title": "Nvidia Weighs Investment in Round Valuing Mercor at $20 Billion",
-   "url": "https://biztoc.com/x/c36fd1c4f60ae24c",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-20T01:08:15+00:00"
-  },
-  {
-   "title": "Big Tech set to spend $735B on AI data centers in 2026",
-   "url": "https://cryptobriefing.com/big-tech-735b-ai-data-centers-2026/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-20T01:07:06+00:00"
-  },
-  {
-   "title": "TrueFoundry’s TrueForge harness cuts AI agent task costs by 30% to 75%",
-   "url": "https://cryptobriefing.com/truefoundry-trueforge-cuts-ai-agent-costs/",
-   "source": "Crypto Briefing",
-   "category": "ai",
-   "published": "2026-08-20T00:13:03+00:00"
-  },
-  {
-   "title": "Japan exports growth accelerates for fifth straight month, beating estimates, on robust chip shipments",
-   "url": "https://biztoc.com/x/0d049742e2ab88c2",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-20T00:07:47+00:00"
-  },
-  {
-   "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
-   "url": "https://openai.com/index/stampli",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-20T00:00:00+00:00"
-  },
-  {
-   "title": "Toward the clinical application of long-read sequencing in repeat-expansion disorders",
-   "url": "https://www.nature.com/articles/s41588-026-02694-9",
-   "source": "Nature.com",
-   "category": "health",
-   "published": "2026-08-20T00:00:00+00:00"
-  },
-  {
-   "title": "The future of medicine is video games",
-   "url": "https://www.vox.com/good-medicine-newsletter/499861/video-games-healthcare-anesthesia-borderlands-science",
-   "source": "Vox",
-   "category": "health",
-   "published": "2026-08-19T21:33:50+00:00"
-  },
-  {
-   "title": "OpenAI Introduces ChatGPT for Teens, Promising a More Age-Appropriate Chatbot",
-   "url": "https://www.kqed.org/news/12096019/openai-introduces-chatgpt-for-teens-promising-a-more-age-appropriate-chatbot",
-   "source": "KQED",
-   "category": "ai",
-   "published": "2026-08-19T21:26:07+00:00"
-  },
-  {
-   "title": "Midjourney Plan to Make MRI Level Ultrasound Using AI Enhancement",
-   "url": "https://www.nextbigfuture.com/2026/08/midjourney-plan-to-make-mri-level-ultrasound-using-ai-enhancement.html",
-   "source": "Next Big Future",
-   "category": "health",
-   "published": "2026-08-19T20:44:52+00:00"
-  },
-  {
-   "title": "An ‘Exercise Pill’ Just Cleared Its First Human Test",
-   "url": "https://gizmodo.com/an-exercise-pill-just-cleared-its-first-human-test-2000800380",
-   "source": "Gizmodo.com",
-   "category": "health",
-   "published": "2026-08-19T20:20:50+00:00"
-  },
-  {
-   "title": "Offering Zero Data Retention for frontier models",
-   "url": "https://openai.com/index/our-commitment-to-zero-data-retention",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-19T19:00:00+00:00"
-  },
-  {
-   "title": "Unsloth Dynamic 3.0 GGUFs",
-   "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs",
-   "source": "Unsloth.ai",
-   "category": "ai",
-   "published": "2026-08-19T18:36:45+00:00"
-  },
-  {
-   "title": "Qualcomm teases 'Dual 8 Elite' chips for Snapdragon Summit: all eyes on 'Pro'",
-   "url": "https://www.androidcentral.com/phones/qualcomm/qualcomm-teases-dual-8-elite-chips-for-snapdragon-summit-all-eyes-on-pro",
-   "source": "Android Central",
-   "category": "compute",
-   "published": "2026-08-19T18:36:11+00:00"
-  },
-  {
-   "title": "Ramp Launches Router.com to Cut Companies' Rising AI Bills",
-   "url": "https://www.prnewswire.com/news-releases/ramp-launches-routercom-to-cut-companies-rising-ai-bills-302855572.html",
-   "source": "PRNewswire",
-   "category": "ai",
-   "published": "2026-08-19T18:30:00+00:00"
-  },
-  {
-   "title": "NVIDIA, OpenAI, and SB Energy Detail the 8 IT-GW PORTS-Pike Technology Campus and Its $105 Billion Credit Backstop",
-   "url": "https://www.storagereview.com/news/nvidia-openai-and-sb-energy-detail-the-8-it-gw-ports-pike-technology-campus-and-its-105-billion-credit-backstop",
-   "source": "Storagereview.com",
-   "category": "compute",
-   "published": "2026-08-19T18:26:44+00:00"
-  },
-  {
-   "title": "GeForce Now adds Firefox support five years after Chrome, now live",
-   "url": "http://9to5google.com/2026/08/19/geforce-now-live-on-firefox/",
-   "source": "9to5google.com",
-   "category": "compute",
-   "published": "2026-08-19T18:23:55+00:00"
   }
  ]
 }
