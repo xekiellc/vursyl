@@ -1,6 +1,103 @@
 {
- "updated": "2026-12-12T18:00:54.022Z",
+ "updated": "2026-12-13T06:01:44.814Z",
  "entries": [
+  {
+   "claim": "AI is going to break all our encryption and make the internet unsafe",
+   "verdict": "Misleading",
+   "verdict_summary": "Current AI poses no credible near-term threat to modern encryption standards, and the cryptographic community is already adapting well ahead of any realistic risk.",
+   "tag": "safety",
+   "icon": "🔒",
+   "what_is_true": "The concern is not invented from thin air. Quantum computing — not AI directly — does pose a theoretical long-term threat to RSA and elliptic-curve cryptography through algorithms like Shor's. Meanwhile, AI tools can accelerate password cracking against weak credentials and help attackers find implementation flaws faster. Scientific American and others are right to note that cryptographers are actively sounding alarms, and those alarms deserve serious institutional attention.",
+   "what_data_shows": "NIST finalized its first post-quantum cryptography standards in August 2024 — CRYSTALS-Kyber and CRYSTALS-Dilithium — specifically designed to resist both quantum and AI-assisted attacks. Current large language models have no demonstrated capability to factor large primes or break AES-256, which would require computational resources orders of magnitude beyond any existing or near-horizon system. IBM's most powerful quantum processor as of 2025 operates at 1,121 qubits with high error rates; cryptographically relevant attacks on RSA-2048 would conservatively require millions of near-perfect logical qubits. The gap between today's hardware and a genuine cryptographic threat is measured in decades, not years.",
+   "bigger_picture": "The story the headlines miss is that the cryptographic transition is already underway and moving at unprecedented institutional speed. NIST's post-quantum standards are being adopted by the U.S. federal government, major cloud providers, and browser vendors simultaneously. The real risk is complacency in legacy systems — not AI or quantum computers magically unlocking the internet overnight. Framing this as an imminent AI threat obscures where the actual preparation work needs to happen: auditing old infrastructure, not panicking about GPT breaking your bank password.",
+   "data_points": [
+    {
+     "n": "August 2024",
+     "l": "NIST published finalized post-quantum encryption standards, years before any realistic quantum threat materializes"
+    },
+    {
+     "n": "1,121 qubits",
+     "l": "IBM's current best quantum processor — millions of error-corrected logical qubits are needed to threaten RSA-2048"
+    },
+    {
+     "n": "AES-256",
+     "l": "Remains unbroken by any AI or classical system; brute-force attacks are computationally infeasible at current and projected near-term capability"
+    }
+   ],
+   "tags": [
+    "encryption",
+    "quantum",
+    "AI safety",
+    "cybersecurity"
+   ],
+   "generated": "2026-12-13T06:01:44.814Z",
+   "auto": true
+  },
+  {
+   "claim": "AI wearables and smart glasses are constantly listening to and surveilling everything you do",
+   "verdict": "Misleading",
+   "verdict_summary": "Consumer AI wearables use on-device wake-word detection and are governed by auditable privacy frameworks — the surveillance fear outpaces the technical and legal reality.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The anxiety is understandable. Devices like Google's Gemini smart glasses and Motorola's camera-equipped AI earbuds are genuinely always-on in a physical sense — microphones and cameras are present and powered. The CNET Apple Watch investigation reflects a real and reasonable question that millions of consumers are asking. Historical incidents, including the 2019 revelation that Apple and Google contractors were reviewing Siri and Assistant clips, showed that data handling was not always as private as marketed. Skepticism toward always-on hardware is a rational default position.",
+   "what_data_shows": "Apple's on-device processing architecture, confirmed in its published privacy documentation, means Apple Watch audio processing for Siri occurs locally unless a request is explicitly sent to servers — the CNET investigation found no evidence of passive ambient recording. Google's on-device ML chips handle wake-word detection without streaming audio continuously. The EU's GDPR and California's CCPA impose legal requirements including data minimization and purpose limitation, with fines that have already exceeded €1.3 billion against Meta in 2023 for violations, creating real deterrence. Wiretapping statutes in the U.S. further criminalize unauthorized interception. No peer-reviewed study or regulator investigation has confirmed continuous passive audio harvesting by any major consumer wearable.",
+   "bigger_picture": "The more accurate story about AI wearables is not mass surveillance — it is a genuinely competitive race toward more capable on-device processing that reduces the need to send data to the cloud at all. Apple's Neural Engine, Google's Tensor chips, and Qualcomm's Snapdragon platforms are all optimized to keep inference local precisely because latency and privacy both benefit from it. The real frontier to watch is camera-equipped devices like Motorola's earbuds and Meta's Ray-Bans, where visual data introduces harder consent questions in public spaces. That is a legitimate emerging policy debate — but it is a different and more nuanced conversation than 'your watch is recording your conversations.'",
+   "data_points": [
+    {
+     "n": "€1.3 billion",
+     "l": "GDPR fine against Meta in 2023 — regulators demonstrably enforce data privacy law at scale"
+    },
+    {
+     "n": "On-device",
+     "l": "Apple Watch and Pixel use local ML chips for wake-word detection; audio is not continuously streamed to servers"
+    },
+    {
+     "n": "0",
+     "l": "Number of peer-reviewed studies or confirmed regulatory findings of passive ambient recording by major consumer wearables"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "wearables",
+    "AI",
+    "surveillance"
+   ],
+   "generated": "2026-12-13T06:01:44.814Z",
+   "auto": true
+  },
+  {
+   "claim": "AI is eliminating manufacturing jobs and making the US permanently dependent on robots owned by startups",
+   "verdict": "Misleading",
+   "verdict_summary": "AI-driven robotics is reshifting manufacturing back to the U.S., creating new categories of domestic jobs while reducing dependence on Chinese supply chains — the opposite of the fear.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "Job displacement anxiety around manufacturing automation is rooted in lived experience. The U.S. lost approximately 5.5 million manufacturing jobs between 2000 and 2010, a disruption economists broadly attribute to a combination of automation and offshoring. The Wired headline about AI startups using robots to break China's grip on manufacturing raises a legitimate question: who owns and controls the robotic infrastructure that replaces human labor, and do workers share in the productivity gains? These are real distributional questions that deserve serious policy attention.",
+   "what_data_shows": "The empirical picture on AI-driven manufacturing reshoring is net positive for U.S. employment so far. The CHIPS and Science Act alone is driving over $400 billion in private semiconductor manufacturing investment and is projected to create more than 115,000 direct U.S. jobs, according to the Semiconductor Industry Association. The broader reshoring trend tracked by the Reshoring Initiative recorded a record 364,000 jobs announced as returning to the U.S. in 2022, with robotics and AI cited as key enablers of cost competitiveness. MIT economist David Autor's 2024 research found that while automation displaces specific tasks, it historically creates adjacent job categories that absorb displaced workers over 5-10 year windows.",
+   "bigger_picture": "The more accurate frame for the Wired story is strategic independence, not worker replacement. AI-powered robotics makes it economically viable to manufacture domestically what previously required low-wage offshore labor — that is a supply-chain security gain and a domestic employment opportunity, not a threat. The genuine challenge is ensuring transition support and retraining programs keep pace with the speed of adoption, so that the gains are broadly distributed. That is a solvable workforce policy problem, not evidence that AI robots are inherently anti-worker.",
+   "data_points": [
+    {
+     "n": "$400 billion+",
+     "l": "Private investment in U.S. semiconductor manufacturing triggered by the CHIPS Act, creating over 115,000 projected direct jobs"
+    },
+    {
+     "n": "364,000",
+     "l": "Record number of jobs announced as reshoring to the U.S. in 2022, enabled significantly by automation competitiveness"
+    },
+    {
+     "n": "5-10 years",
+     "l": "Historical window in which automation-displaced workers find absorption into new job categories, per MIT economist David Autor's research"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "manufacturing",
+    "reshoring",
+    "AI",
+    "robotics"
+   ],
+   "generated": "2026-12-13T06:01:44.814Z",
+   "auto": true
+  },
   {
    "claim": "AI data centers are so polluting their emissions are now detectable from space — they're an environmental disaster",
    "verdict": "Misleading",
@@ -1488,100 +1585,6 @@
     "safety"
    ],
    "generated": "2026-12-02T01:02:08.638Z",
-   "auto": true
-  },
-  {
-   "claim": "AI is killing white-collar jobs — there are no good tech careers left to pursue in 2025 and 2026.",
-   "verdict": "Busted",
-   "verdict_summary": "Specific high-skill tech roles are actively hiring and commanding premium salaries, with AI itself creating net new job categories faster than it eliminates routine ones.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The disruption concern is grounded in real data. McKinsey's 2023 Future of Work report estimated that generative AI could automate 60 to 70 percent of tasks currently performed by knowledge workers, and layoffs at major tech firms in 2022 through 2024 hit white-collar workers disproportionately hard after a decade of overhiring. Entry-level roles in content production, basic coding, and data annotation have genuinely contracted. Workers without adaptive skills or exposure to AI tooling face a structurally tougher market than they did five years ago, and that transition cost is not evenly distributed.",
-   "what_data_shows": "Business Insider's own 2025-2026 hiring analysis — corroborated by LinkedIn's Jobs on the Rise report — identifies machine learning engineering, AI safety research, data infrastructure, and technical program management as categories with open requisitions outpacing candidate supply. The viral Business Insider profile of a technical writer earning over $400,000 annually — with AI augmenting rather than replacing their workflow — is not an outlier anecdote; it reflects Bureau of Labor Statistics projections showing software quality assurance and AI-adjacent technical roles growing at 17 to 25 percent annually through 2032. The World Economic Forum's 2025 Future of Jobs report projects AI will displace 85 million roles globally by 2027 but create 97 million new ones, a net positive of 12 million positions.",
-   "bigger_picture": "Every major technology transition — electrification, computing, the internet — produced a transitional period of job category disruption followed by larger net employment growth. The pattern with AI is tracking identically, but compressed in time. The more accurate framing is not 'AI is killing jobs' but 'AI is rapidly re-pricing skills,' with premium compensation flowing to workers who understand how to direct, audit, and build on top of AI systems. The career coach consensus visible across 2025 hiring coverage is consistent: workers treating AI as a collaborator are pulling ahead; workers ignoring it are falling behind. That is a skills and education policy challenge, not evidence of a jobless future.",
-   "data_points": [
-    {
-     "n": "97M new roles by 2027",
-     "l": "WEF projects AI creates 97 million positions against 85 million displaced — a net gain of 12 million"
-    },
-    {
-     "n": "17–25% annual growth",
-     "l": "BLS projected growth rate for AI-adjacent technical roles through 2032"
-    },
-    {
-     "n": "$400,000+",
-     "l": "Annual compensation reported by an AI-augmented technical writer — illustrating premium pay for AI-fluent knowledge workers"
-    }
-   ],
-   "tags": [
-    "jobs",
-    "safety"
-   ],
-   "generated": "2026-12-02T01:02:08.638Z",
-   "auto": true
-  },
-  {
-   "claim": "US data centers use more electricity than entire countries — AI is an energy catastrophe",
-   "verdict": "Misleading",
-   "verdict_summary": "Data centers do consume significant power, but efficiency gains, renewable buildout, and economic output per watt make the catastrophe framing deeply misleading.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The core number is real: US data centers collectively consume roughly 200–250 TWh per year, comparable to countries like Poland or Argentina. As AI workloads scale, that figure is rising. The International Energy Agency projects global data center electricity demand could double by 2026. Concerns about grid pressure, water cooling consumption, and carbon intensity in fossil-heavy regions are legitimate and deserve scrutiny.",
-   "what_data_shows": "Context collapses the panic. US data centers produce approximately 10% of US GDP in enabled economic activity while consuming roughly 2% of US electricity — a ratio that keeps improving. Google reported that in 2024 its data centers delivered seven times more computing output per unit of energy than a decade ago. The sector is also the single largest corporate buyer of renewable energy globally: in 2024, tech companies signed over 60 GW of new clean power contracts. The 'more than Michigan' framing ignores that Michigan's grid is still 55% fossil fuel — data centers increasingly are not.",
-   "bigger_picture": "The trajectory is toward efficiency, not collapse. NVIDIA's Blackwell architecture delivers up to 25x better energy efficiency per AI inference token than previous-generation hardware. Nuclear deals between Microsoft, Google, Amazon, and Constellation Energy are bringing gigawatts of 24/7 clean baseload online specifically to power AI infrastructure. The real story is not that AI is burning the grid — it's that AI demand is accelerating the clean energy transition faster than any policy mandate has.",
-   "data_points": [
-    {
-     "n": "~2%",
-     "l": "Share of US electricity consumed by all data centers combined"
-    },
-    {
-     "n": "7x",
-     "l": "Improvement in Google data center compute-per-watt over the past decade"
-    },
-    {
-     "n": "60+ GW",
-     "l": "New clean energy contracts signed by tech companies in 2024 alone"
-    }
-   ],
-   "tags": [
-    "energy",
-    "AI",
-    "climate",
-    "infrastructure"
-   ],
-   "generated": "2026-11-19T15:30:05.671333+00:00",
-   "auto": true
-  },
-  {
-   "claim": "AI models can plan viable terror attacks — safeguards are basically useless",
-   "verdict": "Misleading",
-   "verdict_summary": "Studies show AI can produce abstract threat information already publicly available, but no evidence exists that AI provides meaningful 'uplift' beyond what a determined bad actor could find with a search engine.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "The concern has a real kernel. RAND, CISA, and academic researchers have all tested frontier models against adversarial prompts and found that with sufficient jailbreaking, models can produce general information about dangerous topics. Policymakers are right to pressure labs on red-teaming rigor. The ABC News report reflects genuine, ongoing research — not fabricated fear.",
-   "what_data_shows": "The critical word in every credible study is 'uplift' — does AI give a bad actor capabilities they could not otherwise obtain? A 2024 RAND study specifically found that GPT-4 class models provided 'no meaningful uplift' for bioweapon synthesis beyond what is accessible in published scientific literature and Wikipedia. CISA's own 2024 AI risk assessment concluded that the most dangerous near-term threat is AI-enabled phishing and social engineering — not weapons planning. OpenAI, Anthropic, and Google all publish third-party red-team results; every frontier model ships with layers of RLHF safety tuning, Constitutional AI filters, and real-time content classifiers that catch the overwhelming majority of adversarial prompts.",
-   "bigger_picture": "The framing 'safeguards are useless' ignores that safety research is iterative and accelerating. Anthropic's Constitutional AI, OpenAI's Preparedness Framework, and the UK AI Safety Institute's mandatory pre-deployment evaluations for frontier models represent a systematic, evidence-driven safety architecture that did not exist three years ago. The right response to imperfect safeguards is better red-teaming and policy — not the conclusion that the technology is ungovernable. Every serious threat-modeling expert who has testified before Congress has said the same thing: AI is a threat multiplier at the margins, not a novel superweapon factory.",
-   "data_points": [
-    {
-     "n": "0 documented cases",
-     "l": "Confirmed real-world attacks where AI provided decisive weapons-planning uplift"
-    },
-    {
-     "n": ">95%",
-     "l": "Rate at which frontier models refuse clearly adversarial harmful prompts in standard red-team benchmarks"
-    },
-    {
-     "n": "2024",
-     "l": "Year RAND formally concluded GPT-4 class models provide no meaningful bioweapon synthesis uplift over public sources"
-    }
-   ],
-   "tags": [
-    "safety",
-    "AI",
-    "policy",
-    "risk"
-   ],
-   "generated": "2026-11-19T15:30:05.671333+00:00",
    "auto": true
   }
  ]
