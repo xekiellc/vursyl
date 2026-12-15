@@ -1,12 +1,40 @@
 {
- "updated": "2026-12-15T12:00:53.300Z",
+ "updated": "2026-12-15T18:00:58.833Z",
  "items": [
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "published": "2026-12-15T17:53:30.000Z"
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-15T08:00:00.000Z"
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-15T06:00:00.000Z"
+  },
   {
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-12-14T20:00:00.000Z"
+  },
+  {
+   "title": "UBTech's new humanoid stars in 'rescue' mission video for trapped miners",
+   "url": "https://www.techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety",
+   "source": "TechRadar",
+   "category": "robotics",
+   "published": "2026-12-14T18:00:18.000Z"
   },
   {
    "title": "Meet Skydive",
@@ -16,6 +44,55 @@
    "published": "2026-12-14T18:00:00.000Z"
   },
   {
+   "title": "How artificial intelligence is impacting the holiday shopping season | 9NEWS Business Buzz - 9News",
+   "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ3lyVkRaanZHTzI3MVYyd2plQTZ5M05iTHJQREVFOWFwWnliZDlad19HR1p2RWxiX21qVXp2Q01WYTdJZFdoc2FPc3FMNU96aW1iMDNwUjE3QV84dVkyRHFRZFdlZzNUcWQ2TGprTDl5QjRSNkp2UjhrNnUyZG1xTDFPekE5NXRLeWtQN1FEdjZQd3dJaXpwMWhsSU5rS0o1NFRSLUZwVlE3d09ZWE5kNmRaaFB5a25PMDhRYnFLX0Q2Yk13RWhLaXRHY01WLVoyeTV5QTZRaE1DN0tYSmZMcjRDQkE5SUl2ME9uemdR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCws4VfwUxWjAoiD55TLpbRzhq6p6NGbI9o55ThBHnvVuToJdvibBYq--AVJTl33xcWPJZlu4F7JTeRylBzjS_w8fTm2X3L",
+   "source": "Google News",
+   "category": "ai",
+   "published": "2026-12-14T17:57:00.000Z"
+  },
+  {
+   "title": "Show HN: Synced chord charts for bands (that LLMs can write)",
+   "url": "https://chordcast.app/",
+   "source": "Chordcast.app",
+   "category": "ai",
+   "published": "2026-12-14T17:46:44.000Z"
+  },
+  {
+   "title": "Show HN: Cruxia – Verified GPU Kernel Compiler for CUDA, MI300X, and Metal",
+   "url": "https://cruxia.ai/",
+   "source": "Cruxia.ai",
+   "category": "compute",
+   "published": "2026-12-14T17:42:26.000Z"
+  },
+  {
+   "title": "Beyond Text Editing: Source Code Algebra for Coding Agents",
+   "url": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+   "source": "Mongodb.com",
+   "category": "ai",
+   "published": "2026-12-14T17:37:49.000Z"
+  },
+  {
+   "title": "Nvidia picks up 14% stake in L&T’s AI infra arm for Rs 219 cr",
+   "url": "https://timesofindia.indiatimes.com/business/india-business/nvidia-picks-up-14-stake-in-lts-ai-infra-arm-for-rs-219-cr/articleshow/136736594.cms",
+   "source": "The Times of India",
+   "category": "compute",
+   "published": "2026-12-14T17:30:25.000Z"
+  },
+  {
+   "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+   "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+   "source": "Databricks.com",
+   "category": "ai",
+   "published": "2026-12-14T17:30:00.000Z"
+  },
+  {
+   "title": "3M open-weight models, and what's inside one",
+   "url": "https://ngrok.com/blog/open-weight-models",
+   "source": "Ngrok.com",
+   "category": "ai",
+   "published": "2026-12-14T17:23:32.000Z"
+  },
+  {
    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
    "source": "NVIDIA",
@@ -23,12 +100,61 @@
    "published": "2026-12-14T17:00:57.000Z"
   },
   {
+   "title": "Quantum guitar turns the laws of physics into heavy metal",
+   "url": "https://www.notebookcheck.net/Quantum-guitar-turns-the-laws-of-physics-into-heavy-metal.1478911.0.html",
+   "source": "Notebookcheck.net",
+   "category": "quantum",
+   "published": "2026-12-14T16:26:00.000Z"
+  },
+  {
+   "title": "Jared Kaplan tells Nature almost every major 2027 discovery will involve AI",
+   "url": "https://thenextweb.com/news/jared-kaplan-ai-discoveries-2027-nature-amodei-thin-skin",
+   "source": "The Next Web",
+   "category": "breakthroughs",
+   "published": "2026-12-14T15:33:06.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "How AI is improving drug discovery, biotech research",
+   "url": "https://biztoc.com/x/0981c5df5e3dc3b5",
+   "source": "Biztoc.com",
+   "category": "health",
+   "published": "2026-12-14T14:56:46.000Z"
+  },
+  {
+   "title": "Improved inference of multiscale sequence statistics in generative protein models",
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014966",
+   "source": "Plos.org",
+   "category": "health",
+   "published": "2026-12-14T14:00:00.000Z"
+  },
+  {
+   "title": "LG shows off its 'robot face' for humanoids ahead of CES 2027",
+   "url": "https://www.techradar.com/science/robotics/lg-shows-off-its-robot-face-ahead-of-ces-2027-the-real-face-display-tracks-eyes-and-promises-to-make-humanoids-more-life-like",
+   "source": "TechRadar",
+   "category": "robotics",
+   "published": "2026-12-14T12:52:01.000Z"
+  },
+  {
    "title": "Preserving human understanding in the age of superintelligence",
    "url": "https://openai.com/index/preserving-human-understanding",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-14T12:00:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+   "url": "https://research.nvidia.com/publication/2026-12_roboline-learning-interaction-aware-navigation-egocentric-human-videos",
+   "source": "Nvidia.com",
+   "category": "robotics",
+   "published": "2026-12-14T11:21:40.000Z"
+  },
+  {
+   "title": "Massively parallel analysis of coding mutations with CodonPrime",
+   "url": "https://www.nature.com/articles/s41592-026-03364-8",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-14T00:00:00.000Z"
   },
   {
    "title": "How teams across MIXI build software with Codex",
@@ -34875,132 +35001,6 @@
    "source": "Biztoc.com",
    "category": "ai",
    "published": "2026-08-20T18:17:51+00:00"
-  },
-  {
-   "title": "Retailers Report AI-Driven Sales and Bigger Baskets in Q2 Earnings",
-   "url": "https://biztoc.com/x/60487018b944a4fa",
-   "source": "Biztoc.com",
-   "category": "ai",
-   "published": "2026-08-20T18:17:35+00:00"
-  },
-  {
-   "title": "Chinese robot makers seek to turn humanoid hype into useful work",
-   "url": "https://roanoke.com/news/nation-world/business/article_37b6695b-59c1-5bba-b402-498eac04db3d.html",
-   "source": "Roanoke Times",
-   "category": "robotics",
-   "published": "2026-08-20T18:15:00+00:00"
-  },
-  {
-   "title": "Supermicro alliance tackles the storage bottlenecks holding back enterprise AI",
-   "url": "https://siliconangle.com/2026/08/20/storage-modernization-supermicro-partners-ai-supermicroopenstoragesummit/",
-   "source": "SiliconANGLE News",
-   "category": "compute",
-   "published": "2026-08-20T18:00:54+00:00"
-  },
-  {
-   "title": "Physicists pinpoint the perfect crystal site for an ultra-accurate nuclear clock",
-   "url": "https://www.scientificamerican.com/article/physicists-pinpoint-the-perfect-crystal-site-for-an-ultra-accurate-nuclear-clock/",
-   "source": "Scientific American",
-   "category": "breakthroughs",
-   "published": "2026-08-20T18:00:00+00:00"
-  },
-  {
-   "title": "Show HN: PHNTM One – a private AI assistant appliance that never phones home",
-   "url": "https://www.phntmcore.com/",
-   "source": "Phntmcore.com",
-   "category": "ai",
-   "published": "2026-08-20T17:47:48+00:00"
-  },
-  {
-   "title": "Bill Ackman’s $400 million brain institute was inspired by his daughter—and built outside elite universities, which he says are losing talent",
-   "url": "https://fortune.com/2026/08/20/bill-ackman-brain-institute/",
-   "source": "Fortune",
-   "category": "health",
-   "published": "2026-08-20T17:30:14+00:00"
-  },
-  {
-   "title": "Humanoid robots take centre stage in China-US tech race",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/8/20/humanoid-robots-take-centre-stage-in-china-us-tech-race",
-   "source": "Al Jazeera English",
-   "category": "robotics",
-   "published": "2026-08-20T17:17:47+00:00"
-  },
-  {
-   "title": "Tempus AI's biotech deal attracts investor attention",
-   "url": "https://biztoc.com/x/d22a0579726a8c67",
-   "source": "Biztoc.com",
-   "category": "health",
-   "published": "2026-08-20T17:16:53+00:00"
-  },
-  {
-   "title": "Humanoid robots nearing ChatGPT moment as physical AI advances: Unitree CEO",
-   "url": "https://www.business-standard.com/world-news/humanoid-robots-nearing-chatgpt-moment-as-physical-ai-advances-unitree-ceo-126082001443_1.html",
-   "source": "Business Standard",
-   "category": "robotics",
-   "published": "2026-08-20T16:29:16+00:00"
-  },
-  {
-   "title": "Doceree Launches Care Sequence, Activating One Clinical Signal Across All Moments of Care, From the Waiting Room to the Pharmacy Counter",
-   "url": "https://www.prnewswire.com/news-releases/doceree-launches-care-sequence-activating-one-clinical-signal-across-all-moments-of-care-from-the-waiting-room-to-the-pharmacy-counter-302856624.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-20T16:21:00+00:00"
-  },
-  {
-   "title": "When the Quantum-AI Invention Stack Speeds Up Discovery, Patent Practice Has to Move Upstream",
-   "url": "https://ipwatchdog.com/2026/08/20/quantum-ai-invention-stack-speeds-up-discovery-patent-practice-has-to-move-upstream/",
-   "source": "IPWatchdog.com",
-   "category": "quantum",
-   "published": "2026-08-20T16:15:04+00:00"
-  },
-  {
-   "title": "AWS vector solutions: Build agentic AI where your data lives",
-   "url": "https://aws.amazon.com/blogs/machine-learning/aws-vector-solutions-build-agentic-ai-where-your-data-lives/",
-   "source": "Amazon.com",
-   "category": "ai",
-   "published": "2026-08-20T16:06:06+00:00"
-  },
-  {
-   "title": "A Hidden Pattern in Your Saliva Can Predict Risk of Colorectal Cancer, Study Finds",
-   "url": "https://www.sciencealert.com/a-hidden-pattern-in-your-saliva-can-predict-risk-of-colorectal-cancer-study-finds",
-   "source": "ScienceAlert",
-   "category": "health",
-   "published": "2026-08-20T16:00:00+00:00"
-  },
-  {
-   "title": "Robot.com and Sodexo Sign Seven-Year Agreement to Expand Partnership, Scale Autonomous Delivery Innovation Across North American Campuses",
-   "url": "https://www.prnewswire.com/news-releases/robotcom-and-sodexo-sign-seven-year-agreement-to-expand-partnership-scale-autonomous-delivery-innovation-across-north-american-campuses-302855770.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-20T16:00:00+00:00"
-  },
-  {
-   "title": "Robotics boom fueling nation's tech ambitions",
-   "url": "https://www.prnewswire.com/news-releases/robotics-boom-fueling-nations-tech-ambitions-302856608.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-20T15:55:00+00:00"
-  },
-  {
-   "title": "Inside the Gemmaverse: Celebrating one billion Gemma downloads",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-one-billion-downloads/",
-   "source": "Blog.google",
-   "category": "ai",
-   "published": "2026-08-20T15:30:00+00:00"
-  },
-  {
-   "title": "Build intelligent security for healthcare APIs with Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/machine-learning/build-intelligent-security-for-healthcare-apis-with-amazon-bedrock/",
-   "source": "Amazon.com",
-   "category": "health",
-   "published": "2026-08-20T15:20:03+00:00"
-  },
-  {
-   "title": "Renowned radiology innovator and longtime Subtle Medical advisor expands role to help advance the company's next generation of AI-powered imaging solutions",
-   "url": "https://www.prnewswire.com/news-releases/renowned-radiology-innovator-and-longtime-subtle-medical-advisor-expands-role-to-help-advance-the-companys-next-generation-of-ai-powered-imaging-solutions-302856576.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-20T15:17:00+00:00"
   }
  ]
 }
