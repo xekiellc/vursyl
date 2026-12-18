@@ -1,13 +1,195 @@
 {
- "updated": "2026-12-17T18:00:54.665Z",
+ "updated": "2026-12-18T00:01:00.872Z",
  "items": [
+  {
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+   "source": "MIT News AI",
+   "category": "ai",
+   "published": "2026-12-17T21:00:00.000Z"
+  },
+  {
+   "title": "DigitalOcean Inference Mode Comparison for Your Each Use Case",
+   "url": "https://www.digitalocean.com/community/conceptual-articles/serverless-vs-dedicated-vs-batch-inference",
+   "source": "Digitalocean.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "How Does Prompt Caching Work and When Does It Actually Cut LLM Costs?",
+   "url": "https://www.digitalocean.com/community/tutorials/prompt-caching-cost-break-even",
+   "source": "Digitalocean.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "We Classified 250,000 Records with DigitalOcean Batch Inference for $7.04",
+   "url": "https://www.digitalocean.com/community/tutorials/digitalocean-batch-inference-250k-records",
+   "source": "Digitalocean.com",
+   "category": "compute",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+   "url": "https://www.nature.com/articles/d41586-026-04156-y",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-17T00:00:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Elastic and AWS accelerate the agentic AI era",
+   "url": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
+   "source": "Elastic.co",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Target-aware contrastive decoding improves large language model-based recommendation",
+   "url": "https://www.nature.com/articles/s41598-026-83436-z.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+   "url": "https://go.dev/blog/go-256ecc-pqc",
+   "source": "Go.dev",
+   "category": "compute",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "The Data Locality Tax: What a Wrong-Region Vector DB Costs Your RAG Pipeline",
+   "url": "https://www.digitalocean.com/community/tutorials/vector-database-latency-rag",
+   "source": "Digitalocean.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context",
+   "url": "https://www.nature.com/articles/s41592-026-03409-y",
+   "source": "Nature.com",
+   "category": "breakthroughs",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "The Agent Never Sees the Key: Proving Credential Brokering in DigitalOcean Action Gateway",
+   "url": "https://www.digitalocean.com/community/tutorials/credential-brokering-action-gateway",
+   "source": "Digitalocean.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Deploying bootable images in the cloud with image builder for Red Hat Enterprise Linux 10.3",
+   "url": "https://www.redhat.com/en/blog/deploying-bootable-images-cloud-image-builder-red-hat-enterprise-linux-103",
+   "source": "Redhat.com",
+   "category": "compute",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Fluctuation engineering in cavity quantum materials",
+   "url": "https://www.nature.com/articles/s41567-026-03526-7",
+   "source": "Nature.com",
+   "category": "quantum",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "Bring your own model to IBM Bob with Red Hat OpenShift AI",
+   "url": "https://www.redhat.com/en/blog/bring-your-own-model-ibm-bob-red-hat-openshift-ai",
+   "source": "Redhat.com",
+   "category": "ai",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
   {
    "title": "PerfectTed is making AI everyone’s advantage",
    "url": "https://openai.com/business/customer-stories/perfectted",
    "source": "OpenAI",
    "category": "ai",
-   "published": "2026-12-17T00:00:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "title": "GIGABYTE Teases an \"Ultra-Thin\" AORUS Master Gaming Laptop With Intel Nova Lake",
+   "url": "https://www.techpowerup.com/355892/gigabyte-teases-an-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
+   "source": "Techpowerup.com",
+   "category": "compute",
+   "published": "2026-12-16T23:58:15.000Z"
+  },
+  {
+   "title": "Mastercard and AppZen Team on Spend Oversight Capabilities",
+   "url": "https://www.pymnts.com/partnerships/2026/mastercard-and-appzen-team-on-spend-oversight-capabilities/",
+   "source": "pymnts.com",
+   "category": "ai",
+   "published": "2026-12-16T23:57:27.000Z"
+  },
+  {
+   "title": "Analysis: TSMC's 2nm Texas fab sets up a showdown with Samsung",
+   "url": "https://www.digitimes.com/news/a20261217VL202/tsmc-texas-2nm-nvidia-fab.html",
+   "source": "Digitimes",
+   "category": "compute",
+   "published": "2026-12-16T23:51:52.000Z"
+  },
+  {
+   "title": "SpaceX is backing a new startup launching new heat pumps to cool AI data centers using much less power",
+   "url": "https://www.techradar.com/pro/spacex-is-backing-a-new-startup-launching-new-heat-pumps-to-cool-ai-data-centers-using-much-less-power",
+   "source": "TechRadar",
+   "category": "compute",
+   "published": "2026-12-16T23:50:00.000Z"
+  },
+  {
+   "title": "TSMC's Texas bet shows electricity now shapes where leading-edge chips get made",
+   "url": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
+   "source": "Digitimes",
+   "category": "compute",
+   "published": "2026-12-16T23:49:44.000Z"
+  },
+  {
+   "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+   "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+   "source": "SiliconANGLE News",
+   "category": "robotics",
+   "published": "2026-12-16T23:42:35.000Z"
+  },
+  {
+   "title": "Your MacBook Can Feel What You Type, and KeyTremor Turned Its Motion Sensor Into a Browser Game",
+   "url": "https://lockergnome.com/keytremor-macbook-motion-sensor-keystroke-reader/",
+   "source": "Lockergnome.com",
+   "category": "ai",
+   "published": "2026-12-16T23:41:25.000Z"
+  },
+  {
+   "title": "mach-beamform 0.3.1",
+   "url": "https://pypi.org/project/mach-beamform/0.3.1/",
+   "source": "Pypi.org",
+   "category": "compute",
+   "published": "2026-12-16T23:36:21.000Z"
+  },
+  {
+   "title": "Ren Launches Free AI Health Research App Combining Patient Experiences and Clinical Studies",
+   "url": "https://androidguys.com/news/ren-launches-free-ai-health-research-app-combining-patient-experiences-and-clinical-studies/",
+   "source": "AndroidGuys",
+   "category": "health",
+   "published": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "title": "AI tool maps where microRNAs could interact with circular RNA",
+   "url": "https://www.digitaljournal.com/article/ai-tool-maps-where-micrornas-could-interact-with-circular-rna/",
+   "source": "Digital Journal",
+   "category": "health",
+   "published": "2026-12-16T21:46:10.000Z"
+  },
+  {
+   "title": "Anthropic and Arm Want to Help AI Agents Run Physical Devices",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-arm-want-to-help-ai-agents-run-physical-devices/",
+   "source": "pymnts.com",
+   "category": "robotics",
+   "published": "2026-12-16T21:16:08.000Z"
+  },
+  {
+   "title": "Cancer Tumor Profiling Market Forecast to Grow from $12.02 Billion (2026) to $19.87 Billion by 2031, Profiling Roche, Illumina, Guardant Health & 22 Other Key Players",
+   "url": "https://uk.finance.yahoo.com/news/cancer-tumor-profiling-market-forecast-153500754.html",
+   "source": "Yahoo Entertainment",
+   "category": "health",
+   "published": "2026-12-16T20:18:38.000Z"
   },
   {
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -17,11 +199,60 @@
    "published": "2026-12-16T20:03:38.000Z"
   },
   {
+   "title": "Cognizant, Google Cloud Target Healthcare CX Agents",
+   "url": "https://www.cmswire.com/customer-experience/cognizant-google-cloud-target-healthcare-cx-agents/",
+   "source": "CMSWire",
+   "category": "health",
+   "published": "2026-12-16T18:34:16.000Z"
+  },
+  {
+   "title": "D-Wave Secures $15 Million Deal From First Gate-Model Quantum Customer - D-Wave Quantum (NASDAQ:QBTS)",
+   "url": "https://biztoc.com/x/0473824a1e43d4a3",
+   "source": "Biztoc.com",
+   "category": "quantum",
+   "published": "2026-12-16T17:05:16.000Z"
+  },
+  {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "source": "Google DeepMind",
    "category": "ai",
    "published": "2026-12-16T16:00:35.000Z"
+  },
+  {
+   "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+   "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
+   "source": "Fortune",
+   "category": "robotics",
+   "published": "2026-12-16T15:00:00.000Z"
+  },
+  {
+   "title": "Directed evolution of the Drosophila microbiome improves intestinal health and extends life span",
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004162",
+   "source": "Plos.org",
+   "category": "health",
+   "published": "2026-12-16T14:00:00.000Z"
+  },
+  {
+   "title": "Galbot and ITTF Announce Strategic Partnership in Embodied AI as Federation Marks Its Centenary",
+   "url": "https://en.antaranews.com/news/450275/galbot-and-ittf-announce-strategic-partnership-in-embodied-ai-as-federation-marks-its-centenary",
+   "source": "Antaranews.com",
+   "category": "robotics",
+   "published": "2026-12-16T09:36:50.000Z"
+  },
+  {
+   "title": "DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, security",
+   "url": "https://www.digitimes.com/news/a20261216PR201/dai-nippon-printing-startup-robot-materials-security.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-16T02:24:43.000Z"
+  },
+  {
+   "title": "DeepWoc - Deep Learning Based Character Controller by AiKodex",
+   "url": "https://assetstore.unity.com/packages/tools/physics/deepwoc-deep-learning-based-character-controller-445502",
+   "source": "Unity.com",
+   "category": "robotics",
+   "published": "2026-12-16T02:22:10.000Z"
   },
   {
    "title": "A small local model with access to your notes beats a frontier model without them",
@@ -34770,237 +35001,6 @@
    "source": "Completeaitraining.com",
    "category": "ai",
    "published": "2026-08-23T00:54:10+00:00"
-  },
-  {
-   "title": "Longevity experts want to replace the picture of aging as an inevitable downhill slide: the credible reframe, separate from the field’s miracle-pill hype, is that the goal should be healthy years not just years, and much of what we call normal decline is modifiable",
-   "url": "https://theartfulage.com/g-longevity-experts-rethink-what-aging-looks-like/",
-   "source": "Theartfulage.com",
-   "category": "health",
-   "published": "2026-08-23T00:49:20+00:00"
-  },
-  {
-   "title": "commitwise-cli added to PyPI",
-   "url": "https://pypi.org/project/commitwise-cli/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T00:28:19+00:00"
-  },
-  {
-   "title": "gpuprof added to PyPI",
-   "url": "https://pypi.org/project/gpuprof/",
-   "source": "Pypi.org",
-   "category": "compute",
-   "published": "2026-08-23T00:25:06+00:00"
-  },
-  {
-   "title": "codereviewai-ai 0.3.5",
-   "url": "https://pypi.org/project/codereviewai-ai/0.3.5/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T00:16:14+00:00"
-  },
-  {
-   "title": "TSMC Completes 1.6nm A16 Chip Process, Widening Technology Gap With Rival Samsung Electronics Ahead of Q4",
-   "url": "https://www.ibtimes.com.au/tsmc-advances-chip-technology-a16-process-1874400",
-   "source": "Ibtimes.com.au",
-   "category": "compute",
-   "published": "2026-08-23T00:12:22+00:00"
-  },
-  {
-   "title": "profiletools 0.2.0",
-   "url": "https://pypi.org/project/profiletools/",
-   "source": "Pypi.org",
-   "category": "compute",
-   "published": "2026-08-22T23:59:11+00:00"
-  },
-  {
-   "title": "comfy-draftsman added to PyPI",
-   "url": "https://pypi.org/project/comfy-draftsman/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-22T23:47:53+00:00"
-  },
-  {
-   "title": "SpaceX is hiring in natural gas trading for energy needs",
-   "url": "https://fortune.com/2026/08/22/spacex-natural-gas-trader-chip-making-rocket-fuel/",
-   "source": "Fortune",
-   "category": "ai",
-   "published": "2026-08-22T23:32:23+00:00"
-  },
-  {
-   "title": "tensor-grep 1.112.0",
-   "url": "https://pypi.org/project/tensor-grep/1.112.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-22T23:06:22+00:00"
-  },
-  {
-   "title": "nf-ai-sandbox-cli added to PyPI",
-   "url": "https://pypi.org/project/nf-ai-sandbox-cli/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-22T22:42:54+00:00"
-  },
-  {
-   "title": "Chinese company flexes dominance in robotics space with splashy stock market debut",
-   "url": "https://biztoc.com/x/a0b4e96a51c16ad3",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-22T21:42:18+00:00"
-  },
-  {
-   "title": "Chinese robot runs 100m sprint quicker than Usain Bolt's world record",
-   "url": "https://slashdot.org/submission/17350134/chinese-robot-runs-100m-sprint-quicker-than-usain-bolts-world-record",
-   "source": "Slashdot.org",
-   "category": "robotics",
-   "published": "2026-08-22T19:37:56+00:00"
-  },
-  {
-   "title": "Chinese humanoid robot ‘Lightning’ beats human 100m world record in test run",
-   "url": "https://biztoc.com/x/408495c3d1c2a27b",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-22T18:55:02+00:00"
-  },
-  {
-   "title": "Usain Bolt’s 100m record broken at World Humanoid Robot Games",
-   "url": "https://biztoc.com/x/33432403594a8459",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-22T18:40:18+00:00"
-  },
-  {
-   "title": "Nvidia’s data center revenue surges to $75.2B as AI infrastructure demand rewrites the playbook",
-   "url": "https://cryptobriefing.com/nvidia-data-center-revenue-75-billion-q1/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-22T18:11:16+00:00"
-  },
-  {
-   "title": "Broadcom eyes $80 billion debt deal to fuel Anthropic’s AI chip ambitions",
-   "url": "https://www.livemint.com/companies/news/broadcom-eyes-80-billion-debt-deal-to-fuel-anthropic-s-ai-chip-ambitions-11787405998684.html",
-   "source": "Livemint",
-   "category": "compute",
-   "published": "2026-08-22T16:59:33+00:00"
-  },
-  {
-   "title": "Watch: Moment robot attempts to beat Usain Bolt's 100m record",
-   "url": "https://www.bbc.co.uk/news/videos/cgljl9zp47xo",
-   "source": "BBC News",
-   "category": "robotics",
-   "published": "2026-08-22T14:10:05+00:00"
-  },
-  {
-   "title": "'Lightning' the Chinese robot beats Usain Bolt's 100m world record",
-   "url": "https://www.abc.net.au/news/2026-08-22/the-robot-that-can-beat-usain-bolt/107067592",
-   "source": "ABC News (AU)",
-   "category": "robotics",
-   "published": "2026-08-22T13:38:16+00:00"
-  },
-  {
-   "title": "Lean Prompts Beat Micromanagement in New Anthropic Models",
-   "url": "https://www.geeky-gadgets.com/ai-prompt-engineering-guide/",
-   "source": "Geeky Gadgets",
-   "category": "ai",
-   "published": "2026-08-22T12:00:00+00:00"
-  },
-  {
-   "title": "This startup is training an AI model on skin that stays alive for a month",
-   "url": "https://thenextweb.com/news/outer-biosciences-living-human-skin-ai-model",
-   "source": "The Next Web",
-   "category": "health",
-   "published": "2026-08-22T11:57:35+00:00"
-  },
-  {
-   "title": "Asus releases new MacBook Pro rival with Ryzen AI 9, 64 GB RAM and 120 Hz OLED display",
-   "url": "https://www.notebookcheck.net/Asus-releases-new-MacBook-Pro-rival-with-Ryzen-AI-9-64-GB-RAM-and-120-Hz-OLED-display.1374757.0.html",
-   "source": "Notebookcheck.net",
-   "category": "compute",
-   "published": "2026-08-22T11:37:00+00:00"
-  },
-  {
-   "title": "WHO Highlights Israeli Health System’s AI Safety Framework As Model For Responsible Deployment",
-   "url": "https://thej.ca/2026/08/22/who-highlights-israeli-health-systems-ai-safety-framework-as-model-for-responsible-deployment/",
-   "source": "Thej.ca",
-   "category": "ai",
-   "published": "2026-08-22T08:29:54+00:00"
-  },
-  {
-   "title": "The veteran Fortune 500 CEO who turned an 80-year-old AC company into an AI darling",
-   "url": "https://fortune.com/article/dave-cote-vertiv-stock-performance-ai-boom/",
-   "source": "Fortune",
-   "category": "ai",
-   "published": "2026-08-22T08:00:00+00:00"
-  },
-  {
-   "title": "AI Is Shoring Up Cognitive Errors Made By Mental Health Therapists",
-   "url": "https://www.forbes.com/sites/lanceeliot/2026/08/22/ai-is-shoring-up-cognitive-errors-made-by-mental-health-therapists/",
-   "source": "Forbes",
-   "category": "health",
-   "published": "2026-08-22T07:15:00+00:00"
-  },
-  {
-   "title": "AI-assisted vehicle inspections to begin in 2027",
-   "url": "https://www.hurriyetdailynews.com/ai-assisted-vehicle-inspections-to-begin-in-2027-225913",
-   "source": "Hurriyet Daily News",
-   "category": "ai",
-   "published": "2026-08-22T06:30:48+00:00"
-  },
-  {
-   "title": "llm-agent-playbook 0.7.0",
-   "url": "https://pypi.org/project/llm-agent-playbook/0.7.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-22T05:27:43+00:00"
-  },
-  {
-   "title": "Two cousins died after breast cancer was detected too late: How an IISc gold medallist used AI to build a possible solution",
-   "url": "https://timesofindia.indiatimes.com/education/news/two-cousins-died-after-breast-cancer-was-detected-too-late-how-an-iisc-gold-medallist-used-ai-to-build-a-possible-solution/articleshow/133416665.cms",
-   "source": "The Times of India",
-   "category": "health",
-   "published": "2026-08-22T03:44:36+00:00"
-  },
-  {
-   "title": "vLLM’s Disaggregated Serving Cuts GPU Interference, Delivering 2.5x Higher Goodput on the Same Hardware",
-   "url": "https://forkast.news/vllms-disaggregated-serving-cuts-gpu-interference-delivering-2-5x-higher-goodput-on-the-same-hardware/",
-   "source": "Forkast.news",
-   "category": "compute",
-   "published": "2026-08-22T03:14:16+00:00"
-  },
-  {
-   "title": "Orbital data center startup Starcloud valued at $2.3 billion in latest funding",
-   "url": "https://economictimes.indiatimes.com/tech/technology/orbital-data-center-startup-starcloud-valued-at-2-3-billion-in-latest-funding/articleshow/133416465.cms",
-   "source": "The Times of India",
-   "category": "compute",
-   "published": "2026-08-22T03:03:11+00:00"
-  },
-  {
-   "title": "Anthropic taps Google chip veteran Amir Salek as part of push into hardware",
-   "url": "https://www.business-standard.com/technology/tech-news/anthropic-taps-google-chip-veteran-amir-salek-as-part-of-push-into-hardware-126082200097_1.html",
-   "source": "Business Standard",
-   "category": "compute",
-   "published": "2026-08-22T02:56:53+00:00"
-  },
-  {
-   "title": "Trained On 53 Million Pages: US Supercomputer-Backed Tool To Search Nuclear Reactor Data",
-   "url": "https://biztoc.com/x/df2149e793b3e3db",
-   "source": "Biztoc.com",
-   "category": "compute",
-   "published": "2026-08-22T02:41:28+00:00"
-  },
-  {
-   "title": "A Single Blood Sample May Reveal The Biological Age of Each of Your Organs",
-   "url": "https://www.sciencealert.com/a-single-blood-sample-may-reveal-the-biological-age-of-each-of-your-organs",
-   "source": "ScienceAlert",
-   "category": "health",
-   "published": "2026-08-22T02:00:00+00:00"
-  },
-  {
-   "title": "Voice is the interface of the AI era",
-   "url": "https://www.livemint.com/opinion/columns/voice-ai-future-interface-technology-privacy-11787236938600.html",
-   "source": "Livemint",
-   "category": "ai",
-   "published": "2026-08-22T01:30:40+00:00"
   }
  ]
 }
