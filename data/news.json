@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:01:00.872Z",
+ "updated": "2026-12-18T06:01:56.022Z",
  "items": [
   {
    "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -7,6 +7,84 @@
    "source": "MIT News AI",
    "category": "ai",
    "published": "2026-12-17T21:00:00.000Z"
+  },
+  {
+   "title": "Varadkar says playing UK PM in AI simulation brought back memories of pandemic",
+   "url": "https://www.irishtimes.com/politics/2026/12/17/varadkar-says-playing-uk-pm-in-ai-simulation-brought-back-memories-of-pandemic/",
+   "source": "The Irish Times",
+   "category": "ai",
+   "published": "2026-12-17T06:00:01.000Z"
+  },
+  {
+   "title": "Nvidia Reportedly Allows Amazon Up to One Year to Pay for Tens of Billions in AI Chips",
+   "url": "https://www.naturalnews.com/2026-12-17-nvidia-gives-amazon-one-year-pay-chips.html",
+   "source": "Naturalnews.com",
+   "category": "compute",
+   "published": "2026-12-17T06:00:00.000Z"
+  },
+  {
+   "title": "Amazon and Microsoft join White House's AI security pact that OpenAI, Anthropic, Meta, Google signed on Day 1; US government called 'morally ...'",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-and-microsoft-join-white-houses-ai-security-pact-that-openai-anthropic-meta-google-signed-on-day-1-us-government-called-morally-/articleshow/136810737.cms",
+   "source": "The Times of India",
+   "category": "ai",
+   "published": "2026-12-17T05:51:08.000Z"
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "Huggingface.co",
+   "category": "ai",
+   "published": "2026-12-17T05:47:01.000Z"
+  },
+  {
+   "title": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos",
+   "url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html",
+   "source": "Business Standard",
+   "category": "ai",
+   "published": "2026-12-17T05:45:18.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "vphone-windows Squeezes a Full iOS 27 iPhone Into a Windows App Using QEMU and Vulkan",
+   "url": "https://lockergnome.com/vphone-windows-runs-full-ios-27-on-windows-qemu-vulkan/",
+   "source": "Lockergnome.com",
+   "category": "compute",
+   "published": "2026-12-17T05:44:44.000Z"
+  },
+  {
+   "title": "Musk sees Starlink opportunity as AI agents expected to drive 1,000-fold jump in bandwidth demand",
+   "url": "https://www.thehindubusinessline.com/info-tech/musk-sees-starlink-opportunity-as-ai-agents-expected-to-drive-1000-fold-jump-in-bandwidth-demand/article71825520.ece",
+   "source": "BusinessLine",
+   "category": "robotics",
+   "published": "2026-12-17T04:40:14.000Z"
+  },
+  {
+   "title": "Best AI Tools for Moderating Online Community Discussions",
+   "url": "https://www.designer-daily.com/best-ai-tools-for-moderating-online-community-discussions-260195",
+   "source": "Designer-daily.com",
+   "category": "ai",
+   "published": "2026-12-17T02:53:42.000Z"
+  },
+  {
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "source": "CNBC",
+   "category": "robotics",
+   "published": "2026-12-17T02:09:37.000Z"
+  },
+  {
+   "title": "Apple’s new health update utilizes AI – powered recommendations - NewsBreak",
+   "url": "https://www.newsbreak.com/newsnation-2045693/5074167627474-apple-s-new-health-update-utilizes-ai-powered-recommendations",
+   "source": "Newsbreak.com",
+   "category": "health",
+   "published": "2026-12-17T01:02:35.000Z"
+  },
+  {
+   "title": "New AI tools that give specialists 'extra pair of eyes' to detect prostate cancer approved for use on NHS",
+   "url": "https://www.dailymail.com/news/article-16374847/AI-NHS-prostate-cancer.html",
+   "source": "Dailymail.com",
+   "category": "health",
+   "published": "2026-12-17T00:01:55.000Z"
   },
   {
    "title": "DigitalOcean Inference Mode Comparison for Your Each Use Case",
@@ -34,8 +112,7 @@
    "url": "https://www.nature.com/articles/d41586-026-04156-y",
    "source": "Nature.com",
    "category": "health",
-   "published": "2026-12-17T00:00:00.000Z",
-   "breakthrough": true
+   "published": "2026-12-17T00:00:00.000Z"
   },
   {
    "title": "Elastic and AWS accelerate the agentic AI era",
@@ -197,6 +274,13 @@
    "source": "Google DeepMind",
    "category": "ai",
    "published": "2026-12-16T20:03:38.000Z"
+  },
+  {
+   "title": "G-Dragon’s label wants to launch a robot K-pop group—with humanoids that can talk, sing and dance",
+   "url": "https://biztoc.com/x/29a0c28e7a85da88",
+   "source": "Biztoc.com",
+   "category": "robotics",
+   "published": "2026-12-16T18:38:28.000Z"
   },
   {
    "title": "Cognizant, Google Cloud Target Healthcare CX Agents",
@@ -34917,90 +35001,6 @@
    "source": "Pypi.org",
    "category": "ai",
    "published": "2026-08-23T01:37:32+00:00"
-  },
-  {
-   "title": "whetstone-ai 0.1.10",
-   "url": "https://pypi.org/project/whetstone-ai/0.1.10/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:35:22+00:00"
-  },
-  {
-   "title": "stapel-agent 0.14.3",
-   "url": "https://pypi.org/project/stapel-agent/0.14.3/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:34:14+00:00"
-  },
-  {
-   "title": "stapel-agent 0.14.2",
-   "url": "https://pypi.org/project/stapel-agent/0.14.2/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:27:32+00:00"
-  },
-  {
-   "title": "geo-design-auditor added to PyPI",
-   "url": "https://pypi.org/project/geo-design-auditor/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:21:03+00:00"
-  },
-  {
-   "title": "Device-SMI 0.5.7",
-   "url": "https://pypi.org/project/device-smi/0.5.7/",
-   "source": "Pypi.org",
-   "category": "compute",
-   "published": "2026-08-23T01:14:19+00:00"
-  },
-  {
-   "title": "stapel-agent 0.14.1",
-   "url": "https://pypi.org/project/stapel-agent/0.14.1/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:13:05+00:00"
-  },
-  {
-   "title": "autofte 0.2.0",
-   "url": "https://pypi.org/project/autofte/0.2.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:11:05+00:00"
-  },
-  {
-   "title": "autofte added to PyPI",
-   "url": "https://pypi.org/project/autofte/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:11:00+00:00"
-  },
-  {
-   "title": "screenscribe 0.1.19",
-   "url": "https://pypi.org/project/screenscribe/0.1.19/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:09:14+00:00"
-  },
-  {
-   "title": "hybrid-router 1.13.0",
-   "url": "https://pypi.org/project/hybrid-router/1.13.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:06:38+00:00"
-  },
-  {
-   "title": "hybrid-router added to PyPI",
-   "url": "https://pypi.org/project/hybrid-router/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:06:34+00:00"
-  },
-  {
-   "title": "PepsiCo opens global agency review to accelerate AI-first marketing strategy",
-   "url": "https://completeaitraining.com/news/pepsico-opens-global-agency-review-to-accelerate-ai-first/",
-   "source": "Completeaitraining.com",
-   "category": "ai",
-   "published": "2026-08-23T00:54:10+00:00"
   }
  ]
 }

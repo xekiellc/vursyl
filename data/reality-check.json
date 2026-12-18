@@ -1,6 +1,99 @@
 {
- "updated": "2026-12-18T00:01:00.872Z",
+ "updated": "2026-12-18T06:01:56.022Z",
  "entries": [
+  {
+   "claim": "AI development is so dangerous it should be legally halted — it's 'ultrahazardous' like toxic chemicals or dynamite",
+   "verdict": "Misleading",
+   "verdict_summary": "The 'ultrahazardous' legal theory misapplies tort doctrine designed for physical substances to software systems, and no peer-reviewed risk framework supports halting development as the safest path.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "The concern isn't frivolous. AI systems are becoming more capable faster than regulatory frameworks are maturing, and four state attorneys general invoking strict liability doctrine signals genuine institutional anxiety. Some AI researchers, including signatories of the 2023 open letter, have argued for pause periods to allow safety research to catch up. The legal theory being tested here — that AI development constitutes 'abnormally dangerous activity' under Restatement Second of Torts — is a creative attempt to create accountability where existing law has gaps. That accountability gap is real.",
+   "what_data_shows": "The 'ultrahazardous' legal standard under tort law requires an activity to pose risk of serious harm that cannot be eliminated through reasonable care, and to be not commonly engaged in. AI development fails both prongs: OpenAI, Google DeepMind, Anthropic, and Meta all publish safety research, red-teaming results, and model cards detailing known risks — demonstrating that harm mitigation is actively practiced, not ignored. The EU AI Act, fully in force by 2026, already mandates conformity assessments for high-risk systems. The U.S. NIST AI Risk Management Framework, adopted voluntarily by hundreds of organizations, provides structured harm evaluation. No court has successfully applied ultrahazardous strict liability to software. The 2024 Stanford AI Index found that the number of AI-related incidents in public databases grew, but the majority involved bias and misinformation — categories explicitly addressed by existing consumer protection and civil rights law, not requiring a new halt-everything doctrine.",
+   "bigger_picture": "Framing AI as legally equivalent to blasting caps or nerve agents isn't safety policy — it's litigation strategy, and a counterproductive one. The states pursuing this theory risk chilling open safety research at exactly the moment more transparency is needed, while doing nothing to regulate the closed, state-sponsored AI programs in China and Russia that face no such lawsuits. The constructive path — targeted federal legislation, mandatory incident reporting, and liability for specific demonstrated harms — is already moving through Congress and the EU. Halting development doesn't freeze risk; it transfers it to less accountable actors.",
+   "data_points": [
+    {
+     "n": "4 states",
+     "l": "Number of U.S. states pursuing the 'ultrahazardous' AI legal theory — none have won a comparable software case"
+    },
+    {
+     "n": "0 courts",
+     "l": "Number of courts that have successfully applied ultrahazardous strict liability doctrine to a software or AI system"
+    },
+    {
+     "n": "1,000+",
+     "l": "Organizations that have voluntarily adopted the NIST AI Risk Management Framework, demonstrating active, structured safety practice"
+    }
+   ],
+   "tags": [
+    "safety",
+    "regulation",
+    "legal"
+   ],
+   "generated": "2026-12-18T06:01:56.022Z",
+   "auto": true
+  },
+  {
+   "claim": "Meta's data center expansion is failing — big tech's AI infrastructure buildout is hitting a wall",
+   "verdict": "Misleading",
+   "verdict_summary": "Early-stage permitting and construction friction on individual projects is routine infrastructure development, not evidence that the AI buildout is stalling.",
+   "tag": "energy",
+   "icon": "⚡",
+   "what_is_true": "The Wired report on Meta's data center push encountering early difficulties reflects something real: large-scale infrastructure projects face genuine headwinds in 2025 and 2026. Permitting timelines for large power connections have stretched to 5-plus years in many U.S. grid interconnection queues. Local community opposition, water usage concerns in drought-prone regions, and transmission infrastructure gaps are legitimate friction points that add cost and delay. Calling these challenges 'rocky' is fair reporting on the messy reality of building at gigawatt scale.",
+   "what_data_shows": "Meta committed to spending $65 billion on AI infrastructure in 2025 alone — a figure announced by CEO Mark Zuckerberg in January 2025. Microsoft has committed $80 billion in data center investment for fiscal year 2025. Google's parent Alphabet spent $52.5 billion in capital expenditures in 2024, with data centers as the primary driver. Goldman Sachs projected that U.S. data center power demand will grow 160% by 2030. Construction friction on specific sites — the substance of the Wired story — is a supply-chain and permitting problem, not a demand or investment problem. The U.S. added more data center capacity in 2024 than in any prior year, according to CBRE's 2025 Global Data Center Trends report, with 5,341 MW of new capacity under construction in primary markets.",
+   "bigger_picture": "The story of AI infrastructure isn't whether it's being built — it clearly is, at a pace that is straining power grids and supply chains globally. The real story is how fast it can be built responsibly. The friction Meta is encountering is pushing innovation in modular data centers, next-generation cooling, and co-location with renewable energy sources. The CNET headline about a water heater that doubles as a micro data center illustrates exactly this: the industry is actively solving the density and distribution problem. Delay on a single campus announcement is not a wall — it's engineering.",
+   "data_points": [
+    {
+     "n": "$65B",
+     "l": "Meta's committed AI infrastructure spend for 2025, announced by Zuckerberg — the investment thesis is intact"
+    },
+    {
+     "n": "5,341 MW",
+     "l": "New data center capacity under construction in U.S. primary markets in 2024, a record high per CBRE"
+    },
+    {
+     "n": "160%",
+     "l": "Projected growth in U.S. data center power demand by 2030, per Goldman Sachs — demand is not in question"
+    }
+   ],
+   "tags": [
+    "energy",
+    "infrastructure",
+    "investment"
+   ],
+   "generated": "2026-12-18T06:01:56.022Z",
+   "auto": true
+  },
+  {
+   "claim": "AI is taking over our appliances and utilities — there's now an AI data center in your water heater, and it's a privacy nightmare",
+   "verdict": "Partial",
+   "verdict_summary": "The technology is real and genuinely innovative, but framing domestic edge-compute appliances as a 'nightmare' ignores the privacy architecture that makes them workable and the grid benefits they deliver.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The CNET story about a water heater that hosts edge AI compute is not science fiction — it describes a real product category emerging from companies like Rheem and startups working with utility demand-response programs. The concern that an appliance in your utility closet is running third-party compute workloads raises legitimate questions about data handling, firmware update security, and whether consumers are adequately informed. These are not paranoid concerns. IoT device security has a troubled track record, from the Mirai botnet to countless unpatched router vulnerabilities. Consumer skepticism here is earned.",
+   "what_data_shows": "Edge computing in domestic appliances operates on a fundamentally different privacy model than cloud AI. Workloads distributed to home appliances through programs like these are typically compartmentalized, sandboxed compute tasks — matrix multiplications for model inference — that do not involve the appliance accessing household data. The National Institute of Standards and Technology's IoT cybersecurity guidance (NISTIR 8259) establishes baseline requirements for connected appliance manufacturers, and the FTC has taken enforcement action against IoT manufacturers for deceptive security practices. The concrete benefit is measurable: demand-response water heaters have been shown to reduce peak grid load by up to 20% in pilot programs run by utilities including Pacific Gas & Electric, while compensating homeowners through reduced electricity rates.",
+   "bigger_picture": "The convergence of edge compute and home appliances is one of the most promising architectures for reducing AI's centralized energy footprint — the same footprint that generates headlines about data centers consuming entire cities' worth of power. Distributing workloads to thermal-mass appliances that are already consuming electricity is a genuinely elegant solution to a real infrastructure problem. The answer to legitimate privacy concerns is clear security standards and informed consent requirements, both of which are achievable. Rejecting the technology because the framing sounds alarming would forfeit real grid and climate benefits.",
+   "data_points": [
+    {
+     "n": "20%",
+     "l": "Peak grid load reduction achieved by demand-response water heater programs in PG&E pilot studies"
+    },
+    {
+     "n": "NISTIR 8259",
+     "l": "NIST's IoT cybersecurity baseline standard that applies to connected appliance manufacturers"
+    },
+    {
+     "n": "160%",
+     "l": "Projected U.S. data center power demand growth by 2030 — distributed edge compute directly addresses this pressure"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "energy",
+    "IoT"
+   ],
+   "generated": "2026-12-18T06:01:56.022Z",
+   "auto": true
+  },
   {
    "claim": "AI is going to break all our encryption and make the internet unsafe",
    "verdict": "Misleading",
@@ -1491,100 +1584,6 @@
     "environment"
    ],
    "generated": "2026-12-02T06:01:48.996Z",
-   "auto": true
-  },
-  {
-   "claim": "Smart glasses are a surveillance nightmare and should be banned before it's too late",
-   "verdict": "Partial",
-   "verdict_summary": "The privacy risks from always-on cameras in consumer eyewear are real and under-regulated, but an outright sale restriction is a disproportionate response that ignores existing legal frameworks and chills legitimate innovation.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The Lib Dems' alarm is not baseless. The Harvard students who built I-XRAY in 2024 — a proof-of-concept that paired Meta Ray-Ban glasses with facial recognition to identify strangers in real time and pull their home addresses — demonstrated concretely that commodity smart glasses plus public AI APIs can enable covert mass identification. Unlike a phone camera, glasses-mounted cameras are nearly invisible in social settings, removing the social friction that currently deters most people from filming strangers. The consent gap is genuine: bystanders have no way of knowing whether someone's eyewear is recording them.",
-   "what_data_shows": "Despite the I-XRAY demonstration going viral, there is no documented evidence of smart glasses being used at scale for malicious surveillance in public deployment. Meta's Ray-Ban glasses, the most commercially successful smart glasses to date with over 1 million units sold by early 2024, have onboard recording indicators — an LED that illuminates when recording — required by Meta's hardware policy. Existing legal frameworks including GDPR in Europe, CCPA in California, and state-level biometric privacy laws such as Illinois' BIPA already criminalize unauthorized biometric data collection. The I-XRAY researchers themselves did not release their software, specifically to prevent misuse, and Meta subsequently restricted third-party API access to facial recognition integrations.",
-   "bigger_picture": "An outright sale restriction on smart glasses would be a blunt instrument that eliminates real accessibility benefits — for people with low vision, neurological conditions, or mobility impairments, heads-up computing is genuinely transformative — while failing to address the actual threat vector, which is software and API access, not the hardware itself. The right regulatory targets are facial recognition API providers, data broker ecosystems that make address lookups trivially easy, and mandatory disclosure standards for wearable cameras. The UK already has this conversation in progress under the ICO's biometric data framework. Banning the glasses is like banning cameras to prevent doxxing — it mistakes the instrument for the architecture of harm.",
-   "data_points": [
-    {
-     "n": "1M+ units",
-     "l": "Meta Ray-Ban smart glasses sold by early 2024, with mandatory recording indicator LEDs"
-    },
-    {
-     "n": "BIPA fines up to $5,000",
-     "l": "Per violation penalty under Illinois' Biometric Information Privacy Act, already applicable to unauthorized facial recognition"
-    },
-    {
-     "n": "2024",
-     "l": "Year Meta restricted third-party API integrations enabling real-time facial recognition after I-XRAY demonstration"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "surveillance",
-    "regulation",
-    "wearables"
-   ],
-   "generated": "2026-12-02T06:01:48.996Z",
-   "auto": true
-  },
-  {
-   "claim": "Quantum computers have already cracked or are about to crack bank-level encryption — my savings and data are at risk now.",
-   "verdict": "Misleading",
-   "verdict_summary": "No quantum computer today can break modern encryption, and NIST has already standardized post-quantum replacements that are being deployed now.",
-   "tag": "quantum",
-   "icon": "⚛️",
-   "what_is_true": "The concern is not science fiction. A sufficiently powerful quantum computer running Shor's algorithm could theoretically break RSA and elliptic-curve cryptography, the foundations of most current bank encryption. Anthropic's recent research did probe assumptions in the mathematical hardness problems underlying some quantum-safe schemes, and that work deserves serious attention. Harvest-now-decrypt-later attacks — where adversaries collect encrypted data today to decrypt once quantum machines mature — are a documented strategic threat that intelligence agencies treat as real.",
-   "what_data_shows": "No existing quantum computer comes close to breaking 2048-bit RSA. IBM's current record machines operate in the hundreds to low thousands of physical qubits, and cryptographers estimate breaking RSA-2048 would require roughly 4,000 error-corrected logical qubits — implying millions of physical qubits at current error rates. We are not there. NIST finalized its first post-quantum cryptographic standards in August 2024 — CRYSTALS-Kyber for key exchange and CRYSTALS-Dilithium for signatures — and major cloud providers including AWS, Google, and Cloudflare have already begun rollout. The Anthropic paper flagged by Scientific American explored mathematical structure in lattice problems but did not demonstrate a practical attack; independent cryptographers confirmed no deployed standard was broken.",
-   "bigger_picture": "The story here is actually one of proactive preparedness, not impending catastrophe. The cryptographic community identified this threat decades before quantum hardware could act on it, and the institutional response — NIST's multi-year competition, early industry adoption, government migration mandates — is a rare example of infrastructure getting ahead of a risk curve. Anthropic publishing its mathematical findings openly accelerates that preparation. The gap between 'researchers probe theoretical hardness assumptions' and 'your bank account is compromised' is vast, and conflating the two obscures the genuine progress being made.",
-   "data_points": [
-    {
-     "n": "~4,000 logical qubits",
-     "l": "Estimated minimum needed to break RSA-2048 — far beyond any current machine"
-    },
-    {
-     "n": "August 2024",
-     "l": "NIST finalized first post-quantum encryption standards, triggering industry-wide migration"
-    },
-    {
-     "n": "3 NIST-standardized algorithms",
-     "l": "CRYSTALS-Kyber, CRYSTALS-Dilithium, and SPHINCS+ are already in production deployment at major cloud providers"
-    }
-   ],
-   "tags": [
-    "quantum",
-    "privacy",
-    "safety"
-   ],
-   "generated": "2026-12-02T01:02:08.638Z",
-   "auto": true
-  },
-  {
-   "claim": "AI data centers are going to become abandoned eyesores — a stranded-asset disaster that communities and investors will be stuck with.",
-   "verdict": "Misleading",
-   "verdict_summary": "Data center demand is accelerating, not collapsing, and the asset class has stronger long-term utilization precedent than almost any comparable industrial build-out.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The abandoned-eyesore fear has a real historical anchor. The late-1990s fiber-optic overbuild left miles of dark fiber and hollowed-out industrial parks across the American Midwest. Some rural communities today are legitimately asking whether they are trading agricultural land and strained power grids for facilities that may not deliver promised jobs or tax revenue over a 20-to-30-year horizon. Water consumption, local grid stress, and municipal infrastructure costs are real externalities that deserve honest accounting before construction permits are issued.",
-   "what_data_shows": "Global data center capacity is projected to grow from roughly 60 gigawatts in 2024 to over 200 gigawatts by 2030, according to McKinsey's 2024 infrastructure report. Unlike the fiber overbuild, AI compute demand is driven by software workloads with no physical saturation ceiling — every new model generation increases inference demand. Hyperscaler lease rates have risen, not fallen, through 2024-2025, and vacancy rates in major data center markets sit below 3 percent, the lowest on record per JLL's 2024 Data Center Outlook. The NPR piece itself notes that protests have paradoxically boosted permitting momentum for new facilities, a signal of how undersupplied the market remains.",
-   "bigger_picture": "The fiber overbuild analogy fails on its most important dimension: fiber was supply-side speculation disconnected from near-term demand; data centers are being built against signed long-term contracts with the world's most creditworthy tenants. Microsoft, Google, Amazon, and Meta have collectively committed over $300 billion in capital expenditure for AI infrastructure through 2026. That is not the profile of a speculative bubble heading for abandonment. The legitimate policy conversation — about equitable local benefit-sharing and grid planning — is worth having, but it is entirely separate from the asset-stranding narrative, and conflating them misleads both communities and investors.",
-   "data_points": [
-    {
-     "n": "Sub-3% vacancy rate",
-     "l": "Data center market vacancy in 2024, the tightest on record per JLL — the opposite of an oversupply signal"
-    },
-    {
-     "n": "$300B+",
-     "l": "Combined AI infrastructure capex committed by Microsoft, Google, Amazon, and Meta through 2026"
-    },
-    {
-     "n": "~200 GW by 2030",
-     "l": "Projected global data center capacity, more than tripling from 2024 baseline per McKinsey"
-    }
-   ],
-   "tags": [
-    "energy",
-    "jobs",
-    "safety"
-   ],
-   "generated": "2026-12-02T01:02:08.638Z",
    "auto": true
   }
  ]
