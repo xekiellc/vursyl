@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T12:00:52.095Z",
+ "updated": "2026-12-18T18:00:59.764Z",
  "items": [
+  {
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "source": "MIT News AI",
+   "category": "health",
+   "published": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-18T08:00:00.000Z"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-18T08:00:00.000Z",
+   "breakthrough": true
+  },
   {
    "title": "To adapt an AI model to a small device, keep its training notes concise",
    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
@@ -41,8 +63,7 @@
    "url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html",
    "source": "Business Standard",
    "category": "ai",
-   "published": "2026-12-17T05:45:18.000Z",
-   "breakthrough": true
+   "published": "2026-12-17T05:45:18.000Z"
   },
   {
    "title": "vphone-windows Squeezes a Full iOS 27 iPhone Into a Windows App Using QEMU and Vulkan",
@@ -34980,27 +35001,6 @@
    "source": "Notebookcheck.net",
    "category": "compute",
    "published": "2026-08-23T06:11:00+00:00"
-  },
-  {
-   "title": "zenbu-labs/terminal-browser: A browser that runs directly inside your existing terminal",
-   "url": "https://github.com/zenbu-labs/terminal-browser",
-   "source": "Github.com",
-   "category": "compute",
-   "published": "2026-08-23T05:47:01+00:00"
-  },
-  {
-   "title": "Chinese humanoid robot beats Usain Bolt's 100m record at Beijing games",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/chinese-humanoid-robot-beats-usain-bolts-100m-record-at-beijing-games/articleshow/133433403.cms",
-   "source": "The Times of India",
-   "category": "robotics",
-   "published": "2026-08-23T02:05:41+00:00"
-  },
-  {
-   "title": "autofte 0.2.1",
-   "url": "https://pypi.org/project/autofte/0.2.1/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-23T01:37:32+00:00"
   }
  ]
 }
