@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-21T06:00:57.824Z",
+ "updated": "2026-12-21T18:00:53.453Z",
  "items": [
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-21T14:00:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "category": "breakthroughs",
+   "published": "2026-12-21T06:00:00.000Z"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-21T05:44:00.000Z"
+  },
+  {
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/",
+   "source": "InfoQ.com",
+   "category": "ai",
+   "published": "2026-12-20T18:00:00.000Z"
+  },
+  {
+   "title": "Startups training AI to judge clinically",
+   "url": "https://www.thehindubusinessline.com/specials/emerging-entrepreneurs/startups-training-ai-to-judge-clinically/article71839097.ece",
+   "source": "BusinessLine",
+   "category": "health",
+   "published": "2026-12-20T17:31:49.000Z"
+  },
+  {
+   "title": "Apple Rolls Out iOS 27.3 With Smarter Siri AI, Redesigned Health App and New Daily Limits for Heavy Users",
+   "url": "https://www.ibtimes.com.au/ios-27-3-siri-ai-actions-daily-limits-1881220",
+   "source": "Ibtimes.com.au",
+   "category": "health",
+   "published": "2026-12-20T16:33:29.000Z"
+  },
+  {
+   "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
+   "url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+   "source": "Tom's Hardware UK",
+   "category": "compute",
+   "published": "2026-12-20T16:25:00.000Z"
+  },
+  {
+   "title": "D-Wave Quantum (QBTS) Lands A First Gate Model Customer, Is It Fully Priced?",
+   "url": "https://biztoc.com/x/ad021717ac7ac604",
+   "source": "Biztoc.com",
+   "category": "quantum",
+   "published": "2026-12-20T12:09:29.000Z"
+  },
+  {
+   "title": "Two natural molecules could rival Ozempic with fewer side effects",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+   "source": "Science Daily",
+   "category": "health",
+   "published": "2026-12-20T12:06:44.000Z"
+  },
+  {
+   "title": "AP CM Naidu to unveil indigenous 10-qubit quantum processor",
+   "url": "https://www.thehindubusinessline.com/news/national/ap-cm-naidu-to-unveil-indigenous-10-qubit-quantum-processor/article71837849.ece",
+   "source": "BusinessLine",
+   "category": "quantum",
+   "published": "2026-12-20T10:54:54.000Z"
+  },
+  {
+   "title": "Agtech firm Verdant Impact to focus on 3 indigenous breeds to transform cattle and bovine genetics",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/agtech-firm-verdant-impact-to-focus-on-3-indigenous-breeds-to-transform-cattle-and-bovine-genetics/article71837570.ece",
+   "source": "BusinessLine",
+   "category": "ai",
+   "published": "2026-12-20T06:56:43.000Z"
+  },
   {
    "title": "llm-wf 0.13.0",
    "url": "https://pypi.org/project/llm-wf/0.13.0/",
@@ -216,8 +294,7 @@
    "url": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand",
    "source": "Fox News",
    "category": "robotics",
-   "published": "2026-12-19T12:05:24.000Z",
-   "breakthrough": true
+   "published": "2026-12-19T12:05:24.000Z"
   },
   {
    "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
@@ -34924,83 +35001,6 @@
    "source": "Pypi.org",
    "category": "ai",
    "published": "2026-08-24T12:44:58+00:00"
-  },
-  {
-   "title": "torch-tvarant 0.1.0",
-   "url": "https://pypi.org/project/torch-tvarant/0.1.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T12:44:58+00:00"
-  },
-  {
-   "title": "XPeng robotics raises $900M at $6.3B valuation for IRON robot push",
-   "url": "http://electrek.co/2026/08/24/xpeng-robotics-900m-iron-humanoid-robot-valuation/",
-   "source": "Electrek",
-   "category": "robotics",
-   "published": "2026-08-24T12:35:16+00:00"
-  },
-  {
-   "title": "Inside the Multibillion-Dollar Race to Build the AI Economy’s Physical Backbone",
-   "url": "https://financialpost.com/globe-newswire/inside-the-multibillion-dollar-race-to-build-the-ai-economys-physical-backbone",
-   "source": "Financial Post",
-   "category": "compute",
-   "published": "2026-08-24T12:34:23+00:00"
-  },
-  {
-   "title": "NxtGen Takes India's Cloud to the World: SpeedCloud Global Launches to Deliver Superior Performance at Lower Cost",
-   "url": "https://www.prnewswire.com/news-releases/nxtgen-takes-indias-cloud-to-the-world-speedcloud-global-launches-to-deliver-superior-performance-at-lower-cost-302858212.html",
-   "source": "PRNewswire",
-   "category": "compute",
-   "published": "2026-08-24T12:30:00+00:00"
-  },
-  {
-   "title": "Chinese Humanoid Robots Smash Usain Bolt’s 100-Meter Record",
-   "url": "https://www.today.com/video/chinese-humanoid-robots-smash-usain-bolt-s-100-meter-record-268761157639",
-   "source": "TODAY",
-   "category": "robotics",
-   "published": "2026-08-24T12:28:56+00:00"
-  },
-  {
-   "title": "Scenes From the 2026 Beijing World Humanoid Robot Games",
-   "url": "https://biztoc.com/x/19f3845dcf17c793",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-24T12:21:07+00:00"
-  },
-  {
-   "title": "GENESIS EIR Cohort-3: Govt backs deeptech startups, apply by 3 Sept",
-   "url": "https://www.nationpress.com/business/genesis-eir-cohort-3-open-for-deeptech-startups",
-   "source": "Nationpress.com",
-   "category": "ai",
-   "published": "2026-08-24T12:20:08+00:00"
-  },
-  {
-   "title": "Advancing price-performance for developers with GPT‑5.6 in Kiro",
-   "url": "https://openai.com/index/gpt-5-6-in-kiro",
-   "source": "OpenAI",
-   "category": "ai",
-   "published": "2026-08-24T12:00:00+00:00"
-  },
-  {
-   "title": "Caristo's Technology to be Featured in Non-Contrast CT and Late-Breaking Stroke Prediction Data at ESC 2026",
-   "url": "https://www.prnewswire.com/news-releases/caristos-technology-to-be-featured-in-non-contrast-ct-and-late-breaking-stroke-prediction-data-at-esc-2026-302858251.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-24T12:00:00+00:00"
-  },
-  {
-   "title": "AIxC's RoboShare Secures New Short- and Long-Term Orders, Plans to Build North America's Largest and Most Diverse Robot-Sharing Platform",
-   "url": "https://www.prnewswire.com/news-releases/aixcs-roboshare-secures-new-short--and-long-term-orders-plans-to-build-north-americas-largest-and-most-diverse-robot-sharing-platform-302858090.html",
-   "source": "PRNewswire",
-   "category": "robotics",
-   "published": "2026-08-24T12:00:00+00:00"
-  },
-  {
-   "title": "Beyond Log Search: What We Learned Building a RAG-Based Incident Diagnosis System",
-   "url": "https://devops.com/beyond-log-search-what-we-learned-building-a-rag-based-incident-diagnosis-system/",
-   "source": "DevOps.com",
-   "category": "ai",
-   "published": "2026-08-24T11:58:02+00:00"
   }
  ]
 }
