@@ -1,13 +1,33 @@
 {
- "updated": "2026-12-22T18:00:53.117Z",
+ "updated": "2026-12-23T00:00:56.979Z",
  "items": [
+  {
+   "title": "MIT community members elected to the National Academy of Inventors for 2026",
+   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+   "source": "MIT News AI",
+   "category": "breakthroughs",
+   "published": "2026-12-22T20:15:00.000Z"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-22T19:00:00.000Z"
+  },
   {
    "title": "Bringing real-time security oversight to AI agents",
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "source": "Google DeepMind",
    "category": "ai",
-   "published": "2026-12-22T14:02:46.000Z",
-   "breakthrough": true
+   "published": "2026-12-22T14:02:46.000Z"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "category": "ai",
+   "published": "2026-12-22T12:00:00.000Z"
   },
   {
    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -17,11 +37,187 @@
    "published": "2026-12-22T10:00:00.000Z"
   },
   {
+   "title": "Deployment protocol and base model jointly determine residual risk in rule-based clinical LLM supervision",
+   "url": "https://www.nature.com/articles/s41598-026-71672-2",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI",
+   "url": "https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai",
+   "source": "Redhat.com",
+   "category": "compute",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Serverless vs. Dedicated vs. Self-Hosted LLM Inference: When Self-Hosting Actually Gets Cheaper",
+   "url": "https://www.digitalocean.com/community/tutorials/serverless-vs-dedicated-vs-self-hosted-llm-inference-cost",
+   "source": "Digitalocean.com",
+   "category": "compute",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Continuous Batching vs. Static Batching in LLM Inference",
+   "url": "https://www.digitalocean.com/community/conceptual-articles/continuous-batching-vs-static-batching-llm-inference",
+   "source": "Digitalocean.com",
+   "category": "compute",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "SimMOF: AI agent for automated MOF simulations",
+   "url": "https://www.nature.com/articles/s41467-026-80768-2.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Hybrid rule LLM and human review decision support for context aware loan risk evaluation",
+   "url": "https://www.nature.com/articles/s41598-026-77403-x.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "An emotion-aware autonomous edge-Ai irrigation framework (EAAEIF) for smart irrigation in precision agriculture",
+   "url": "https://www.nature.com/articles/s41598-026-78684-y.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Evidence-based certification of artificial intelligence in safety-critical systems",
+   "url": "https://www.nature.com/articles/s41598-026-83802-x.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "AI-enhanced lossless compression of medical images using adaptive wavelet transforms and neural entropy coding",
+   "url": "https://www.nature.com/articles/s41598-026-83810-x.pdf",
+   "source": "Nature.com",
+   "category": "health",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation",
+   "url": "https://www.nature.com/articles/s41467-026-80864-3.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Flexible sensitive PtSe2 photodetector array with GHz bandwidth and wide operational temperature range",
+   "url": "https://www.nature.com/articles/s41467-026-80742-y.pdf",
+   "source": "Nature.com",
+   "category": "compute",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing",
+   "url": "https://www.nature.com/articles/s41467-026-80856-3.pdf",
+   "source": "Nature.com",
+   "category": "compute",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Cellpose4: improved generalization for biological segmentation",
+   "url": "https://www.nature.com/articles/s41592-026-03283-8",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "EMSF-DETR: an efficient lightweight multi-scale spatial fusion method for underwater object detection",
+   "url": "https://www.nature.com/articles/s41598-026-82757-3.pdf",
+   "source": "Nature.com",
+   "category": "ai",
+   "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
    "title": "Opening an OpenAI Office in Canada",
    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "title": "Amazon’s New AI Agent, Instinct, Can Browse and Shop but Can’t Buy",
+   "url": "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
+   "source": "CNET",
+   "category": "ai",
+   "published": "2026-12-21T23:58:03.000Z"
+  },
+  {
+   "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+   "url": "https://github.com/lordamdal/davinci3d",
+   "source": "Github.com",
+   "category": "ai",
+   "published": "2026-12-21T23:49:54.000Z"
+  },
+  {
+   "title": "CIBC’s AI Engine Drives 130,000 New Accounts",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/",
+   "source": "pymnts.com",
+   "category": "ai",
+   "published": "2026-12-21T23:45:25.000Z"
+  },
+  {
+   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+   "source": "SiliconANGLE News",
+   "category": "ai",
+   "published": "2026-12-21T23:42:18.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "Machine learning model improves disease prediction",
+   "url": "https://www.nih.gov/our-science/nih-research-matters/machine-learning-model-improves-disease-prediction",
+   "source": "National Institutes of Health",
+   "category": "health",
+   "published": "2026-12-21T20:24:35.000Z"
+  },
+  {
+   "title": "Insights Powered by Diagnostics",
+   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "source": "Databricks.com",
+   "category": "ai",
+   "published": "2026-12-21T18:59:19.000Z"
+  },
+  {
+   "title": "AI for insurance underwriting, built on your own data",
+   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "source": "Databricks.com",
+   "category": "ai",
+   "published": "2026-12-21T18:00:00.000Z"
+  },
+  {
+   "title": "Your Raspberry Pi 5 can power this miniature robot dog",
+   "url": "https://www.howtogeek.com/your-raspberry-pi-5-can-power-this-miniature-robot-dog/",
+   "source": "How-To Geek",
+   "category": "robotics",
+   "published": "2026-12-21T16:53:07.000Z"
+  },
+  {
+   "title": "Kia’s electric vans are about to get even smarter",
+   "url": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
+   "source": "Electrek",
+   "category": "robotics",
+   "published": "2026-12-21T16:49:47.000Z"
+  },
+  {
+   "title": "AP begins exports of indigenous quantum hardware to US, EU",
+   "url": "https://www.thehindubusinessline.com/news/national/ap-begins-exports-of-indigenous-quantum-hardware-to-us-eu/article71841912.ece",
+   "source": "BusinessLine",
+   "category": "quantum",
+   "published": "2026-12-21T15:51:40.000Z"
+  },
+  {
+   "title": "India unveils first locally designed quantum chip",
+   "url": "https://rt-english.com/india/650410-india-first-quantum-chip/",
+   "source": "Rt-english.com",
+   "category": "quantum",
+   "published": "2026-12-21T14:31:33.000Z"
   },
   {
    "title": "Introducing OpenAI Voyager",
@@ -43,6 +239,27 @@
    "source": "OpenAI",
    "category": "ai",
    "published": "2026-12-21T05:44:00.000Z"
+  },
+  {
+   "title": "Investors Give Agility’s Humanoid Robots 2 Opposable Thumbs Up",
+   "url": "https://biztoc.com/x/892ac514178bfeb8",
+   "source": "Biztoc.com",
+   "category": "robotics",
+   "published": "2026-12-21T05:06:03.000Z"
+  },
+  {
+   "title": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
+   "url": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-21T02:05:00.000Z"
+  },
+  {
+   "title": "Samsung SDI targets humanoid robots with higher-power batteries",
+   "url": "https://www.digitimes.com/news/a20261217VL219/samsung-sdi-2027-samsung-manufacturing-capacity.html",
+   "source": "Digitimes",
+   "category": "robotics",
+   "published": "2026-12-21T01:41:22.000Z"
   },
   {
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -34784,223 +35001,6 @@
    "source": "Pypi.org",
    "category": "ai",
    "published": "2026-08-24T20:16:39+00:00"
-  },
-  {
-   "title": "Amazon pours hundreds of millions into fully automated delivery stations powered by AI and robotics",
-   "url": "https://cryptobriefing.com/amazon-automated-delivery-stations-ai-robotics/",
-   "source": "Crypto Briefing",
-   "category": "robotics",
-   "published": "2026-08-24T19:41:07+00:00"
-  },
-  {
-   "title": "tokentrap added to PyPI",
-   "url": "https://pypi.org/project/tokentrap/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T18:35:52+00:00"
-  },
-  {
-   "title": "Intel Unravels How It Optimized Wildcat Lake CPU & Platform Cost By Swapping Foveros With A Standard “UCIe” Multi-Chip Package",
-   "url": "https://wccftech.com/intel-how-it-optimized-wildcat-lake-cpu-platform-cost-swap-foveros-with-mcp-ucie/",
-   "source": "Wccftech",
-   "category": "compute",
-   "published": "2026-08-24T18:35:06+00:00"
-  },
-  {
-   "title": "scrapewright 0.8.0",
-   "url": "https://pypi.org/project/scrapewright/0.8.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T18:33:44+00:00"
-  },
-  {
-   "title": "ET World Leaders Forum: Software prowess puts India in a pole position for AI, says Nigel Vaz, CEO, Publicis Sapient",
-   "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/et-world-leaders-forum-software-prowess-puts-india-in-a-pole-position-for-ai-says-nigel-vaz-ceo-publicis-sapient/articleshow/133476378.cms",
-   "source": "The Times of India",
-   "category": "ai",
-   "published": "2026-08-24T18:25:02+00:00"
-  },
-  {
-   "title": "Show HN: Kern – container and resource runtime in a 1.5 MB binary, no daemon",
-   "url": "https://github.com/getkern/kern",
-   "source": "Github.com",
-   "category": "compute",
-   "published": "2026-08-24T18:24:59+00:00"
-  },
-  {
-   "title": "CME Group builds marketplace to hedge AI risks with GPU futures contracts",
-   "url": "https://cryptobriefing.com/cme-group-gpu-compute-futures-ai-risks/",
-   "source": "Crypto Briefing",
-   "category": "compute",
-   "published": "2026-08-24T18:19:35+00:00"
-  },
-  {
-   "title": "Goldman Sachs Safeguards Apprenticeship Culture in AI Era",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/goldman-sachs-safeguards-apprenticeship-culture-in-ai-era/",
-   "source": "pymnts.com",
-   "category": "ai",
-   "published": "2026-08-24T18:17:59+00:00"
-  },
-  {
-   "title": "simurg 1.0.0",
-   "url": "https://pypi.org/project/simurg/1.0.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T18:15:25+00:00"
-  },
-  {
-   "title": "nidra-agent-memory added to PyPI",
-   "url": "https://pypi.org/project/nidra-agent-memory/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T18:13:17+00:00"
-  },
-  {
-   "title": "(PR) Micron Opens State-of-the-Art Training Center in Boise, U.S.",
-   "url": "https://www.techpowerup.com/351899/micron-opens-state-of-the-art-training-center-in-boise-u-s",
-   "source": "Techpowerup.com",
-   "category": "compute",
-   "published": "2026-08-24T18:12:39+00:00"
-  },
-  {
-   "title": "Show HN: I built a lite LPU that can do inference on Karpathy's MicroGPT",
-   "url": "https://www.lpulite.com",
-   "source": "Lpulite.com",
-   "category": "compute",
-   "published": "2026-08-24T18:11:30+00:00"
-  },
-  {
-   "title": "ET World Leaders Forum: Agriculture, manufacturing, logistics & exports could offer major AI opportunities in India",
-   "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/et-world-leaders-forum-agriculture-manufacturing-logistics-exports-could-offer-major-ai-opportunities-in-india/articleshow/133475797.cms",
-   "source": "The Times of India",
-   "category": "ai",
-   "published": "2026-08-24T18:10:08+00:00"
-  },
-  {
-   "title": "This US company is repurposing old EV batteries in Nevada to power AI data centres. This could solve one of AI’s biggest problems",
-   "url": "https://economictimes.indiatimes.com/magazines/panache/this-us-company-is-repurposing-old-ev-batteries-in-nevada-to-power-ai-data-centres-this-could-solve-one-of-ais-biggest-problems/articleshow/133475316.cms",
-   "source": "The Times of India",
-   "category": "compute",
-   "published": "2026-08-24T18:08:16+00:00"
-  },
-  {
-   "title": "MetaRoCE: A New RDMA Transport Built for AI-Scale Ethernet",
-   "url": "https://engineering.fb.com/2026/08/24/networking-traffic/metaroce-rdma-transport-ai-ethernet/",
-   "source": "Fb.com",
-   "category": "compute",
-   "published": "2026-08-24T18:02:29+00:00"
-  },
-  {
-   "title": "Infineon to acquire Bengaluru-based C2i to boost AI data centre power business",
-   "url": "https://timesofindia.indiatimes.com/city/bengaluru/infineon-to-acquire-bengaluru-based-c2i-to-boost-ai-data-centre-power-business/articleshow/133475524.cms",
-   "source": "The Times of India",
-   "category": "compute",
-   "published": "2026-08-24T17:53:49+00:00"
-  },
-  {
-   "title": "How Databricks Uses AI to Accelerate Incident Investigation",
-   "url": "https://www.databricks.com/blog/how-databricks-uses-ai-accelerate-incident-investigation",
-   "source": "Databricks.com",
-   "category": "ai",
-   "published": "2026-08-24T16:52:18+00:00"
-  },
-  {
-   "title": "Mobile health apps for adverse event reporting set to transform patient safety monitoring by 2030",
-   "url": "https://noah-news.com/mobile-health-apps-for-adverse-event-reporting-set-to-transform-patient-safety-m/",
-   "source": "Noah-news.com",
-   "category": "health",
-   "published": "2026-08-24T16:49:35+00:00"
-  },
-  {
-   "title": "Scenes From the 2026 World Humanoid Robot Games",
-   "url": "https://www.theatlantic.com/photography/2026/08/scenes-2026-world-humanoid-robot-games/688388/",
-   "source": "The Atlantic",
-   "category": "robotics",
-   "published": "2026-08-24T16:19:41+00:00"
-  },
-  {
-   "title": "The Robots Beat Usain Bolt, Then Met Their Match: Beans",
-   "url": "https://gizmodo.com/world-humanoid-robot-games-beijing-bean-counting-records-2000802290",
-   "source": "Gizmodo.com",
-   "category": "robotics",
-   "published": "2026-08-24T16:10:43+00:00"
-  },
-  {
-   "title": "Brightn Launches Complete Mental Health Benefit for Employer Groups: AI-Powered Daily Support + Licensed Therapy Nationwide Through OpenLoop Health",
-   "url": "https://www.prnewswire.com/news-releases/brightn-launches-complete-mental-health-benefit-for-employer-groups-ai-powered-daily-support--licensed-therapy-nationwide-through-openloop-health-302858463.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-24T15:59:00+00:00"
-  },
-  {
-   "title": "Two Humanoid Robots Obliterate Usain Bolt’s 100M World Record, Then Crash Hard Into A Wall",
-   "url": "https://brobible.com/culture/article/humanoid-robots-usain-bolt-100m-world-record-crash/",
-   "source": "BroBible",
-   "category": "robotics",
-   "published": "2026-08-24T15:21:42+00:00"
-  },
-  {
-   "title": "XPENG Reports Q2 2026 Results: Gross Margin Reaches 20.7%, Overseas Market Drives 25% of H1 Revenue",
-   "url": "https://www.prnewswire.com/news-releases/xpeng-reports-q2-2026-results-gross-margin-reaches-20-7-overseas-market-drives-25-of-h1-revenue-302858419.html",
-   "source": "PRNewswire",
-   "category": "compute",
-   "published": "2026-08-24T15:17:00+00:00"
-  },
-  {
-   "title": "Chinese robot beats Usain Bolt's 100-meter sprint world record in humanoid bot games - CBS News",
-   "url": "https://slashdot.org/firehose.pl?op=view&amp;id=185130642",
-   "source": "Slashdot.org",
-   "category": "robotics",
-   "published": "2026-08-24T15:13:08+00:00"
-  },
-  {
-   "title": "Chinese Robots Smash Records At World Humanoid Robot Games",
-   "url": "https://www.ponoko.com/blog/ponoko/chinese-robots-smash-records-at-world-humanoid-robot-games/",
-   "source": "Ponoko.com",
-   "category": "robotics",
-   "published": "2026-08-24T15:01:52+00:00"
-  },
-  {
-   "title": "DeepCura Unveils the Electronic Health Workforce (EHW) -- the Step Beyond the EHR",
-   "url": "https://www.prnewswire.com/news-releases/deepcura-unveils-the-electronic-health-workforce-ehw--the-step-beyond-the-ehr-302858389.html",
-   "source": "PRNewswire",
-   "category": "health",
-   "published": "2026-08-24T14:41:00+00:00"
-  },
-  {
-   "title": "Exome-based cancer driver gene comprehensive testing can provide a genetic diagnosis for individuals with triple-negative breast cancer",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356762",
-   "source": "Plos.org",
-   "category": "health",
-   "published": "2026-08-24T14:00:00+00:00"
-  },
-  {
-   "title": "FPGA-based emulation framework for two-qubit quantum computation: Design, implementation, and validation",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356172",
-   "source": "Plos.org",
-   "category": "quantum",
-   "published": "2026-08-24T14:00:00+00:00"
-  },
-  {
-   "title": "mps-xtrap 2.6.0",
-   "url": "https://pypi.org/project/mps-xtrap/2.6.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T13:19:25+00:00"
-  },
-  {
-   "title": "Applied Materials (AMAT) Is Positioned to Capture More of the AI Chip Manufacturing Boom",
-   "url": "https://finance.yahoo.com/technology/ai/articles/applied-materials-amat-positioned-capture-125326878.html",
-   "source": "Yahoo Entertainment",
-   "category": "compute",
-   "published": "2026-08-24T12:53:26+00:00"
-  },
-  {
-   "title": "suijin added to PyPI",
-   "url": "https://pypi.org/project/suijin/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-24T12:53:12+00:00"
   }
  ]
 }
