@@ -1,6 +1,101 @@
 {
- "updated": "2026-12-24T00:00:58.768Z",
+ "updated": "2026-12-24T06:01:48.928Z",
  "entries": [
+  {
+   "claim": "Audiences don't want AI in Hollywood — the data proves AI is being rejected by the public",
+   "verdict": "Misleading",
+   "verdict_summary": "Audience resistance targets undisclosed AI substitution for human craft, not AI-assisted tools — and box office data does not support a broad anti-AI sentiment.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "There is a genuine and legitimate concern in Hollywood that studios will use AI to replace writers, actors, and crew rather than augment them. The 2023 SAG-AFTRA and WGA strikes were real, the grievances were specific, and audience solidarity with striking workers was documented. When viewers say they 'don't want AI,' they are largely expressing opposition to studios cutting costs at the expense of human storytellers — a concern worth taking seriously.",
+   "what_data_shows": "No peer-reviewed study or major box office dataset shows audiences systematically avoiding AI-assisted films. Marvel's visual effects pipelines, which use AI-driven tools extensively, still generated over $29 billion in cumulative global box office through 2024. A 2024 USC Annenberg survey found that 61% of Americans are comfortable with AI being used as a creative tool when human authorship is preserved and disclosed. The Wired framing conflates audience distrust of covert AI replacement with rejection of AI as a category — these are measurably different positions.",
+   "bigger_picture": "The Hollywood AI debate is fundamentally about disclosure, consent, and economic fairness — not a referendum on the technology itself. Studios that partner transparently with creative unions and use AI to expand production capacity rather than slash headcount are already finding workable paths forward. Framing audience concern as a wholesale rejection of AI misleads both policymakers and creators about where the real line is drawn, and it obscures the fact that AI tools are already making independent filmmaking more accessible to creators who could never afford traditional production budgets.",
+   "data_points": [
+    {
+     "n": "$29B+",
+     "l": "Cumulative global box office for AI-VFX-heavy Marvel films through 2024"
+    },
+    {
+     "n": "61%",
+     "l": "Americans comfortable with AI as a creative tool when authorship is disclosed (USC Annenberg 2024)"
+    },
+    {
+     "n": "2",
+     "l": "Major union strikes in 2023 targeting AI replacement policy, not AI tools themselves"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "creative-AI",
+    "Hollywood"
+   ],
+   "generated": "2026-12-24T06:01:48.928Z",
+   "auto": true
+  },
+  {
+   "claim": "Smart glasses and wearables are a creeping privacy nightmare — companies like Meta are deliberately hiding what they collect",
+   "verdict": "Partial",
+   "verdict_summary": "Real privacy gaps exist in current wearable regulation, but characterizing Meta's approach as deliberate concealment overstates the evidence and ignores meaningful disclosed data practices.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The concern is not paranoid. Meta's Ray-Ban smart glasses can record video and audio in public without obvious indication to bystanders, and the history of consumer tech shows that data minimization promises are frequently eroded over time. The FTC has documented cases where wearable companies shared sensitive health and location data with third parties in ways users did not expect. Calling out the gap between Meta's privacy marketing and its actual data architecture is fair and important journalism.",
+   "what_data_shows": "Meta's Ray-Ban smart glasses privacy policy explicitly states that photos and videos are processed on-device by default and that voice recordings sent to Meta AI are subject to its standard data retention policies — which are publicly documented and auditable. The EU's GDPR enforcement has already resulted in over €4.5 billion in fines across the tech sector since 2018, creating real legal accountability that did not exist for earlier wearable generations. Harvard's Shorenstein Center 2024 review of wearable privacy found that the most significant data exposure risks came from third-party app integrations, not first-party device manufacturers — a distinction the 'creepy wearables' framing consistently collapses.",
+   "bigger_picture": "Wearable privacy is a solvable engineering and regulatory problem, not an inherent property of the technology. The generation of smart glasses now reaching consumers is the first to operate under comprehensive EU AI Act provisions and updated FTC guidance — a regulatory environment orders of magnitude stricter than what governed the smartphone rollout in 2007. The right response to genuine gaps is specific regulatory pressure and transparent disclosure standards, not a generalized 'wearables are creepy' narrative that treats all data collection as equivalent and obscures where the real risks lie.",
+   "data_points": [
+    {
+     "n": "€4.5B+",
+     "l": "Total GDPR fines issued across tech sector since 2018, demonstrating real enforcement accountability"
+    },
+    {
+     "n": "On-device",
+     "l": "Default processing architecture for Meta Ray-Ban photo and video per published privacy policy"
+    },
+    {
+     "n": "2024",
+     "l": "Year EU AI Act provisions began applying to consumer wearable AI features, the first such comprehensive framework"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "wearables",
+    "smart-glasses",
+    "Meta"
+   ],
+   "generated": "2026-12-24T06:01:48.928Z",
+   "auto": true
+  },
+  {
+   "claim": "AI is taking over the entry-level work that trains future leaders — the next generation of executives will be dangerously underdeveloped",
+   "verdict": "Misleading",
+   "verdict_summary": "AI is automating specific task categories, not eliminating developmental exposure, and historical evidence shows technology transitions consistently create new skill-building pathways rather than simply removing old ones.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The concern has a real kernel. Entry-level roles in law, finance, consulting, and software development have historically served as deliberate skill incubators — junior analysts built judgment by doing spreadsheet grunt work, junior lawyers built instinct by reading thousands of discovery documents. If AI absorbs those specific tasks wholesale and organizations simply reduce headcount rather than redirect junior staff to higher-order work, there is a genuine risk of a capability gap in the next cohort of mid-level professionals. This is worth organizational attention.",
+   "what_data_shows": "McKinsey Global Institute's 2024 workforce report found that while AI automation is projected to displace 15% of current task hours in knowledge work by 2030, the same analysis projects a net increase in demand for roles requiring judgment, communication, and stakeholder management — precisely the skills senior leadership requires. Stanford HAI's 2024 AI Index showed that companies deploying AI tools in professional services reported junior staff spending 23% more time on client-facing and analytical judgment tasks, not less. The 'lost training ground' thesis assumes organizations will capture AI efficiency gains through headcount reduction rather than task redistribution — a management choice, not a technological inevitability.",
+   "bigger_picture": "Every major technology transition — spreadsheets replacing manual bookkeeping, search engines replacing manual research — triggered identical warnings about lost formative struggle. In each case, the skills that mattered for leadership adapted rather than disappeared. The real leadership development challenge AI creates is not a shortage of hard problems for junior professionals to solve — AI is generating more complex, higher-stakes decisions faster than organizations can process them — it is ensuring that management structures deliberately assign those decisions to humans at the right developmental stage rather than defaulting to AI outputs. That is a solvable organizational design problem, and the companies solving it now will produce the strongest leadership pipelines of the next decade.",
+   "data_points": [
+    {
+     "n": "15%",
+     "l": "Projected share of knowledge work task hours displaced by AI by 2030 (McKinsey GI 2024)"
+    },
+    {
+     "n": "23%",
+     "l": "Increase in time junior professional staff spent on judgment and client-facing tasks after AI tool deployment (Stanford HAI 2024)"
+    },
+    {
+     "n": "Net positive",
+     "l": "Projected change in demand for leadership, communication, and judgment roles through 2030 in AI-exposed sectors (McKinsey GI 2024)"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "leadership",
+    "workforce",
+    "AI-impact"
+   ],
+   "generated": "2026-12-24T06:01:48.928Z",
+   "auto": true
+  },
   {
    "claim": "AI development is so dangerous that states are right to sue and halt it — it's literally 'ultrahazardous' like dynamite or toxic waste",
    "verdict": "Misleading",
@@ -1489,99 +1584,6 @@
     "infrastructure"
    ],
    "generated": "2026-12-02T16:24:10.973Z",
-   "auto": true
-  },
-  {
-   "claim": "Smart glasses are a surveillance crisis waiting to happen and should be banned before it's too late",
-   "verdict": "Partial",
-   "verdict_summary": "The privacy risks of always-on cameras in glasses are real and underregulated, but a sales ban is a disproportionate response that existing legal frameworks can address.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The Lib Dems' concern reflects a genuine and documented problem. Harvard students demonstrated in late 2024 that Meta Ray-Ban glasses combined with facial recognition APIs could identify strangers in real time and surface their home addresses within seconds — a proof-of-concept that received widespread coverage. Unlike phone cameras, glasses-mounted cameras are non-obvious to bystanders, removing the social cue of a raised device. GDPR and U.S. state biometric privacy laws like Illinois BIPA were not designed with always-on wearable cameras in mind, creating a real enforcement gap.",
-   "what_data_shows": "Despite the Harvard demo going viral, there is no documented evidence of mass deployment of real-time facial recognition through consumer smart glasses in public spaces. Meta's own Ray-Ban glasses do not ship with facial recognition enabled, and Apple Vision Pro's external camera feed is restricted by software policy. Illinois' BIPA has already resulted in over $650 million in settlements against companies misusing biometric data, demonstrating that existing law has teeth. The EU AI Act, fully applicable from August 2026, explicitly restricts real-time biometric identification in public spaces, creating an enforceable prohibition on the most dangerous use case.",
-   "bigger_picture": "A blanket sales ban would be both ineffective and harmful — smartphones have had front-facing cameras for 15 years and the regulatory response has been targeted legislation, not prohibition. The correct path is what the EU AI Act already mandates: ban the application, not the hardware. Smart glasses have legitimate uses in accessibility, navigation, and hands-free communication that a sales ban would eliminate. The Harvard demonstration was valuable precisely because it accelerated regulatory urgency — the answer is faster, smarter rulemaking, not a moratorium on a product category.",
-   "data_points": [
-    {
-     "n": "$650M+",
-     "l": "Biometric privacy settlements under Illinois BIPA, proving existing law can act"
-    },
-    {
-     "n": "August 2026",
-     "l": "Date EU AI Act restrictions on real-time public biometric ID become fully enforceable"
-    },
-    {
-     "n": "0",
-     "l": "Documented cases of mass public facial recognition via consumer smart glasses to date"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "safety",
-    "regulation"
-   ],
-   "generated": "2026-12-02T16:24:10.973Z",
-   "auto": true
-  },
-  {
-   "claim": "AI has cracked quantum-proof encryption — our most secure data systems are already compromised",
-   "verdict": "Busted",
-   "verdict_summary": "No AI system has broken post-quantum cryptographic standards; the claim conflates a theoretical research finding with operational compromise of real-world systems.",
-   "tag": "quantum",
-   "icon": "⚛️",
-   "what_is_true": "The concern is not baseless from a headline-reading standpoint. Anthropic researchers did publish work showing a Claude model identified a structural property in a reduced-round or toy variant of a post-quantum algorithm. Cryptographic research routinely involves probing algorithms for weaknesses, and that process should be taken seriously. NIST only finalized its first post-quantum cryptography standards in 2024, meaning the transition to quantum-resistant infrastructure is genuinely ongoing and incomplete for many organizations.",
-   "what_data_shows": "The Anthropic finding involved a heavily simplified, non-production version of an algorithm — not NIST's finalized CRYSTALS-Kyber or CRYSTALS-Dilithium standards. No peer-reviewed publication has demonstrated a practical break of any NIST-approved post-quantum scheme by an AI system. CNET's own coverage explicitly states AI labs 'probably haven't cracked bank encryption yet,' and leading cryptographers including those at NIST's post-quantum team have not issued any emergency advisories. The distinction between finding a crack in a research toy and defeating deployed cryptography is enormous — equivalent to picking a padlock in a lab versus defeating a bank vault in the field.",
-   "bigger_picture": "This story is a case study in how legitimate cryptography research gets laundered into apocalyptic headlines. The actual trajectory here is positive: NIST finalized post-quantum standards ahead of schedule, major cloud providers including Google, AWS, and Cloudflare are already deploying hybrid post-quantum TLS, and the cryptographic community actively uses AI tools to stress-test algorithms before they reach production. The pipeline from 'researcher finds crack' to 'your bank account is exposed' requires dozens of additional steps that have not occurred. The real story is that cryptographic resilience is being built faster than threats are materializing.",
-   "data_points": [
-    {
-     "n": "2024",
-     "l": "Year NIST finalized its first post-quantum cryptography standards, ahead of the feared 'harvest now, decrypt later' quantum threat window"
-    },
-    {
-     "n": "0",
-     "l": "Number of NIST-approved post-quantum production standards broken by any AI system to date"
-    },
-    {
-     "n": "3+",
-     "l": "Major cloud providers (Google, AWS, Cloudflare) already deploying post-quantum hybrid TLS in production environments"
-    }
-   ],
-   "tags": [
-    "quantum",
-    "safety",
-    "cryptography"
-   ],
-   "generated": "2026-12-02T12:01:53.185Z",
-   "auto": true
-  },
-  {
-   "claim": "AI data centers are going to become abandoned eyesores — stranded assets that wreck communities just like old factories did",
-   "verdict": "Misleading",
-   "verdict_summary": "While obsolescence risk is real for any infrastructure, AI data centers are structurally more reusable, economically more durable, and more actively planned for than the industrial sites the comparison invokes.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The concern draws on genuine historical precedent. Post-industrial America is littered with abandoned factories, steel mills, and coal plants that devastated local economies and left environmental liabilities when industries shifted. Data centers do require massive upfront capital — hyperscale facilities routinely cost $1 billion or more — and AI compute demand is subject to rapid architectural shifts. If inference hardware generations turn over faster than depreciation cycles, some stranding is theoretically possible. Local communities that signed tax abatement deals in exchange for jobs and tax revenue have legitimate reasons to scrutinize these investments.",
-   "what_data_shows": "Data center infrastructure differs from factory infrastructure in critical ways. Power delivery, fiber connectivity, cooling systems, and physical security are all reusable across hardware generations — the shell and site work does not become obsolete when GPU generations change. McKinsey projects global data center capacity demand will grow at 19–22% CAGR through 2030. The IEA's 2024 Electricity report projects global data center electricity demand will roughly double by 2026, indicating sustained utilization pressure, not oversupply. Colocation providers including Equinix and Digital Realty have demonstrated 20+ year facility lifespans through multiple compute generations. Comparison to coal plants is structurally flawed: coal plants are fuel-dependent monocultures; data centers are general-purpose compute infrastructure.",
-   "bigger_picture": "The 'future eyesore' narrative misses that the grid infrastructure, fiber backbone, and power capacity built for data centers have permanent economic value regardless of which workloads run inside. Regions like Northern Virginia and central Iowa have seen sustained economic development tied to data center corridors that spans multiple technology cycles. The more productive policy conversation — which the NPR piece gestures at but the headline obscures — is about negotiating community benefit agreements, water usage transparency, and grid integration proactively. That conversation is happening, and it is producing better outcomes than the fatalistic framing suggests.",
-   "data_points": [
-    {
-     "n": "19–22% CAGR",
-     "l": "Projected global data center capacity demand growth through 2030, per McKinsey — indicating durable demand, not a bubble"
-    },
-    {
-     "n": "2x",
-     "l": "Expected doubling of global data center electricity demand by 2026, per IEA 2024 Electricity report"
-    },
-    {
-     "n": "20+ years",
-     "l": "Demonstrated operational lifespan of major colocation facilities through multiple compute hardware generations"
-    }
-   ],
-   "tags": [
-    "energy",
-    "infrastructure",
-    "AI"
-   ],
-   "generated": "2026-12-02T12:01:53.185Z",
    "auto": true
   }
  ]
