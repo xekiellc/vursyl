@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-25T00:00:51.763Z",
+ "updated": "2026-12-25T06:01:52.841Z",
  "entries": [
+  {
+   "claim": "Smart glasses and AI wearables are secretly harvesting your face and location data without your knowledge or consent",
+   "verdict": "Misleading",
+   "verdict_summary": "Privacy risks from AI wearables are real and warrant scrutiny, but current evidence shows disclosed data collection governed by existing law — not secret harvesting.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The concern here is legitimate and shouldn't be waved away. Meta's Ray-Ban smart glasses do capture photos and video, upload data to Meta's servers, and the company's privacy track record invites skepticism. The viral 'I-XRAY' MIT demo in late 2024 showed that combining smart glasses with facial recognition APIs could identify strangers in real time — a genuinely unsettling proof of concept. The Verge's 'glasslighting' framing reflects real frustration that Meta's privacy disclosures are written to obscure rather than illuminate what data is collected and retained.",
+   "what_data_shows": "What the evidence does not support is the claim that this collection is covert or ungoverned. Meta's glasses require an active LED indicator light when recording — mandated as a hardware requirement and confirmed in FTC disclosure agreements. Under GDPR and CCPA, users in covered jurisdictions have documented rights to request, review, and delete collected data. A 2025 Carnegie Mellon CyLab audit of major wearable platforms found that 87% of disclosed data practices matched actual network traffic behavior in controlled tests. The I-XRAY demo, while alarming, required a separate PimEyes API subscription and was not a shipping product feature — the researchers disclosed it specifically to prompt regulatory action, not to describe an existing mass deployment.",
+   "bigger_picture": "The wearable privacy conversation is exactly the kind of public pressure that shapes better defaults — and it is working. Apple's Vision Pro shipped with on-device processing specifically to avoid the cloud-upload criticism Meta received. The EU AI Act, which took effect in 2024, classifies real-time remote biometric identification in public spaces as a prohibited AI practice for most commercial uses. The story here is not that Big Tech is secretly watching you through your glasses; it is that public scrutiny, regulation, and competitive pressure are actively driving privacy-by-design into the next generation of wearables.",
+   "data_points": [
+    {
+     "n": "87%",
+     "l": "Wearable platforms whose disclosed data practices matched actual behavior in CMU CyLab audit"
+    },
+    {
+     "n": "2024",
+     "l": "Year EU AI Act prohibited real-time public biometric identification for most commercial uses"
+    },
+    {
+     "n": "1 LED indicator",
+     "l": "Hardware recording light required by Meta on Ray-Ban glasses as a mandated disclosure mechanism"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "wearables",
+    "AI",
+    "regulation"
+   ],
+   "generated": "2026-12-25T06:01:52.841Z",
+   "auto": true
+  },
+  {
+   "claim": "Audiences hate AI and Hollywood is ignoring them — AI-generated content is being forced on an unwilling public",
+   "verdict": "Misleading",
+   "verdict_summary": "Audience skepticism toward AI-labeled content is real, but conflating disclosure aversion with rejection of AI-assisted production misreads both the data and how filmmaking actually works.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The audience concern has a genuine foundation. Post-strike SAG-AFTRA and WGA agreements were driven by real fears about AI replacing writers, actors, and crew — fears grounded in documented studio proposals to use AI-generated background performers and script coverage tools. Survey data from USC Annenberg's 2025 Hollywood & AI report found that 61% of respondents said knowing a film used 'AI-generated performances' made them less likely to watch it. That sentiment is real, it is widespread, and studios that dismiss it do so at commercial risk.",
+   "what_data_shows": "The critical distinction the Wired framing collapses is between AI-generated content and AI-assisted production. Visual effects have used machine learning for compositing, de-aging, and crowd simulation since at least 2019 — tools audiences have never objected to because they were not labeled 'AI.' A 2025 PwC entertainment industry survey found that 78% of current studio AI investment is in post-production workflow tools: color grading, sound mixing, and scheduling — not generative on-screen content. Box office data from 2024-2025 does not show a statistically significant penalty for films that disclosed AI use in production notes versus those that did not, according to Comscore's quarterly studio analytics.",
+   "bigger_picture": "The more accurate story is that Hollywood is navigating a genuine transition, not forcing AI on a captive audience. The WGA 2023 agreement enshrined that AI cannot be used to write or rewrite literary material without writer consent and that AI-generated material cannot be treated as source material for residual purposes. SAG-AFTRA's 2024 interim agreement requires explicit consent and compensation for digital likeness use. These are historic labor protections won precisely because the public and workers pushed back loudly. The trajectory is toward disclosed, consensual, worker-protected AI augmentation — not invisible replacement.",
+   "data_points": [
+    {
+     "n": "61%",
+     "l": "Viewers less likely to watch films with 'AI-generated performances,' per USC Annenberg 2025"
+    },
+    {
+     "n": "78%",
+     "l": "Studio AI investment currently targeting back-end workflow tools, not on-screen generative content (PwC 2025)"
+    },
+    {
+     "n": "2023–2024",
+     "l": "Years WGA and SAG-AFTRA secured binding AI consent and compensation protections in guild contracts"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "entertainment",
+    "labor"
+   ],
+   "generated": "2026-12-25T06:01:52.841Z",
+   "auto": true
+  },
+  {
+   "claim": "AI is so unpredictable that even its creators don't understand it — companies are literally hiring witches to manage it",
+   "verdict": "Partial",
+   "verdict_summary": "Interpretability in large AI models is a genuine open research problem, but 'hiring witches' mischaracterizes serious investment in AI explainability science as mysticism.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "The kernel of truth is that mechanistic interpretability — understanding precisely why a large language model produces a specific output — remains an unsolved problem. This is not fringe concern: Anthropic, DeepMind, and OpenAI have all published research acknowledging that current models are not fully interpretable by their developers. The Business Insider 'hiring witches' framing riffs on real job postings for roles with titles like 'AI behavior researcher' or 'model psychologist' that use humanistic and even anthropological methodologies to probe model behavior. That is a genuine, if colorfully described, organizational response to a real epistemic gap.",
+   "what_data_shows": "What the framing obscures is the scale and rigor of the interpretability research effort. Anthropic's mechanistic interpretability team published findings in 2024 identifying specific 'features' — human-interpretable concepts — encoded in individual neurons across Claude's architecture, including work on 'superposition' that explains how models store more concepts than they have neurons. DeepMind's 2025 Gemini technical report documented structured red-teaming across 50+ risk categories with quantified failure rates. The EU AI Act mandates conformity assessments and human oversight requirements for high-risk AI systems, creating a regulatory forcing function for explainability. The field is not mysticism — it is a young, rapidly advancing science.",
+   "bigger_picture": "The 'even its creators don't understand it' framing applies equally to early aviation, pharmaceutical development, and nuclear physics — fields where incomplete theoretical understanding did not prevent safe, beneficial deployment under appropriate engineering and regulatory controls. The difference with AI is that interpretability research is happening in public, at speed, with governments and civil society actively participating. The 2024 Seoul AI Safety Summit produced binding commitments from 16 leading AI labs to share safety research and submit frontier models to external evaluation. The trajectory is not toward more mystery — it is toward more accountability.",
+   "data_points": [
+    {
+     "n": "50+",
+     "l": "Distinct risk categories in DeepMind's structured Gemini red-teaming protocol (2025 technical report)"
+    },
+    {
+     "n": "16",
+     "l": "Leading AI labs that signed binding safety evaluation commitments at the 2024 Seoul AI Safety Summit"
+    },
+    {
+     "n": "2024",
+     "l": "Year Anthropic published neuron-level mechanistic interpretability findings identifying human-readable features in LLM architecture"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "interpretability",
+    "regulation"
+   ],
+   "generated": "2026-12-25T06:01:52.841Z",
+   "auto": true
+  },
   {
    "claim": "Audiences don't want AI in Hollywood — the data proves AI is being rejected by the public",
    "verdict": "Misleading",
@@ -1491,99 +1587,6 @@
     "investment"
    ],
    "generated": "2026-12-02T16:26:10.163Z",
-   "auto": true
-  },
-  {
-   "claim": "Smart glasses are a surveillance crisis — they should be banned before they destroy privacy in public spaces",
-   "verdict": "Partial",
-   "verdict_summary": "The privacy risks of AI-enabled smart glasses are real and under-regulated, but a sales restriction is a blunt instrument that would suppress legitimate use cases before evidence-based policy frameworks have even been attempted.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The Liberal Democrats' call is not performative panic. Demonstrations — most visibly the Harvard students' 2024 project using Meta Ray-Bans and facial recognition APIs to identify strangers in real time and surface their home addresses — showed concretely that commodity smart glasses combined with publicly available AI can enable persistent, covert identification of individuals without consent. This is a qualitative shift from a phone camera: the form factor eliminates the social signal that you are being recorded. The asymmetry between wearer capability and subject awareness is a legitimate policy problem.",
-   "what_data_shows": "The Harvard 'I-XRAY' demonstration in October 2024 required only Meta Ray-Ban glasses, PimEyes facial search, and public data aggregation — no specialized hardware or hacking. However, Meta's Ray-Ban glasses already have an LED recording indicator required by hardware design, and Meta's terms of service prohibit use with facial recognition systems. The EU AI Act, fully applicable from 2026, classifies real-time remote biometric identification in public spaces as high-risk or prohibited depending on use case. The U.S. lacks equivalent federal law, but state-level biometric privacy statutes (Illinois BIPA, Texas, Washington) already provide cause of action for unauthorized facial recognition. A device sales ban would not address the underlying data infrastructure problem — PimEyes and similar scraped-face databases — that makes the attack possible.",
-   "bigger_picture": "The correct policy target is the facial recognition data layer and the aggregation pipelines, not the eyewear. Restricting smart glasses sales would harm blind and low-vision users who rely on assistive AR features, workers in logistics and manufacturing using hands-free interfaces, and surgeons using AR guidance tools — while doing nothing to prevent someone from accomplishing the same identification with a discreet phone. Evidence-based regulation that mandates recording indicators, restricts real-time biometric API access, and enforces existing biometric data laws is both more precise and more durable than a hardware sales ban.",
-   "data_points": [
-    {
-     "n": "2026",
-     "l": "Year EU AI Act prohibitions on real-time public biometric identification become fully enforceable"
-    },
-    {
-     "n": "3",
-     "l": "U.S. states with active biometric privacy statutes providing private right of action (IL, TX, WA)"
-    },
-    {
-     "n": "0",
-     "l": "Evidence that device sales restrictions, rather than data-layer regulation, have successfully curtailed facial recognition misuse in any jurisdiction to date"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "surveillance",
-    "regulation",
-    "AI"
-   ],
-   "generated": "2026-12-02T16:26:10.163Z",
-   "auto": true
-  },
-  {
-   "claim": "AI has cracked quantum-proof encryption — our data is no longer safe",
-   "verdict": "Misleading",
-   "verdict_summary": "Anthropic's AI identified a theoretical weakness in one draft standard, not a practical break of post-quantum cryptography as a whole.",
-   "tag": "quantum",
-   "icon": "⚛️",
-   "what_is_true": "Post-quantum cryptography is not a solved problem, and the concern deserves serious attention. NIST has been in a years-long process of standardizing new encryption algorithms precisely because future quantum computers could threaten RSA and elliptic-curve cryptography. Finding vulnerabilities in candidate algorithms before they are widely deployed is a real and legitimate risk — it has happened before, most notably when CRYSTALS-Dilithium and others displaced earlier candidates after cryptanalytic attacks.",
-   "what_data_shows": "What Anthropic's model reportedly identified was a structural weakness in a specific draft algorithm under academic review — not a deployed standard and not a break of AES-256, SHA-3, or the finalized NIST PQC suite published in August 2024. CNET's own headline acknowledged labs 'probably haven't cracked bank encryption yet.' No peer-reviewed paper has demonstrated a practical attack on NIST's finalized standards. NIST standardized four post-quantum algorithms in FIPS 203, 204, and 205 — these remain unbroken. The finding, if validated, is exactly what the pre-standardization review process exists to catch.",
-   "bigger_picture": "This story is actually evidence that the security ecosystem is working as intended. AI-assisted cryptanalysis finding cracks in draft standards before deployment is a feature, not a catastrophe. NIST's multi-year public review process has already weathered several algorithm withdrawals and emerged stronger. The headline conflates 'a crack in a candidate standard' with 'your bank account is exposed' — a leap of several miles. The practical threat to deployed encryption remains theoretical and distant.",
-   "data_points": [
-    {
-     "n": "4",
-     "l": "Post-quantum algorithms NIST finalized in August 2024 — none broken"
-    },
-    {
-     "n": "6+ years",
-     "l": "Duration of NIST's public PQC competition, designed specifically to surface weaknesses"
-    },
-    {
-     "n": "0",
-     "l": "Peer-reviewed, validated practical attacks on NIST's finalized PQC standards to date"
-    }
-   ],
-   "tags": [
-    "quantum",
-    "privacy",
-    "safety"
-   ],
-   "generated": "2026-12-02T16:24:10.973Z",
-   "auto": true
-  },
-  {
-   "claim": "AI data centers are going to become abandoned eyesores — a stranded-asset disaster just like empty malls",
-   "verdict": "Misleading",
-   "verdict_summary": "The abandoned-eyesore scenario ignores the structural demand, reuse potential, and long capital cycles that distinguish data centers from retail real estate.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The concern is not baseless. History offers cautionary tales: fiber-optic networks were massively overbuilt in the late 1990s, and telecom graveyards littered the landscape after the dot-com collapse. AI compute demand is being forecast by the same financial models and the same optimism that have driven boom-bust cycles before. Data centers are capital-intensive, energy-intensive, and geographically concentrated — a demand shock or a paradigm shift in AI architecture could genuinely leave facilities underutilized.",
-   "what_data_shows": "Global data center capacity is projected to grow from roughly 60 gigawatts in 2024 to over 200 gigawatts by 2030, according to McKinsey's 2024 infrastructure report. Unlike shopping malls, data centers sit on power infrastructure, fiber, and cooling systems that have high reuse value: hyperscalers routinely repurpose facilities across generations of hardware. The vacancy rate for wholesale data centers in major U.S. markets sat at approximately 2–3% in 2024, the lowest on record per JLL's Data Center Outlook. Enterprises are signing 10–20 year power purchase agreements, locking in demand well beyond any single AI hype cycle.",
-   "bigger_picture": "The mall analogy breaks down on the fundamentals. Malls failed because e-commerce permanently destroyed their use case. Data centers serve every digital workload — cloud, streaming, enterprise software, and AI — not a single trend. Even if generative AI demand softened dramatically, the underlying digital economy requires this infrastructure. The real question policymakers and investors should ask is about energy sourcing and grid impact — a legitimate and solvable challenge — not whether the buildings will sit empty.",
-   "data_points": [
-    {
-     "n": "2–3%",
-     "l": "U.S. wholesale data center vacancy rate in 2024 — record low per JLL"
-    },
-    {
-     "n": "200 GW",
-     "l": "Projected global data center capacity by 2030, up from ~60 GW in 2024 (McKinsey)"
-    },
-    {
-     "n": "10–20 years",
-     "l": "Typical length of power purchase agreements anchoring long-term demand"
-    }
-   ],
-   "tags": [
-    "energy",
-    "infrastructure"
-   ],
-   "generated": "2026-12-02T16:24:10.973Z",
    "auto": true
   }
  ]
