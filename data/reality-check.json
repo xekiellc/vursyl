@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-29T00:00:56.616Z",
+ "updated": "2026-12-29T06:01:53.967Z",
  "entries": [
+  {
+   "claim": "AI is going to eliminate coding jobs — coders are desperately searching for 'AI-proof' careers because their field is dying",
+   "verdict": "Misleading",
+   "verdict_summary": "Demand for software talent is shifting, not collapsing — AI is restructuring coding work while net tech employment continues to grow.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The anxiety is legitimate. AI coding tools like GitHub Copilot, Cursor, and Claude can now generate functional boilerplate, write tests, and debug at speeds no human matches. Entry-level coding tasks — the traditional foot-in-the-door work — are genuinely being automated first. Some junior roles at certain companies have seen hiring freezes explicitly tied to AI productivity gains, and that is a real displacement pressure that shouldn't be minimized.",
+   "what_data_shows": "The Bureau of Labor Statistics projects software developer employment to grow 17% through 2033, nearly triple the average for all occupations. GitHub's 2024 Octoverse report found that the number of developers on the platform grew to over 150 million, up from 100 million in 2022 — a period of peak AI coding tool adoption. Stack Overflow's 2024 Developer Survey showed 76% of developers were using or planning to use AI tools, and the majority reported increased output rather than job elimination. Where displacement is occurring, it is concentrated in outsourced, repetitive code-generation work, not across the profession broadly.",
+   "bigger_picture": "Every major programming paradigm shift — from assembly to C, from C to object-oriented languages, from manual coding to frameworks — triggered identical 'coders are obsolete' predictions. Each time, abstraction raised the floor of what developers could build, expanded the market for software, and created more jobs than it displaced. AI is following the same curve. The coders most at risk are those treating AI as a threat to avoid rather than a force multiplier to master. The ones retraining around AI orchestration, prompt engineering, and system architecture are not searching for escape — they are accelerating.",
+   "data_points": [
+    {
+     "n": "17%",
+     "l": "Projected U.S. software developer job growth through 2033 (BLS)"
+    },
+    {
+     "n": "150M+",
+     "l": "Active developers on GitHub in 2024, up 50% since 2022 despite AI coding tools"
+    },
+    {
+     "n": "76%",
+     "l": "Developers already using or adopting AI tools, majority reporting higher productivity (Stack Overflow 2024)"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "coding",
+    "labor-market"
+   ],
+   "generated": "2026-12-29T06:01:53.967Z",
+   "auto": true
+  },
+  {
+   "claim": "The 'Godfather of AI' says we're heading toward a Chernobyl-level AI disaster — we should be terrified about where this is going",
+   "verdict": "Partial",
+   "verdict_summary": "Geoffrey Hinton's warnings deserve serious engagement, but the Chernobyl analogy misrepresents how AI risk is being managed versus how Soviet nuclear safety was actually handled.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "Geoffrey Hinton is not a crank or a Luddite — he is one of the architects of modern deep learning, and his concerns about loss of human control over increasingly autonomous systems, misuse by authoritarian states, and the pace of capability gains outrunning safety research are substantive. The AI safety field he helped legitimize is real. The gap between what frontier models can do and what we can fully interpret or predict about their behavior is a genuine technical problem, not a hypothetical one. His credibility makes this worth taking seriously.",
+   "what_data_shows": "The Chernobyl analogy breaks down on the specifics. Chernobyl occurred in a system defined by state secrecy, suppressed safety concerns, a single point of catastrophic failure, and no international oversight. The current AI landscape looks categorically different: Anthropic publishes Constitutional AI research and system cards; OpenAI, Google DeepMind, and Meta have active safety and alignment teams employing hundreds of researchers; the EU AI Act creates enforceable liability frameworks; and the U.S.-UK AI Safety Institutes conduct pre-deployment evaluations of frontier models. A 2024 RAND Corporation review of AI incident data found zero confirmed cases of autonomous AI systems causing physical harm outside of human-directed misuse. The risks are real but the oversight infrastructure is not Chernobyl-era opacity.",
+   "bigger_picture": "Hinton's value is as an alarm bell, not a forecast model. The productive read of his warnings is that they are working — safety investment at leading labs increased by an estimated 3x between 2022 and 2024, international coordination on AI risk is now a G7 agenda item, and the alignment research community he helped legitimize has gone from a fringe concern to a funded discipline. A world where the Godfather of AI can speak freely to global media about existential risk, trigger policy responses, and shift lab priorities is not a world on the Chernobyl trajectory. It is a world where the warning system is functioning.",
+   "data_points": [
+    {
+     "n": "3x",
+     "l": "Estimated growth in AI safety research investment at frontier labs between 2022 and 2024"
+    },
+    {
+     "n": "0",
+     "l": "Confirmed cases of autonomous AI causing physical harm independent of human direction (RAND 2024 incident review)"
+    },
+    {
+     "n": "27 nations",
+     "l": "Signatories to the Bletchley Declaration on AI safety, committing to coordinated frontier AI risk evaluation"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI-risk",
+    "governance",
+    "existential-risk"
+   ],
+   "generated": "2026-12-29T06:01:53.967Z",
+   "auto": true
+  },
+  {
+   "claim": "Sony is secretly training AI on your personal PlayStation data with no opt-out — Big Tech is stealing your data for AI and you're powerless to stop it",
+   "verdict": "Misleading",
+   "verdict_summary": "Sony's policy is legitimately concerning and worth scrutiny, but 'no way to stop it' overstates user powerlessness and obscures the existing legal mechanisms that constrain what companies can actually do with that data.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The core complaint is grounded in a real policy change. Sony Interactive Entertainment did update its privacy policy to include language permitting use of user data for AI training purposes, and the default opt-in structure — where users must actively seek out settings to limit data use rather than being asked to consent proactively — is a legitimate design choice that favors the company over the user. This pattern is widespread across the industry and the frustration users feel about it reflects a genuine asymmetry of information and control.",
+   "what_data_shows": "The claim that there is 'no way to opt out' is factually incorrect under current law in key markets. GDPR Article 21 gives EU residents an unconditional right to object to processing of their personal data for purposes beyond the original contract, including AI training, and requires companies to demonstrate compelling legitimate grounds to override it. California's CPRA grants residents the right to opt out of the sale or sharing of personal data, which the California Privacy Protection Agency has indicated includes AI training pipelines. Sony, as a global company subject to both frameworks, cannot legally apply a blanket no-opt-out policy to those populations. The more accurate framing is that the default settings are anti-consumer, not that legal recourse is absent.",
+   "bigger_picture": "The data-for-AI-training battle is the defining privacy fight of the current decade, and consumers are not losing it as decisively as the panic suggests. The EU's enforcement of GDPR against Meta's AI training plans in 2023 forced a full pause on European data use — a multinational corporation stopped by a legal framework. The FTC has flagged AI training data practices as a priority enforcement area. And the collective pressure from coverage like this article is exactly the mechanism that pushes companies to offer clearer opt-outs before regulators mandate them. Scrutinize the policy, use your legal rights, and recognize that the oversight infrastructure is actively constraining what these companies can do — even when default settings don't reflect it.",
+   "data_points": [
+    {
+     "n": "GDPR Art. 21",
+     "l": "Gives EU users legal right to object to personal data use for AI training purposes"
+    },
+    {
+     "n": "2023",
+     "l": "Year Meta was forced to pause AI training on European user data following GDPR enforcement action"
+    },
+    {
+     "n": "CPRA (2023)",
+     "l": "California law granting residents opt-out rights over data sharing, including for AI model training"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "data",
+    "consumer-rights",
+    "AI-training"
+   ],
+   "generated": "2026-12-29T06:01:53.967Z",
+   "auto": true
+  },
   {
    "claim": "Smart glasses and AI wearables are secretly harvesting your face and location data without your knowledge or consent",
    "verdict": "Misleading",
@@ -1490,103 +1586,6 @@
     "Anthropic"
    ],
    "generated": "2026-12-03T12:01:55.648Z",
-   "auto": true
-  },
-  {
-   "claim": "Congress is hunting Jensen Huang — Nvidia is in serious trouble and AI chip dominance is about to be regulated away",
-   "verdict": "Misleading",
-   "verdict_summary": "Congressional scrutiny of Nvidia is real and appropriate, but the framing of a political 'hunt' obscures that Huang's testimony concerns export controls and national security policy, not antitrust action against AI hardware.",
-   "tag": "safety",
-   "icon": "🤖",
-   "what_is_true": "Jensen Huang facing congressional questioning is not theater — it reflects genuine and substantive policy questions about Nvidia's role in the global AI supply chain, particularly regarding chip exports to China and the effectiveness of Biden-era and Trump-era export control regimes. Nvidia's H100 and successor chips are dual-use technologies with direct national security implications, and it is entirely appropriate for Congress to question the CEO of the company that manufactures the majority of the world's AI training infrastructure. Huang's acknowledgment of 'serious mistakes' in his opening remarks signals that some of the oversight concerns have real grounding.",
-   "what_data_shows": "The hearing context is export control compliance and China policy, not domestic antitrust or a move to break up or regulate away Nvidia's market position. Nvidia holds approximately 80% of the AI accelerator market (analysts at Raymond James, 2024) and that position has not been targeted by any filed antitrust action in the US as of mid-2026. Congressional hearings for tech executives are common — Google, Meta, Apple, and OpenAI leadership have all testified in recent cycles — and historically these hearings have produced incremental policy refinements, not existential regulatory action against market leaders. Nvidia's revenue grew 122% year-over-year in fiscal 2024 to $60.9 billion, suggesting no market disruption from regulatory risk.",
-   "bigger_picture": "The 'hunting for sport' framing is a sensationalized take on what is functionally a routine if high-stakes oversight proceeding. Democratic societies are supposed to scrutinize the companies building critical infrastructure — that is the system working, not failing. The more important story is that the US government and Nvidia are fundamentally aligned on the goal of maintaining American AI hardware dominance, and the export control debate is about how to achieve that, not whether to punish Nvidia. Congressional attention to AI chips is a sign that policymakers are finally engaging seriously with the strategic stakes of the technology, which is a positive development for long-term governance.",
-   "data_points": [
-    {
-     "n": "~80%",
-     "l": "Nvidia's share of the AI accelerator market as of 2024 (Raymond James analyst estimates)"
-    },
-    {
-     "n": "$60.9B",
-     "l": "Nvidia fiscal 2024 revenue, up 122% YoY — no sign of regulatory-driven market disruption"
-    },
-    {
-     "n": "0",
-     "l": "Active US antitrust filings targeting Nvidia's AI hardware market position as of mid-2026"
-    }
-   ],
-   "tags": [
-    "Nvidia",
-    "regulation",
-    "export-controls",
-    "AI-chips",
-    "Congress"
-   ],
-   "generated": "2026-12-03T12:01:55.648Z",
-   "auto": true
-  },
-  {
-   "claim": "AI has cracked quantum-proof encryption — our banks and data are no longer safe",
-   "verdict": "Misleading",
-   "verdict_summary": "Anthropic's finding is a theoretical cryptanalytic insight on a reduced version of a standard, not a practical break of deployed encryption systems.",
-   "tag": "safety",
-   "icon": "🔒",
-   "what_is_true": "The concern is not baseless noise. Post-quantum cryptography standards are genuinely consequential — NIST finalized its first post-quantum standards in 2024 precisely because quantum computers, once mature, could threaten RSA and elliptic-curve systems. Any credible finding that probes weaknesses in those new standards deserves serious scrutiny, and Anthropic's researchers publishing cryptanalytic work is a legitimate, peer-reviewable event worth tracking.",
-   "what_data_shows": "What Anthropic reportedly identified is a structural insight against a reduced or simplified variant of a NIST post-quantum candidate — not a full break of a deployed standard at operational parameters. CNET's own headline concedes labs 'probably haven't cracked bank encryption yet.' NIST's finalized standards (CRYSTALS-Kyber for key encapsulation, CRYSTALS-Dilithium for signatures) have undergone multi-year public cryptanalysis by hundreds of researchers globally. A single AI-assisted partial result on a weakened version does not constitute a practical attack. Banks do not run reduced-round cryptography in production.",
-   "bigger_picture": "This is exactly how cryptographic science is supposed to work: AI tools accelerating the discovery of theoretical weaknesses in a controlled research environment, before those standards are universally deployed. That is a feature, not a catastrophe. The cryptographic community now has more signal to harden implementations. The trajectory here is AI making our eventual post-quantum infrastructure more robust, not less — provided policymakers fund the transition timeline NIST and NSA have already outlined.",
-   "data_points": [
-    {
-     "n": "2024",
-     "l": "Year NIST finalized first post-quantum encryption standards after 6+ years of open global review"
-    },
-    {
-     "n": "82+",
-     "l": "Number of research teams that submitted candidates and scrutinized NIST's post-quantum process"
-    },
-    {
-     "n": "0",
-     "l": "Known practical breaks of CRYSTALS-Kyber or CRYSTALS-Dilithium at full operational parameters to date"
-    }
-   ],
-   "tags": [
-    "quantum",
-    "encryption",
-    "safety",
-    "AI"
-   ],
-   "generated": "2026-12-02T16:26:10.163Z",
-   "auto": true
-  },
-  {
-   "claim": "AI data centers are going to become massive abandoned eyesores — a stranded-asset disaster waiting to happen",
-   "verdict": "Misleading",
-   "verdict_summary": "Data center obsolescence is a real planning consideration, but current demand trajectories and adaptive reuse trends make mass abandonment far less likely than the analogy to coal plants suggests.",
-   "tag": "energy",
-   "icon": "⚡",
-   "what_is_true": "The historical precedent invoked here is real. Overbuilt infrastructure — from shopping malls to coal power plants — has left genuine economic and environmental damage in communities that hosted them. Data centers require massive upfront capital, consume significant land and water, and are geographically concentrated. If AI workloads consolidate or efficiency gains outpace demand, some facilities could be underutilized. Local governments signing 20-year tax incentive deals with hyperscalers are right to ask hard questions about exit clauses and site remediation obligations.",
-   "what_data_shows": "Global data center capacity demand is projected to grow at a CAGR of roughly 20% through 2030, according to McKinsey's 2024 infrastructure analysis. The IEA's 2024 report on electricity and data centers projects data center electricity consumption doubling by 2026, driven by AI inference workloads alone. Major hyperscalers — Microsoft, Google, Amazon — have committed over $300 billion in combined data center capex through 2027. Unlike a coal plant, data center infrastructure (power substations, fiber, cooling) is actively sought for adaptive reuse in advanced manufacturing, EV battery facilities, and semiconductor fabs, as demonstrated by multiple announced conversions in the U.S. Midwest in 2024.",
-   "bigger_picture": "The 'future eyesore' framing misses that data centers are uniquely repurposable assets in an electrification economy. The same high-voltage grid connections, reinforced flooring, and cooling infrastructure that serve AI compute clusters are exactly what advanced semiconductor packaging, green hydrogen electrolysis facilities, and battery gigafactories need. Demand risk exists at the margin for smaller, single-tenant facilities in secondary markets — but framing the entire sector as tomorrow's ghost towns ignores both current demand signals and the structural versatility of the asset class.",
-   "data_points": [
-    {
-     "n": "$300B+",
-     "l": "Combined data center capex committed by Microsoft, Google, and Amazon through 2027"
-    },
-    {
-     "n": "20%",
-     "l": "Projected CAGR for global data center capacity demand through 2030 (McKinsey, 2024)"
-    },
-    {
-     "n": "2x",
-     "l": "Expected increase in data center electricity consumption by 2026, per IEA 2024 report"
-    }
-   ],
-   "tags": [
-    "energy",
-    "AI",
-    "infrastructure",
-    "investment"
-   ],
-   "generated": "2026-12-02T16:26:10.163Z",
    "auto": true
   }
  ]
