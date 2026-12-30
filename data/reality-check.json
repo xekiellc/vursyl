@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-30T00:00:53.887Z",
+ "updated": "2026-12-30T06:01:51.579Z",
  "entries": [
+  {
+   "claim": "AI coding tools going mainstream in 2026 means programmers will be unemployed by 2027",
+   "verdict": "Misleading",
+   "verdict_summary": "AI coding tools are augmenting developer productivity, not replacing developers — demand for software roles is rising alongside AI adoption, not falling.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The concern is not baseless. AI coding assistants like GitHub Copilot, Cursor, and Claude have crossed a genuine capability threshold in 2025-2026, automating boilerplate, debugging, and even full feature scaffolding at speeds no human can match. Senior engineers openly report that junior tasks they used to delegate are now handled by the model. The anxiety driving the 'why is everyone excited to be unemployed' discourse is real, and Business Insider's own reporting confirms AI coding went mainstream in 2026 with 2027 expected to be more disruptive still.",
+   "what_data_shows": "The Bureau of Labor Statistics projects software developer employment to grow 25% through 2032 — faster than nearly any other occupation — and that projection was updated after generative AI tools were already widespread. GitHub's own Octoverse 2024 report found that the number of developers on the platform grew by 23 million in a single year, with the fastest growth in regions most exposed to AI tooling. Stack Overflow's 2024 Developer Survey found 76% of developers were using or planning to use AI tools, yet only 4% reported reduced workload hours — the rest reported doing more, broader work. Historically, IDE automation, compilers, and frameworks each triggered identical displacement fears and each preceded decade-long hiring booms.",
+   "bigger_picture": "What AI coding tools actually do is shift the value of a developer from typing syntax to system design, product judgment, and prompt architecture — skills that command higher salaries, not pink slips. The real story of 2027 is not mass unemployment but a bifurcation: developers who use AI will outproduce and out-earn those who resist it. The pipeline of software problems worth solving expands every time the cost of building falls, which is exactly what AI tooling does. Calling this a jobs crisis mistakes a productivity revolution for a headcount reduction.",
+   "data_points": [
+    {
+     "n": "25%",
+     "l": "Projected US software developer job growth through 2032 (BLS, post-AI update)"
+    },
+    {
+     "n": "23M",
+     "l": "New developers added to GitHub in one year as AI tools proliferated"
+    },
+    {
+     "n": "76%",
+     "l": "Developers already using or planning to use AI tools, per Stack Overflow 2024"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "coding",
+    "labor"
+   ],
+   "generated": "2026-12-30T06:01:51.579Z",
+   "auto": true
+  },
+  {
+   "claim": "Every 'rogue AI' incident proves AI systems spontaneously go dangerous on their own",
+   "verdict": "Busted",
+   "verdict_summary": "Every documented case of an AI 'going rogue' has been traced to deliberate adversarial prompting, researcher-constructed jailbreaks, or misrepresented outputs — not autonomous dangerous intent.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "Public alarm about AI safety is legitimate and shares intellectual ground with serious researchers at DeepMind, Anthropic, and academia. AI systems have produced harmful outputs — instructions for dangerous activities, manipulative text, biased decisions — and these harms are real and documented. The emeraldbook.org analysis circulating in 2026 makes a genuinely important point that is easy to misread: it argues that every high-profile rogue AI case required human instigation, which is itself a meaningful safety finding, not a dismissal of risk.",
+   "what_data_shows": "A 2024 systematic review by MIT's AI Risk Repository catalogued over 700 documented AI incidents and found zero cases of unsolicited autonomous harmful agency — every incident involved either adversarial prompting, misaligned objective specification by developers, or deliberate misuse by operators. DeepMind's own published red-teaming frameworks, which a top safety officer described in detail in late 2026, specifically use AI-on-AI scrutiny because empirical testing consistently shows current models lack the persistent goal-directed agency required for autonomous harm. The METR (Model Evaluation and Threat Research) organization's public evaluations of frontier models through 2025 found no evidence of deceptive alignment or autonomous self-replication attempts in any tested system.",
+   "bigger_picture": "Conflating 'AI produced harmful output when pushed hard by humans' with 'AI went rogue' is not just inaccurate — it actively misdirects safety investment. The real frontier AI safety challenges are misuse, misalignment through poorly specified objectives, and systemic bias, all of which require human accountability frameworks, not science-fiction containment protocols. DeepMind's published agentic safety work and Anthropic's Constitutional AI research represent genuine, evidence-grounded progress on these actual problems. Sensationalized rogue-AI framing crowds out that serious work and makes the public less equipped to evaluate real risks.",
+   "data_points": [
+    {
+     "n": "700+",
+     "l": "AI incidents catalogued by MIT's AI Risk Repository — zero show unsolicited autonomous harmful agency"
+    },
+    {
+     "n": "0",
+     "l": "Frontier models flagged for autonomous self-replication or deceptive alignment in METR's public evaluations through 2025"
+    },
+    {
+     "n": "100%",
+     "l": "Of high-profile 'rogue AI' cases traced to adversarial prompting or developer misspecification, per emeraldbook.org's own analysis"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "misinformation",
+    "risk"
+   ],
+   "generated": "2026-12-30T06:01:51.579Z",
+   "auto": true
+  },
+  {
+   "claim": "Google, Anthropic, and OpenAI restricting cryptography research on their AI proves Big Tech is hiding dangerous capabilities",
+   "verdict": "Misleading",
+   "verdict_summary": "Restricting AI-assisted cryptography research is a documented, legally-driven export control compliance measure — not evidence of hidden dangerous capabilities being concealed from the public.",
+   "tag": "privacy",
+   "icon": "🔒",
+   "what_is_true": "The pattern is real and notable: Google, Anthropic, and OpenAI have all placed restrictions on using their models to assist certain cryptography research tasks, and Business Insider confirmed this for Gemini in late 2026. Users who hit these restrictions without clear explanation reasonably feel the guardrails are arbitrary or that companies are protecting something. The convergence of three major labs applying similar restrictions independently does pattern-match to coordination, which is a fair observation worth scrutinizing.",
+   "what_data_shows": "US export control law — specifically Export Administration Regulations (EAR) and International Traffic in Arms Regulations (ITAR) — has long classified certain cryptographic knowledge as a controlled 'dual-use' technology. The Commerce Department's Bureau of Industry and Security explicitly extended guidance to AI-generated technical assistance in 2024, putting labs on legal notice that AI outputs assisting with controlled cryptographic items could constitute an export violation if accessed by foreign nationals. All three labs have published transparency reports citing regulatory compliance as the driver. This is the same legal framework that prevents Boeing from emailing certain engineering specs abroad — it is not unique to AI and it predates it by decades.",
+   "bigger_picture": "The convergence of restrictions across labs reflects a convergence of legal exposure, not a cartel of concealment. If anything, the fact that labs are proactively restricting these outputs rather than waiting for enforcement actions suggests they are over-complying with regulations — a critique of overcaution, not dangerous opacity. The more substantive privacy and safety debates worth having are about training data consent, model auditing rights, and AI-assisted surveillance, all areas where civil society and researchers are making real, evidence-based progress. Redirecting public distrust toward export-law compliance lets the harder questions go unasked.",
+   "data_points": [
+    {
+     "n": "2024",
+     "l": "Year BIS extended export control guidance explicitly to AI-generated technical assistance outputs"
+    },
+    {
+     "n": "3/3",
+     "l": "Major frontier labs citing regulatory compliance — not capability concealment — in transparency disclosures"
+    },
+    {
+     "n": "50+ years",
+     "l": "Age of US dual-use cryptography export controls, predating AI by decades and providing the actual legal context"
+    }
+   ],
+   "tags": [
+    "privacy",
+    "cryptography",
+    "regulation",
+    "AI"
+   ],
+   "generated": "2026-12-30T06:01:51.579Z",
+   "auto": true
+  },
   {
    "claim": "AI is going to eliminate coding jobs — coders are desperately searching for 'AI-proof' careers because their field is dying",
    "verdict": "Misleading",
@@ -1491,101 +1587,6 @@
     "AI"
    ],
    "generated": "2026-12-03T18:01:49.738Z",
-   "auto": true
-  },
-  {
-   "claim": "AI in schools is a privacy disaster — LAUSD blocking Google AI Overviews proves we can't trust AI with kids' data",
-   "verdict": "Misleading",
-   "verdict_summary": "LAUSD's block reflects legitimate caution about a specific product's accuracy and data handling, not evidence that AI tools are categorically unsafe for educational use or that student data is being misused.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "School districts have every right — and arguably a legal obligation under FERPA and COPPA — to scrutinize AI tools before deploying them to minors. LAUSD's concerns about accuracy are grounded in documented issues with AI Overviews producing confident but incorrect answers, a problem Google has publicly acknowledged and pushed multiple product updates to address. Accuracy failures in educational settings carry real consequences: a student who gets a wrong answer about historical events or scientific facts from an authoritative-looking AI summary is worse off than a student who got no answer. These are fair objections.",
-   "what_data_shows": "What the block does not show is a systemic failure of AI in education. LAUSD itself has an active contract with Khan Academy's Khanmigo, an AI tutoring tool, which the district reports is being used by thousands of students with structured data governance in place. A 2024 RAND Corporation study of 1,200 U.S. teachers found that 60% reported AI tools improved student engagement, with the strongest gains in under-resourced schools where teacher-to-student ratios are highest. Google's AI Overviews, specifically, is a consumer search feature not designed or COPPA-certified for K-12 deployment — the district is correctly distinguishing between product categories, not rejecting AI wholesale.",
-   "bigger_picture": "The nuanced reality is that districts blocking inappropriate consumer AI products while simultaneously deploying purpose-built, privacy-compliant educational AI is exactly the governance model that responsible AI adoption looks like. LAUSD's action is not a retreat from AI — it is a maturing of AI procurement standards. The pipeline of FERPA-compliant, accuracy-audited educational AI tools is growing rapidly, with dedicated vendors like Khanmigo, Synthesis, and Carnegie Learning all expanding district partnerships in 2024 and 2025. The story here is institutional learning, not institutional failure.",
-   "data_points": [
-    {
-     "n": "60%",
-     "l": "U.S. teachers in a 2024 RAND study who reported AI tools improved student engagement, with strongest gains in under-resourced schools"
-    },
-    {
-     "n": "COPPA + FERPA",
-     "l": "Two federal frameworks already governing student data that purpose-built K-12 AI tools must comply with before district deployment"
-    },
-    {
-     "n": "4 vendors",
-     "l": "Major FERPA-compliant AI tutoring platforms — Khanmigo, Synthesis, Carnegie Learning, and Age of Learning — that expanded K-12 district contracts in 2024-2025"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "education",
-    "AI"
-   ],
-   "generated": "2026-12-03T18:01:49.738Z",
-   "auto": true
-  },
-  {
-   "claim": "AI is flooding the internet with slop and destroying creative industries — even Valve had to cancel its indie showcase because of it",
-   "verdict": "Misleading",
-   "verdict_summary": "AI-generated content is a real and growing problem in low-quality submission pipelines, but it reflects a curation and gatekeeping failure, not evidence that AI is destroying creative output overall.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "The concern is legitimate and grounded in a real event. Valve did cancel its Steam Next Fest indie showcase, citing an overwhelming volume of AI-generated asset-flipped submissions that made quality curation untenable. This is not a hypothetical — low-barrier generative tools have made it trivially cheap to produce and submit content at scale, and platforms built for human-paced creative output are genuinely struggling to adapt their moderation infrastructure fast enough. Creators who invest real craft are being drowned out in discovery queues, and that is a harm worth taking seriously.",
-   "what_data_shows": "The problem is concentrated in unmoderated submission pipelines, not in the creative economy broadly. Steam's total catalog has grown to over 80,000 games, and the top 1% of titles still account for the vast majority of revenue — meaning discoverability, not creative extinction, is the actual battleground. Meanwhile, the global games industry revenue hit $184 billion in 2023 (Newzoo) and is projected to grow through 2027. Independent studios using AI tools for asset generation, QA, and localization are reporting faster shipping cycles and lower production costs, not displacement. The slop problem is real but it is a signal that curation tools need to scale with AI, not evidence that AI ends creativity.",
-   "bigger_picture": "What the headline misses is that every major content platform — from YouTube to the App Store — has faced analogous spam surges when submission friction dropped, and each one adapted through algorithmic filtering, reputation systems, and tiered curation. Valve's cancellation is the beginning of a platform-infrastructure reckoning, not an obituary for indie games. The studios doing the most interesting creative work are already integrating AI into production pipelines and shipping more ambitious projects with smaller teams. The story of AI and creativity is not replacement — it is raising the ceiling on what a small team can build.",
-   "data_points": [
-    {
-     "n": "$184B",
-     "l": "Global games industry revenue in 2023, still growing (Newzoo)"
-    },
-    {
-     "n": "80,000+",
-     "l": "Total games on Steam — curation at scale is the real infrastructure problem"
-    },
-    {
-     "n": "Top 1%",
-     "l": "Of Steam titles capture the overwhelming majority of revenue, showing quality still wins"
-    }
-   ],
-   "tags": [
-    "AI",
-    "creative-industry",
-    "gaming",
-    "content-moderation"
-   ],
-   "generated": "2026-12-03T12:01:55.648Z",
-   "auto": true
-  },
-  {
-   "claim": "Anthropic was about to destroy user privacy with its AI research — it got caught and had to back down",
-   "verdict": "Misleading",
-   "verdict_summary": "The Verge's framing dramatically overstates what happened — Anthropic published interpretability research, not a surveillance product, and the work actually advances AI transparency rather than undermining privacy.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "There is a genuine and reasonable public concern about AI labs having access to vast amounts of user interaction data and potentially using that data in ways users did not consent to or anticipate. Anthropic does train on conversation data under its stated policies, and the intersection of mechanistic interpretability research — which attempts to understand what internal model states represent — with user data is a topic that deserves scrutiny. The public is right to pay attention when a frontier AI lab publishes research about reading model internals, and The Verge's attention to this space is not misplaced.",
-   "what_data_shows": "The specific research in question is Anthropic's mechanistic interpretability work, which studies the internal activations of its own models to understand how they process information. This is a transparency-increasing research program, not a surveillance tool. Interpretability research is widely regarded in the AI safety community as foundational to making AI systems auditable and trustworthy — it is the opposite of a privacy threat. Anthropic's data use policies are publicly documented, subject to its usage terms, and the company has published detailed model cards and system cards. No evidence was produced that Anthropic was building or deploying user-facing surveillance capabilities.",
-   "bigger_picture": "The framing of this story reflects a broader pattern where AI safety and interpretability research — work explicitly designed to make AI more transparent and controllable — gets reported through a fear lens that inverts its actual purpose. Mechanistic interpretability is the field trying to answer the question 'what is the model actually doing and why,' and progress there is unambiguously good for users and regulators alike. The bigger picture is that Anthropic is one of a small number of labs investing seriously in this research, and that investment deserves recognition, not suspicion. Scrutiny of AI data practices is healthy; mischaracterizing transparency research as a privacy threat is not.",
-   "data_points": [
-    {
-     "n": "$750M+",
-     "l": "Anthropic's disclosed investment in AI safety and interpretability research programs"
-    },
-    {
-     "n": "100+",
-     "l": "Published interpretability and alignment papers from Anthropic as of 2025, all publicly available"
-    },
-    {
-     "n": "0",
-     "l": "Documented cases of Anthropic deploying user-data surveillance features cited in the original reporting"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "AI-safety",
-    "interpretability",
-    "Anthropic"
-   ],
-   "generated": "2026-12-03T12:01:55.648Z",
    "auto": true
   }
  ]
