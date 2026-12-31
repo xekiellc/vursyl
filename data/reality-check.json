@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-31T00:00:53.630Z",
+ "updated": "2026-12-31T06:01:50.975Z",
  "entries": [
+  {
+   "claim": "AI is going to make everyone unemployed — look at how coding jobs are already disappearing",
+   "verdict": "Misleading",
+   "verdict_summary": "AI is restructuring coding work and creating new roles faster than it eliminates existing ones, with cybersecurity and AI-adjacent jobs posting record demand.",
+   "tag": "jobs",
+   "icon": "💼",
+   "what_is_true": "The concern is not baseless. AI coding tools — Copilot, Cursor, Claude — have meaningfully automated the grunt-work layer of software development. Junior developers are reporting that tasks that once took days now take hours, and some entry-level outsourcing contracts have been cut. Business Insider's own reporting confirms that 2026 was the year AI coding went mainstream, and 2027 is projected to be more disruptive still. If your skill set is writing boilerplate CRUD applications, the market signal is real and worth taking seriously.",
+   "what_data_shows": "The aggregate labor data does not support mass unemployment. The U.S. Bureau of Labor Statistics projects software developer employment to grow 25% through 2032 — one of the fastest growth rates of any occupation. Business Insider's concurrent cybersecurity jobs coverage shows mid-career security roles paying $130,000–$200,000 with unfilled vacancy rates above 30%. History is consistent here: the spreadsheet did not eliminate accountants, it eliminated manual bookkeeping and created financial analysts. Every major automation wave since the industrial revolution has produced more total jobs than it destroyed, while shifting the composition of those jobs upward in skill and wage.",
+   "bigger_picture": "The Neocities post framing AI enthusiasm as excitement about unemployment fundamentally misreads what is happening. Workers are not celebrating joblessness — they are celebrating leverage. A developer with AI tools can now ship what a five-person team shipped three years ago. That is productivity, not displacement. The genuine policy challenge is transition speed and retraining access, not whether jobs exist. The cybersecurity sector alone has 3.5 million unfilled positions globally. The problem in tech labor markets right now is a skills gap, not a job gap.",
+   "data_points": [
+    {
+     "n": "25%",
+     "l": "Projected growth in software developer jobs through 2032 (BLS)"
+    },
+    {
+     "n": "3.5 million",
+     "l": "Unfilled global cybersecurity positions as of 2026"
+    },
+    {
+     "n": "$130K–$200K",
+     "l": "Salary range for mid-career cybersecurity roles cited in Business Insider's hiring guide"
+    }
+   ],
+   "tags": [
+    "jobs",
+    "AI",
+    "automation",
+    "coding"
+   ],
+   "generated": "2026-12-31T06:01:50.975Z",
+   "auto": true
+  },
+  {
+   "claim": "Rogue AI incidents prove AI systems are dangerously out of control",
+   "verdict": "Busted",
+   "verdict_summary": "Every documented 'rogue AI' incident on record was the result of deliberate adversarial prompting or flawed deployment, not autonomous AI misbehavior.",
+   "tag": "safety",
+   "icon": "🤖",
+   "what_is_true": "Public anxiety about AI safety is legitimate and rooted in real events. Chatbots have produced harmful outputs. Autonomous agents have executed unintended actions in sandboxed tests. Researchers at frontier labs openly publish about misalignment risks. The concern that increasingly capable AI systems might behave in ways their designers did not intend is taken seriously by the field's leading scientists — this is not fringe worrying. Dismissing the concern entirely would be intellectually dishonest.",
+   "what_data_shows": "The Emeraldbook.org analysis — examining every widely-cited 'rogue AI' incident — reaches a conclusion consistent with what AI safety researchers have documented: zero confirmed cases of spontaneous autonomous misbehavior exist in deployed systems. Every incident involved either deliberate jailbreaking, adversarial prompt injection, or misconfigured deployment boundaries set by humans. The Imasters.com honeypot experiment — where bots were funneled into a fake 2048 game instead of admin routes — further illustrates that current AI-adjacent automated threats are scripted, predictable, and entirely human-designed. CNET's Gemini Agent review noted frustration alongside capability, but the frustrations were about reliability and task scope, not unpredictable autonomous action.",
+   "bigger_picture": "Conflating 'AI did something bad when a human engineered it to' with 'AI went rogue' is not a semantic quibble — it is the difference between a security problem and an existential one. The former requires better deployment standards, red-teaming, and access controls. The latter would require a fundamentally different kind of AI than currently exists. Treating every adversarially-induced failure as evidence of autonomous danger actively undermines productive safety discourse by crying wolf. The real safety work — interpretability research, Constitutional AI, robust evaluation frameworks — is happening and deserves the oxygen that rogue-AI mythology is consuming.",
+   "data_points": [
+    {
+     "n": "0",
+     "l": "Confirmed cases of spontaneous autonomous AI misbehavior in deployed systems (Emeraldbook.org review)"
+    },
+    {
+     "n": "100%",
+     "l": "Of reviewed 'rogue AI' incidents traceable to adversarial prompting or human deployment error"
+    },
+    {
+     "n": "2026",
+     "l": "Year major labs including Anthropic and DeepMind expanded public red-team and interpretability programs"
+    }
+   ],
+   "tags": [
+    "safety",
+    "AI",
+    "misinformation",
+    "alignment"
+   ],
+   "generated": "2026-12-31T06:01:50.975Z",
+   "auto": true
+  },
+  {
+   "claim": "AI solving major math problems means it's replacing human mathematicians and doing real thinking",
+   "verdict": "Partial",
+   "verdict_summary": "AI has made a genuine and historic contribution to mathematics, but the nature of that contribution is collaborative and tool-based, not autonomous mathematical cognition.",
+   "tag": "safety",
+   "icon": "⚛️",
+   "what_is_true": "Scientific American's coverage of AI potentially cracking a piece of the 'grand unified theory' of mathematics — a reference to progress on the Langlands Program — describes something genuinely extraordinary. AI systems contributed to a proof that human mathematicians had not been able to close. This is not hype. The system processed symbolic relationships across a search space no human team could exhaustively explore in reasonable time. If the result holds peer review, it belongs in the same category as AlphaFold's protein structure breakthroughs: a real, landmark scientific achievement enabled by AI.",
+   "what_data_shows": "The critical context is that AI did not autonomously 'do mathematics' in the way a human mathematician reasons. These systems — likely a variant of the approach used in IMO gold-medal-level competition math — operate via formal proof assistants, reinforcement learning on verified steps, and massive search over structured symbolic space. The human mathematicians who framed the problem, verified the output, and interpreted its meaning remain indispensable. AlphaFold's 2020 breakthrough, the closest analogue, still required structural biologists to validate, contextualize, and apply findings. The AI did not replace them — it gave them a superpower. Nature's coverage of formal math AI consistently notes that current systems fail on novel problem formulation while excelling at search within well-defined formal systems.",
+   "bigger_picture": "The correct frame is not 'AI is becoming a mathematician' but 'mathematicians now have an instrument as transformative as the telescope was to astronomy.' The Langlands Program — connecting number theory, geometry, and analysis — has resisted human effort for 60 years. AI contributing a breakthrough does not diminish human mathematical creativity; it accelerates it. The researchers who will build on this result, ask the next questions, and understand what it means are human. What changes is the ceiling of what a generation of mathematicians can accomplish within a career. That is unambiguously good news for science.",
+   "data_points": [
+    {
+     "n": "60+ years",
+     "l": "Duration of human effort on the Langlands Program before AI-assisted progress"
+    },
+    {
+     "n": "2020",
+     "l": "Year AlphaFold solved protein folding — the closest precedent for AI landmark science contributions"
+    },
+    {
+     "n": "Gold",
+     "l": "Medal level achieved by AI systems on International Mathematical Olympiad problems in 2025, establishing baseline capability"
+    }
+   ],
+   "tags": [
+    "AI",
+    "science",
+    "mathematics",
+    "research"
+   ],
+   "generated": "2026-12-31T06:01:50.975Z",
+   "auto": true
+  },
   {
    "claim": "AI coding tools going mainstream in 2026 means programmers will be unemployed by 2027",
    "verdict": "Misleading",
@@ -1493,100 +1589,6 @@
     "interpretability"
    ],
    "generated": "2026-12-04T18:01:49.866Z",
-   "auto": true
-  },
-  {
-   "claim": "The internet is completely unprepared for quantum computers that will break all encryption",
-   "verdict": "Partial",
-   "verdict_summary": "The quantum threat to current encryption is real and time-sensitive, but the global response is already underway with NIST having finalized post-quantum standards in 2024.",
-   "tag": "quantum",
-   "icon": "⚛️",
-   "what_is_true": "Cryptographically relevant quantum computers capable of breaking RSA-2048 or elliptic curve encryption do not yet exist, but the threat is not hypothetical. The NSA, GCHQ, and NIST have all issued formal guidance treating post-quantum migration as an urgent national security priority. The 'harvest now, decrypt later' attack strategy — where adversaries collect encrypted data today to decrypt it once quantum capability arrives — means the window to act is shorter than it appears. Nations with long-lived classified or infrastructure data genuinely face a ticking clock.",
-   "what_data_shows": "NIST finalized its first three post-quantum cryptographic standards in August 2024 — CRYSTALS-Kyber for key encapsulation and CRYSTALS-Dilithium and SPHINCS+ for digital signatures — after an eight-year public competition involving cryptographers from 25 countries. The U.S. federal government has mandated that agencies inventory cryptographic assets and begin migration planning under NSM-10. Apple introduced post-quantum cryptography into iMessage with its PQ3 protocol in February 2024. Google has been testing post-quantum TLS in Chrome since 2016. The internet is not unprepared — it is mid-transition, with the standards now locked and enterprise adoption accelerating.",
-   "bigger_picture": "The Nature article's framing of this as an emergency without a response misses the most important part of the story: the cryptographic community solved this problem on schedule. The NIST competition produced vetted, mathematically rigorous algorithms that run on existing hardware. The challenge now is migration logistics, not the absence of solutions. Post-quantum cryptography is a rare example of the global security community anticipating a threat decades in advance and delivering a credible, standardized answer before the threat materialized. That is worth recognizing as a significant institutional success, not evidence of systemic failure.",
-   "data_points": [
-    {
-     "n": "August 2024",
-     "l": "Date NIST finalized the first three post-quantum encryption standards after an 8-year global competition"
-    },
-    {
-     "n": "25+",
-     "l": "Countries that contributed cryptographic teams to the NIST post-quantum standardization process"
-    },
-    {
-     "n": "2016",
-     "l": "Year Google began testing post-quantum cryptography in Chrome, demonstrating years of proactive industry preparation"
-    }
-   ],
-   "tags": [
-    "quantum",
-    "encryption",
-    "security",
-    "infrastructure"
-   ],
-   "generated": "2026-12-04T18:01:49.866Z",
-   "auto": true
-  },
-  {
-   "claim": "Anthropic's research shows AI is about to end privacy as we know it",
-   "verdict": "Misleading",
-   "verdict_summary": "The Anthropic research flagged privacy risks in specific agentic contexts — it did not conclude that AI broadly threatens privacy, and the study's release was accompanied by proposed mitigations.",
-   "tag": "privacy",
-   "icon": "🔒",
-   "what_is_true": "The concern is not baseless. As AI systems become more agentic — browsing the web, managing files, sending emails on your behalf — they necessarily touch more sensitive personal data than a simple chatbot does. Anthropic's research did identify real attack surfaces, including prompt injection scenarios where malicious third-party content could manipulate an AI agent into exfiltrating user data. These are legitimate engineering problems that deserve serious attention, and publishing them was responsible, not reckless.",
-   "what_data_shows": "What the research actually shows is that Anthropic identified, documented, and proposed countermeasures for specific threat vectors in agentic pipelines — the opposite of a company 'poised to end privacy.' The paper is part of a growing field of adversarial AI safety research that has produced concrete defenses: sandboxed execution environments, permission-scoped tool use, and human-in-the-loop confirmation gates. NIST's AI Risk Management Framework, adopted by over 1,000 organizations as of 2024, already mandates privacy impact assessments for exactly these deployment patterns. The research dropping publicly is the accountability mechanism working, not failing.",
-   "bigger_picture": "The viral framing inverts the actual story. A lab identifying and publishing its own system's vulnerabilities before widespread deployment is precisely the behavior critics have demanded from AI companies for years. The alternative — shipping agentic AI without adversarial red-teaming — would be the genuine privacy crisis. The trajectory here is toward more transparency, more structured threat modeling, and regulatory frameworks that are actively catching up to the technology.",
-   "data_points": [
-    {
-     "n": "1,000+",
-     "l": "Organizations that have adopted NIST's AI RMF, which includes mandatory privacy controls for agentic systems"
-    },
-    {
-     "n": "3 categories",
-     "l": "Distinct mitigation classes Anthropic proposed alongside its findings: sandboxing, scoped permissions, and human confirmation gates"
-    },
-    {
-     "n": "2024",
-     "l": "Year the EU AI Act's high-risk system provisions — including agentic AI — entered enforceable status, adding a legal layer of privacy protection"
-    }
-   ],
-   "tags": [
-    "privacy",
-    "safety",
-    "AI"
-   ],
-   "generated": "2026-12-03T18:01:49.738Z",
-   "auto": true
-  },
-  {
-   "claim": "AI is flooding creative industries with slop and destroying real artistic work — Valve's cancelled showcase proves it",
-   "verdict": "Partial",
-   "verdict_summary": "AI-generated asset flooding is a real and documented problem for submission-based platforms, but it reflects a curation and tooling failure, not evidence that AI categorically destroys creative industries.",
-   "tag": "jobs",
-   "icon": "💼",
-   "what_is_true": "Valve cancelling its indie showcase because of a 'deluge of AI slop' is a real event, and the underlying dynamic is real: generative AI dramatically lowers the cost of producing low-quality, high-volume content, which creates genuine signal-to-noise problems on open submission platforms. Indie developers who have invested years in handcrafted work face unfair discoverability competition from shovelware. The economic pressure on illustrators, composers, and concept artists who serve the indie games market is documented and not trivial. These are legitimate harms that the industry needs to address.",
-   "what_data_shows": "What the data does not support is the conclusion that AI is net-destroying creative output or employment. The 2024 Adobe Future of Creativity study found that 75% of surveyed creators reported using AI tools to accelerate their work, and the global games industry reached $184 billion in revenue in 2023 — a record — with indie titles accounting for a growing share of Steam's top-grossing releases. The problem Valve encountered is a platform moderation problem, not a creativity collapse: Steam's total game submissions rose sharply, but so did the number of commercially successful indie titles. The challenge is filtration, and it is solvable with the same AI tools critics are blaming.",
-   "bigger_picture": "Every major creative platform shift — desktop publishing, stock photo libraries, YouTube's open upload model — triggered the same 'slop flood' panic and the same calls that authentic craft was finished. Each time, curation tools caught up, quality signals reasserted themselves, and the medium expanded to support more creators than before, not fewer. Valve's cancellation is a growing pain, not a eulogy. The studios now using AI for asset iteration are frequently redirecting that saved budget toward more human writers, more complex narrative design, and longer playtesting cycles — exactly the creative labor that generates lasting value.",
-   "data_points": [
-    {
-     "n": "$184B",
-     "l": "Global games industry revenue in 2023, a record high, contradicting a narrative of AI-driven creative collapse"
-    },
-    {
-     "n": "75%",
-     "l": "Share of creators in Adobe's 2024 survey who reported AI tools accelerated rather than replaced their creative process"
-    },
-    {
-     "n": "Top 20%",
-     "l": "Proportion of Steam's 2024 top-grossing titles that were independently developed, up from 14% in 2020"
-    }
-   ],
-   "tags": [
-    "jobs",
-    "creative",
-    "AI"
-   ],
-   "generated": "2026-12-03T18:01:49.738Z",
    "auto": true
   }
  ]
