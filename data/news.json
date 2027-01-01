@@ -1,12 +1,139 @@
 {
- "updated": "2027-01-01T12:00:59.360Z",
+ "updated": "2027-01-01T18:00:54.039Z",
  "items": [
+  {
+   "title": "New Open-Source Blender Render Engine Tambora Uses Gaming-Optimized Ray Tracing, Slashes Animation Rendering Times From Hours To Minutes",
+   "url": "https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/",
+   "source": "Wccftech",
+   "category": "compute",
+   "published": "2026-12-31T18:00:00.000Z"
+  },
+  {
+   "title": "redteam-ai 0.3.0",
+   "url": "https://pypi.org/project/redteam-ai/0.3.0/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-31T17:56:21.000Z"
+  },
+  {
+   "title": "redteam-ai added to PyPI",
+   "url": "https://pypi.org/project/redteam-ai/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-31T17:56:17.000Z"
+  },
+  {
+   "title": "clickhouse-loom-server added to PyPI",
+   "url": "https://pypi.org/project/clickhouse-loom-server/",
+   "source": "Pypi.org",
+   "category": "compute",
+   "published": "2026-12-31T17:48:56.000Z"
+  },
+  {
+   "title": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+   "url": "https://novag3.com/",
+   "source": "Novag3.com",
+   "category": "ai",
+   "published": "2026-12-31T17:48:04.000Z"
+  },
+  {
+   "title": "Show HN: SudoDate, a Vacation for Agents",
+   "url": "https://github.com/bschreck/sudo-date",
+   "source": "Github.com",
+   "category": "ai",
+   "published": "2026-12-31T17:46:56.000Z"
+  },
+  {
+   "title": "Show HN: CMetal, an experimental C compiler that runs on Apple Silicon GPUs",
+   "url": "https://github.com/Epistates/cmetal",
+   "source": "Github.com",
+   "category": "compute",
+   "published": "2026-12-31T17:41:24.000Z"
+  },
+  {
+   "title": "quantumpatch-engine added to PyPI",
+   "url": "https://pypi.org/project/quantumpatch-engine/",
+   "source": "Pypi.org",
+   "category": "quantum",
+   "published": "2026-12-31T17:37:23.000Z"
+  },
+  {
+   "title": "Nuclear energy boom: AI power demands fuel a new generation of billion-dollar startups",
+   "url": "https://www.digitaljournal.com/article/nuclear-energy-boom-ai-power-demands-fuel-a-new-generation-of-billion-dollar-startups/",
+   "source": "Digital Journal",
+   "category": "compute",
+   "published": "2026-12-31T17:29:00.000Z",
+   "breakthrough": true
+  },
+  {
+   "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+   "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+   "source": "Digitimes",
+   "category": "compute",
+   "published": "2026-12-31T17:21:00.000Z"
+  },
+  {
+   "title": "colibri-engine added to PyPI",
+   "url": "https://pypi.org/project/colibri-engine/",
+   "source": "Pypi.org",
+   "category": "ai",
+   "published": "2026-12-31T17:16:22.000Z"
+  },
+  {
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies — early imec design study demonstrates 2.5% frequency gain on 1nm-class process",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "source": "Tom's Hardware UK",
+   "category": "compute",
+   "published": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "title": "Hospital expansion, specialised care and AI to shape India’s healthcare sector in 2027",
+   "url": "https://www.thehindubusinessline.com/companies/hospital-expansion-specialised-care-and-ai-to-shape-indias-healthcare-sector-in-2027/article71876824.ece",
+   "source": "BusinessLine",
+   "category": "health",
+   "published": "2026-12-31T16:15:09.000Z"
+  },
   {
    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
    "source": "MIT News AI",
    "category": "breakthroughs",
    "published": "2026-12-31T16:00:00.000Z"
+  },
+  {
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "source": "Amazon.com",
+   "category": "ai",
+   "published": "2026-12-31T15:38:00.000Z"
+  },
+  {
+   "title": "Why demand for code is infinite: How AI creates more developer jobs",
+   "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+   "source": "Stackoverflow.blog",
+   "category": "ai",
+   "published": "2026-12-31T15:00:00.000Z"
+  },
+  {
+   "title": "CHRIST University and YoLearn.ai launch Disha AI: India's first psychologist-validated AI counsellor for students' careers and wellbeing",
+   "url": "https://timesofindia.indiatimes.com/education/christ-university-and-yolearn-ai-launch-disha-ai-indias-first-psychologist-validated-ai-counsellor-for-students-careers-and-wellbeing/articleshow/137203589.cms",
+   "source": "The Times of India",
+   "category": "health",
+   "published": "2026-12-31T14:43:12.000Z"
+  },
+  {
+   "title": "Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Before Investing",
+   "url": "https://biztoc.com/x/fca8ab1bb9f248b4",
+   "source": "Biztoc.com",
+   "category": "quantum",
+   "published": "2026-12-31T14:38:53.000Z"
+  },
+  {
+   "title": "Junshi Biosciences Enters into License Agreement for JS203 (CD20/CD3 BsAb) with Fosun Wanbang",
+   "url": "https://financialpost.com/press-releases/globe-newswire/junshi-biosciences-enters-into-license-agreement-for-js203-cd20-cd3-bsab-with-fosun-wanbang/",
+   "source": "Financial Post",
+   "category": "health",
+   "published": "2026-12-31T14:11:56.000Z"
   },
   {
    "title": "komodo-tts added to PyPI",
@@ -48,8 +175,7 @@
    "url": "https://timesofindia.indiatimes.com/education/news/meet-owais-chunawala-who-skipped-iit-bombay-placements-to-build-a-startup-from-his-hostel-room-despite-rs-40-lakh-debt-and-now-has-machines-powering-60-of-indias-solar-glass-production/articleshow/137198315.cms",
    "source": "The Times of India",
    "category": "robotics",
-   "published": "2026-12-31T11:37:40.000Z",
-   "breakthrough": true
+   "published": "2026-12-31T11:37:40.000Z"
   },
   {
    "title": "urml-llm-bridge 0.5.16",
@@ -34875,132 +35001,6 @@
    "source": "CNET",
    "category": "robotics",
    "published": "2026-08-30T15:10:20+00:00"
-  },
-  {
-   "title": "The FDA Just Approved The First US Freeze-Dried Plasma, Ready in Minutes",
-   "url": "https://www.sciencealert.com/the-fda-just-approved-the-first-us-freeze-dried-plasma-ready-in-minutes",
-   "source": "ScienceAlert",
-   "category": "health",
-   "published": "2026-08-30T15:00:00+00:00"
-  },
-  {
-   "title": "IBM quantum computer solves classically intractable problem in 15 minutes",
-   "url": "https://www.sciencedaily.com/releases/2026/08/260829035219.htm",
-   "source": "Science Daily",
-   "category": "breakthroughs",
-   "published": "2026-08-30T14:08:13+00:00"
-  },
-  {
-   "title": "Low(er)-Cost Humanoid Robot Leverages DIY Actuators",
-   "url": "https://hackaday.com/2026/08/30/lower-cost-humanoid-robot-leverages-diy-actuators/",
-   "source": "Hackaday",
-   "category": "robotics",
-   "published": "2026-08-30T14:00:41+00:00"
-  },
-  {
-   "title": "norns-ide added to PyPI",
-   "url": "https://pypi.org/project/norns-ide/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T13:08:34+00:00"
-  },
-  {
-   "title": "diffusers-workflow added to PyPI",
-   "url": "https://pypi.org/project/diffusers-workflow/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:52:50+00:00"
-  },
-  {
-   "title": "fitcheck-llm added to PyPI",
-   "url": "https://pypi.org/project/fitcheck-llm/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:33:28+00:00"
-  },
-  {
-   "title": "kenzy 6.0.0",
-   "url": "https://pypi.org/project/kenzy/6.0.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:20:08+00:00"
-  },
-  {
-   "title": "tux-review 0.1.8",
-   "url": "https://pypi.org/project/tux-review/0.1.8/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:13:28+00:00"
-  },
-  {
-   "title": "protoprompt 0.7.0",
-   "url": "https://pypi.org/project/protoprompt/0.7.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:11:51+00:00"
-  },
-  {
-   "title": "fluidfix 0.2.0",
-   "url": "https://pypi.org/project/fluidfix/0.2.0/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T12:09:22+00:00"
-  },
-  {
-   "title": "maya-voice-os 1.0.4",
-   "url": "https://pypi.org/project/maya-voice-os/1.0.4/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T11:46:39+00:00"
-  },
-  {
-   "title": "Can Domestic Drone Production Transform Japan's Defense?",
-   "url": "https://newsonjapan.com/article/150552.php",
-   "source": "Newsonjapan.com",
-   "category": "robotics",
-   "published": "2026-08-30T11:16:44+00:00"
-  },
-  {
-   "title": "Healthcare’s Best Week Since June Traces Back to a Single Moderna and Merck Cancer Trial",
-   "url": "https://finance.yahoo.com/healthcare/articles/healthcare-best-week-since-june-100300319.html",
-   "source": "Yahoo Entertainment",
-   "category": "health",
-   "published": "2026-08-30T10:03:00+00:00"
-  },
-  {
-   "title": "bionexuslab added to PyPI",
-   "url": "https://pypi.org/project/bionexuslab/",
-   "source": "Pypi.org",
-   "category": "ai",
-   "published": "2026-08-30T09:29:06+00:00"
-  },
-  {
-   "title": "Chinese automakers are following Tesla’s bet that robots are the next big profit machine",
-   "url": "https://biztoc.com/x/c013242edc901d7b",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-30T08:19:16+00:00"
-  },
-  {
-   "title": "MNT Station mini PC goes live, features up to 32 GB RAM and open-source upgradeable hardware",
-   "url": "https://www.notebookcheck.net/MNT-Station-mini-PC-goes-live-features-up-to-32-GB-RAM-and-open-source-upgradeable-hardware.1382940.0.html",
-   "source": "Notebookcheck.net",
-   "category": "compute",
-   "published": "2026-08-30T03:17:00+00:00"
-  },
-  {
-   "title": "Meta Tests Robots That Can Swap Cables And Reset Servers At Its Data Centers",
-   "url": "https://biztoc.com/x/15e82d32a267b798",
-   "source": "Biztoc.com",
-   "category": "robotics",
-   "published": "2026-08-30T01:43:49+00:00"
-  },
-  {
-   "title": "Chinese government accelerates humanoid robot funding despite tech limitations",
-   "url": "https://cryptobriefing.com/china-humanoid-robot-funding-acceleration/",
-   "source": "Crypto Briefing",
-   "category": "robotics",
-   "published": "2026-08-29T22:09:02+00:00"
   }
  ]
 }
